@@ -5,23 +5,30 @@
 | Agenda_Avaliacoes_Academicas_cpp | C++ | 911.5h | 7596 | 3 | 8.33 l/h |
 | Compare_Following_Follower | Python | 886.3h | 11079 | 5 | 12.50 l/h |
 | Compression_Manager | Python | 569.9h | 5480 | 14 | 9.62 l/h |
-| Concrete_Mix_Designer_cpp | C++ | 2592.2h | 21602 | 2 | 8.33 l/h |
+| Compression_Manager_7Z_RAR | Python | 577.8h | 5556 | 10 | 9.62 l/h |
+| Compression_Manager_cpp | C++ | 2092.7h | 13415 | 2 | 6.41 l/h |
+| Concrete_Mix_Designer_cpp | C++ | 2895.7h | 24131 | 1 | 8.33 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Management | Python | 58.5h | 1170 | 8 | 20.00 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve | Python | 55.8h | 1116 | 3 | 20.00 l/h |
 | Dashboard_Taipy | Python | 6059.6h | 100994 | 3 | 16.67 l/h |
 | Dashboard_TkInter_Pareto-Diagram_ABC-Curve | Python | 67.8h | 1356 | 1 | 20.00 l/h |
-| EcoLZMA_cpp | C++ | 1430.0h | 11917 | 1 | 8.33 l/h |
+| EcoLZMA_cpp | C++ | 1545.5h | 12879 | 1 | 8.33 l/h |
 | Economia_APP | Python | 857.9h | 10724 | 15 | 12.50 l/h |
-| Economia_APP_cpp | C++ | 2707.4h | 22562 | 2 | 8.33 l/h |
+| Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
+| Eisenhower_Organizer_Lumen_cpp | C++ | 17787.1h | 148226 | 1 | 8.33 l/h |
+| Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
+| EisenPo_cpp | C++ | 12535.6h | 104463 | 1 | 8.33 l/h |
 | EoloPlatform_rs | Rust | 1063.5h | 15953 | 1 | 15.00 l/h |
-| fernandoncidade | HTML | 581.9h | 18184 | 278 | 31.25 l/h |
+| fernandoncidade | HTML | 581.9h | 18184 | 279 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1612.7h | 24190 | 2 | 15.00 l/h |
 | HuginnSentinel_rs | Rust | 3984.7h | 59770 | 2 | 15.00 l/h |
-| Launcher_EBook | C++ | 352.2h | 3202 | 2 | 9.09 l/h |
-| Linceu_Lighthouse_cpp | C++ | 16292.8h | 135773 | 2 | 8.33 l/h |
-| Munin_App_cpp | C++ | 2084.5h | 17371 | 2 | 8.33 l/h |
-| OmniFrame3D_cpp | C++ | 10042.3h | 83686 | 9 | 8.33 l/h |
+| Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
+| Linceu_Lighthouse_cpp | C++ | 16369.9h | 136416 | 1 | 8.33 l/h |
+| Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
+| Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
+| Munin_App_cpp | C++ | 2118.2h | 17652 | 1 | 8.33 l/h |
+| OmniFrame3D_cpp | C++ | 10060.3h | 83836 | 1 | 8.33 l/h |
 | Programa_Carteira_Motorista | C++ | 21.5h | 387 | 2 | 18.00 l/h |
 | Programa_Determinar_Maior_Inteiro | C++ | 10.0h | 150 | 2 | 15.00 l/h |
 | Programa_Expressoes_Relacionais | C++ | 10.0h | 140 | 2 | 14.00 l/h |
@@ -32,6 +39,6 @@
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| SlidingWindowLZ77_cpp | C | 2192.0h | 32880 | 2 | 15.00 l/h |
+| SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| **TOTAL** | - | 59324.4h | 642356 | 443 | - |
+| **TOTAL** | - | 102481.7h | 1049394 | 523 | - |
