@@ -156,11 +156,11 @@ Competências técnicas construídas de forma 100% autodidata e movidas por inte
 | **Eolo Platform** | <img src="image_perfil/eolo.png" width="44"/> | Ações de vento em edificações (ABNT NBR 6123:2023), modelagem 3D e memorial de cálculo | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHTCM7PZ9MM) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EoloPlatform_rs) |
 | **GeoEstabil** | <img src="image_perfil/geoestabil.png" width="44"/> | Estabilidade de taludes, empuxos de terra, fundações e muros de arrimo (ABNT NBR 11682 / 6122 / 6118) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P9BDZ9RHRC7) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/GeoEstabil_rs) |
 | **Concrete Mix Designer** | <img src="image_perfil/concrete_mix_design.png" width="44"/> | Dosagem experimental e racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PB3M1HPF8M4) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) |
-| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Gestão de tarefas por Matriz de Eisenhower com módulos Pomodoro e Feynman | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | — |
-| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Organização e priorização ágil de tarefas pela Matriz de Eisenhower | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | — |
-| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Apoio a estudo, foco e organização para neurodivergentes (TEA, TDAH, Dislexia) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | — |
-| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Gerenciador de compressão e automação de backups multifórmato | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Compression_Manager) |
-| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Cálculos de Engenharia Econômica e finanças com passos detalhados | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Economia_APP) |
+| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Gestão de tarefas por Matriz de Eisenhower com módulos Pomodoro e Feynman | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EisenPo_cpp) |
+| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Organização e priorização ágil de tarefas pela Matriz de Eisenhower | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
+| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Apoio a estudo, foco e organização para neurodivergentes (TEA, TDAH, Dislexia) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
+| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Gerenciador de compressão e automação de backups multifórmato | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Compression_Manager_cpp) |
+| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Cálculos de Engenharia Econômica e finanças com passos detalhados | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Economia_APP_cpp) |
 
 </div>
 
@@ -317,7 +317,7 @@ Ferramenta desktop nativa em **Rust (Edição 2021)** com interface gráfica em 
 ## 📋 Destaque de Projeto: EisenPo
 
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9MW96RN044TT">
+  <a href="https://github.com/fernandoncidade/EisenPo_cpp">
     <img src="image_perfil/eisenpo.png" alt="EisenPo Logo" width="220"/>
   </a>
 </div>
@@ -328,13 +328,14 @@ Aplicação desktop nativa em **C++ e Qt6** para organização e priorização d
 - **Exportação & Importação:** Suporte a planilhas Excel (XLSX), arquivos PDF estruturados e persistência local segura em JSON.
 - **Módulos e Plugins Opcionais:** Inclui módulo de foco Pomodoro com ciclos de trabalho/pausa sincronizados e integração com o Método Feynman para aprendizado e revisão ativa de conceitos.
 - **Visualização Temporal:** Calendário integrado para exibição de tarefas por dia, semana e mês.
+- [Repositório GitHub: EisenPo_cpp](https://github.com/fernandoncidade/EisenPo_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9MW96RN044TT)
 - ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
 
 ## 🌟 Destaque de Projeto: Lúmen
 
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9N70CLLMVRPN">
+  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
     <img src="image_perfil/autismo.png" alt="Lúmen Logo" width="220"/>
   </a>
 </div>
@@ -342,47 +343,48 @@ Aplicação desktop nativa em **C++ e Qt6** para organização e priorização d
 **Lúmen**  
 Aplicativo desktop em **C++ e Qt6** voltado para apoiar jovens e adultos neurodivergentes (TEA, TDAH, Dislexia) no estudo, foco e organização pessoal.
 - Integra leitor acessível com vozes neurais, ferramentas de priorização de tarefas, timers Pomodoro com alertas visuais suaves, mapas mentais e recursos para explicação ativa (Método Feynman).
+- [Repositório GitHub: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9N70CLLMVRPN)
 - ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Acessibilidade](https://img.shields.io/badge/Acessibilidade-TEA%20%7C%20TDAH%20%7C%20Dislexia-teal)
 
 ## 🗂️ Destaque de Projeto: Eisenhower Organizer
 
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9P289X0185C3">
+  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
     <img src="image_perfil/eisenhower.png" alt="Eisenhower Organizer Logo" width="220"/>
   </a>
 </div>
 
 **Eisenhower Organizer**  
 Aplicativo leve e rápido para organizar tarefas usando a Matriz de Eisenhower (Importante/Urgente). Permite criar, classificar, marcar como concluídas e exportar/importar tarefas de forma simples e intuitiva.
+- [Repositório GitHub: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P289X0185C3)
 - ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt)
 
 ## 📦 Destaque de Projeto: Compression Manager
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Compression_Manager">
+  <a href="https://github.com/fernandoncidade/Compression_Manager_cpp">
     <img src="image_perfil/Manager-BackUp.png" alt="Compression Manager Logo" width="220"/>
   </a>
 </div>
 
 **Compression Manager**  
 Aplicativo desktop completo para automação de backups e compressão de arquivos. Conta com interface gráfica intuitiva, suporte a múltiplos formatos de arquivamento e perfis rápidos de backup.
-- [Repositório GitHub: Compression_Manager](https://github.com/fernandoncidade/Compression_Manager)
+- [Repositório GitHub: Compression_Manager_cpp](https://github.com/fernandoncidade/Compression_Manager_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PJMT90R953K)
 - ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![Qt](https://img.shields.io/badge/GUI-Qt%20Framework-brightgreen?logo=qt)
 
 ## 💰 Destaque de Projeto: Economia APP
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Economia_APP">
+  <a href="https://github.com/fernandoncidade/Economia_APP_cpp">
     <img src="image_perfil/economia.png" alt="Economia APP Logo" width="220"/>
   </a>
 </div>
 
 **Economia APP**  
 Ferramenta para cálculos financeiros e suporte à disciplina de Engenharia Econômica. Automatiza cálculos de juros simples e compostos, anuidades, gradientes, equivalência de taxas, tabelas de amortização (SAC, Price, SAM), análise de viabilidade de investimentos (VPL / VAUE) e depreciação com memória de cálculo detalhada.
-- [Repositório GitHub: Economia_APP](https://github.com/fernandoncidade/Economia_APP)
 - [Repositório GitHub: Economia_APP_cpp](https://github.com/fernandoncidade/Economia_APP_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PLR0KD6KSJJ)
 - ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Finanças](https://img.shields.io/badge/Engenharia-Econ%C3%B4mica-green)
@@ -423,8 +425,11 @@ Aplicativo desktop em Python/PySide6 para comparar, de forma prática e visual, 
 - [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Plataforma de engenharia em Rust (egui/WGPU) para cálculo de ações de vento em edificações conforme ABNT NBR 6123:2023 com diagramas de carga 3D.
 - [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Plataforma geotécnica e estrutural em Rust (egui/Rayon/SQLite) para estabilidade de taludes, empuxos de terra, fundações e muros de arrimo conforme ABNT NBR 11682:2009, NBR 6122:2022 e NBR 6118:2023.
 - [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): Software de alta precisão em C++20/Qt6 para dosagem racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR.
-- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager): Aplicativo completo de backup e compressão de arquivos com interface gráfica intuitiva.
-- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP): Ferramenta para cálculos financeiros e Engenharia Econômica com passos detalhados e histórico.
+- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Aplicação desktop em C++/Qt6 para organização e priorização de tarefas pela Matriz de Eisenhower com módulos Pomodoro e Feynman.
+- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Plataforma desktop em C++/Qt6 voltada à acessibilidade cognitiva, foco e estudo para neurodivergentes (TEA, TDAH, Dislexia).
+- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Organizador ágil e leve de tarefas em C++/Qt6 baseado na Matriz de Eisenhower.
+- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Aplicativo completo de backup e compressão de arquivos com interface gráfica intuitiva.
+- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Ferramenta para cálculos financeiros e Engenharia Econômica com passos detalhados e histórico.
 - [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): Aplicação desktop em C++/Qt6 para catalogação de e-books e documentos locais.
 - [**Agenda Avaliações Acadêmicas**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): Sistema para gerenciamento de atividades avaliativas em ambientes educacionais, usando PySide6.
 - [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Aplicativo desktop para comparar seguidores e seguidos no GitHub.
@@ -630,11 +635,11 @@ Technical competencies built through 100% self-taught study and driven by intens
 | **Eolo Platform** | <img src="image_perfil/eolo.png" width="44"/> | Wind loads on buildings (ABNT NBR 6123:2023), 3D GPU wireframe, and engineering reports | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHTCM7PZ9MM) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EoloPlatform_rs) |
 | **GeoEstabil** | <img src="image_perfil/geoestabil.png" width="44"/> | Slope stability, earth pressures, foundations, and retaining walls (ABNT NBR 11682 / 6122 / 6118) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P9BDZ9RHRC7) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/GeoEstabil_rs) |
 | **Concrete Mix Designer** | <img src="image_perfil/concrete_mix_design.png" width="44"/> | Experimental & rational concrete mix proportioning via IPT/EPUSP & ABNT NBRs | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PB3M1HPF8M4) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) |
-| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Eisenhower Matrix task management with integrated Pomodoro & Feynman modules | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | — |
-| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Agile task organization & prioritization using the Eisenhower Matrix | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | — |
-| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Study, focus & organization assistant for neurodivergent individuals (ASD, ADHD, Dyslexia) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | — |
-| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Multiformat archive compression and backup automation manager | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Compression_Manager) |
-| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Engineering Economics & financial calculations with detailed step-by-step memory | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Economia_APP) |
+| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Eisenhower Matrix task management with integrated Pomodoro & Feynman modules | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EisenPo_cpp) |
+| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Agile task organization & prioritization using the Eisenhower Matrix | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
+| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Study, focus & organization assistant for neurodivergent individuals (ASD, ADHD, Dyslexia) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
+| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Multiformat archive compression and backup automation manager | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Compression_Manager_cpp) |
+| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Engineering Economics & financial calculations with detailed step-by-step memory | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Economia_APP_cpp) |
 
 </div>
 
@@ -791,7 +796,7 @@ Native desktop application built in **Rust (2021 Edition)** featuring immediate-
 ## 📋 Project Highlight: EisenPo
 
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9MW96RN044TT">
+  <a href="https://github.com/fernandoncidade/EisenPo_cpp">
     <img src="image_perfil/eisenpo.png" alt="EisenPo Logo" width="220"/>
   </a>
 </div>
@@ -802,13 +807,14 @@ Native desktop productivity application in **C++ and Qt6** for organizing and pr
 - **Export & Import Support:** Full support for Excel spreadsheets (XLSX), structured PDF files, and persistent local JSON.
 - **Optional Plugins & Modules:** Dedicated Pomodoro focus module with synchronized work/break intervals and Feynman Technique integration for conceptual study and active review.
 - **Calendar & Timeline View:** Visual inspection of scheduled tasks by day, week, and month.
+- [GitHub Repository: EisenPo_cpp](https://github.com/fernandoncidade/EisenPo_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9MW96RN044TT)
 - ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
 
 ## 🌟 Project Highlight: Lúmen
 
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9N70CLLMVRPN">
+  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
     <img src="image_perfil/autismo.png" alt="Lúmen Logo" width="220"/>
   </a>
 </div>
@@ -816,47 +822,48 @@ Native desktop productivity application in **C++ and Qt6** for organizing and pr
 **Lúmen**  
 Desktop application built in **C++ and Qt6** designed to assist neurodivergent students and professionals (ASD, ADHD, Dyslexia) in studying, focusing, and task management.
 - Integrates an accessible reader with neural voice support, prioritization utilities, Pomodoro timers with gentle visual cues, mind mapping, and active explanation tools (Feynman Method).
+- [GitHub Repository: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9N70CLLMVRPN)
 - ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Accessibility](https://img.shields.io/badge/Accessibility-ASD%20%7C%20ADHD%20%7C%20Dyslexia-teal)
 
 ## 🗂️ Project Highlight: Eisenhower Organizer
 
 <div align="center">
-  <a href="https://apps.microsoft.com/detail/9P289X0185C3">
+  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
     <img src="image_perfil/eisenhower.png" alt="Eisenhower Organizer Logo" width="220"/>
   </a>
 </div>
 
 **Eisenhower Organizer**  
 Lightweight and agile task manager based on the Eisenhower Matrix (Important/Urgent). Allows creating, categorizing, marking as completed, and importing/exporting tasks with speed and simplicity.
+- [GitHub Repository: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P289X0185C3)
 - ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt)
 
 ## 📦 Project Highlight: Compression Manager
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Compression_Manager">
+  <a href="https://github.com/fernandoncidade/Compression_Manager_cpp">
     <img src="image_perfil/Manager-BackUp.png" alt="Compression Manager Logo" width="220"/>
   </a>
 </div>
 
 **Compression Manager**  
 Comprehensive desktop application for automated backups and file compression with an intuitive user interface and multiformat archive support.
-- [GitHub Repository: Compression_Manager](https://github.com/fernandoncidade/Compression_Manager)
+- [GitHub Repository: Compression_Manager_cpp](https://github.com/fernandoncidade/Compression_Manager_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PJMT90R953K)
 - ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![Qt](https://img.shields.io/badge/GUI-Qt%20Framework-brightgreen?logo=qt)
 
 ## 💰 Project Highlight: Economia APP
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Economia_APP">
+  <a href="https://github.com/fernandoncidade/Economia_APP_cpp">
     <img src="image_perfil/economia.png" alt="Economia APP Logo" width="220"/>
   </a>
 </div>
 
 **Economia APP**  
 Study and professional calculation aid for Engineering Economics. Automates frequent financial computations (simple/compound interest, annuities, gradients, rate equivalence, amortization schedules SAC/Price/SAM, NPV, EUAW, and depreciation) with step-by-step solution history.
-- [GitHub Repository: Economia_APP](https://github.com/fernandoncidade/Economia_APP)
 - [GitHub Repository: Economia_APP_cpp](https://github.com/fernandoncidade/Economia_APP_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PLR0KD6KSJJ)
 - ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Finance](https://img.shields.io/badge/Engineering-Economics-green)
@@ -897,8 +904,11 @@ Python/PySide6 desktop app to easily audit and compare your GitHub connections (
 - [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Structural engineering platform in Rust (egui/WGPU) for calculating wind actions on buildings compliant with ABNT NBR 6123:2023 with 3D load diagrams.
 - [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Geotechnical and structural engineering platform in Rust (egui/Rayon/SQLite) for slope stability, earth pressures, foundations, and retaining walls per ABNT NBR 11682:2009, NBR 6122:2022, and NBR 6118:2023.
 - [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): High-precision C++20/Qt6 engineering software for rational concrete proportioning via the IPT/EPUSP Method and ABNT NBR standards.
-- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager): Comprehensive backup and file compression application with an intuitive GUI.
-- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP): Financial and Engineering Economics calculation tool with detailed step-by-step history.
+- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Native C++/Qt6 desktop productivity app for task organization via the Eisenhower Matrix with Pomodoro and Feynman modules.
+- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Native C++/Qt6 desktop platform supporting cognitive accessibility, focus, and study for neurodivergent individuals (ASD, ADHD, Dyslexia).
+- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Lightweight and agile C++/Qt6 task manager built on the Eisenhower Matrix.
+- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Comprehensive backup and file compression application with an intuitive GUI.
+- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Financial and Engineering Economics calculation tool with detailed step-by-step history.
 - [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): C++/Qt6 desktop application for cataloging local e-books and documents.
 - [**Academic Evaluations Scheduler**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): System for managing academic assessment activities using PySide6.
 - [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Desktop app to compare followers and following on GitHub.
