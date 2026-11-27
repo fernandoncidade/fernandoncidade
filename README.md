@@ -86,7 +86,7 @@
 
 ## 🌻 Sobre Mim 🌻
 
-Olá, eu sou o Fernando Nillsson Cidade! Graduando no Bacharelado em Engenharia Civil pela Universidade Federal do Paraná (UFPR) — tudo o que desenvolvo nasce de uma intensa atividade autodidata e de muita curiosidade científica e tecnológica. Desenvolvedor de software autodidata com sólida prática em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C e Python (3.10+), dedicado ao estudo e implementação de arquitetura de sistemas nativos de altíssima performance, design de código limpo e seguro em memória, estruturas de dados e algoritmos avançados, paralelismo multi-core e vetorização SIMD, cibersegurança e auditoria forense de sistemas de arquivos, processamento massivo de logs em tempo real, simulação estrutural 3D por elementos finitos (FEA), eólica, geotécnica e de tecnologia do concreto (normas ABNT NBR), engenharia econômica, ciência de dados, compressão de dados, acessibilidade cognitiva para neurodivergentes e ferramentas de produtividade — aliando Qt6, egui/WGPU, OpenGL 3.3 Core, Eigen, Win32 API e bancos de dados relacionais locais com soberania total de dados (100% offline e zero telemetria).
+Olá, eu sou o Fernando Nillsson Cidade! Graduando no Bacharelado em Engenharia Civil pela Universidade Federal do Paraná (UFPR) — tudo o que desenvolvo nasce de uma intensa atividade autodidata e de muita curiosidade científica e tecnológica. Desenvolvedor de software autodidata com sólida prática em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024, Cargo 1.100.0), C (C99/C11) e Python (3.10+), dedicado ao estudo e implementação de arquitetura de sistemas nativos de altíssima performance, design de código limpo e seguro em memória, estruturas de dados e algoritmos avançados, paralelismo multi-core e vetorização SIMD, cibersegurança e auditoria forense de sistemas de arquivos, processamento massivo de logs em tempo real, simulação estrutural 3D por elementos finitos (FEA), eólica, geotécnica e de tecnologia do concreto (normas ABNT NBR), engenharia econômica, ciência de dados, compressão de dados, acessibilidade cognitiva para neurodivergentes e ferramentas de produtividade — aliando Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, Win32 API e bancos de dados relacionais locais com soberania total de dados (100% offline e zero telemetria).
 
 ## 🚀 Habilidades
 
@@ -94,7 +94,7 @@ Competências técnicas construídas de forma 100% autodidata e movidas por inte
 
 <details>
 <summary><b>⚙️ Linguagens de Programação, Compiladores &amp; Padrões</b> — <a href="skills/linguagens-compiladores.html">🔗 Abrir tela exclusiva</a></summary>
-<p>C++ (C++17, C++20 e C++23 — STL, templates, concepts, std::span, programação de sistemas e alto desempenho), Rust (Edições 2021 e 2024 — segurança estrita de memória em tempo de compilação, ownership/borrowing, lifetimes, traits e binários CLI/GUI nativos), C (C99/C11 — manipulação binária, ponteiros e algoritmos de baixo nível), Python (3.10+ — Type Hints, PEP 8, automação, ciência de dados e aplicações desktop), Tecnologias Web (HTML5 Semântico, CSS3 Moderno com Grid/Flexbox e Variáveis CSS, JavaScript ES6+ Vanilla) e toolchains de compilação nativa (MSVC 2022, Clang/LLVM, MinGW-w64/GCC, Cargo/Rustc, CMake e Git/GitHub).</p>
+<p>C++ (C++17, C++20 e C++23 — STL, templates, concepts, std::span, programação de sistemas e alto desempenho), Rust (Edições 2021 e 2024, Cargo 1.100.0 — segurança estrita de memória em tempo de compilação, ownership/borrowing, lifetimes, traits e binários CLI/GUI nativos), C (C99/C11 — manipulação binária, ponteiros e algoritmos de baixo nível), Python (3.10+ — Type Hints, PEP 8, automação, ciência de dados e aplicações desktop), Tecnologias Web (HTML5 Semântico, CSS3 Moderno com Grid/Flexbox e Variáveis CSS, JavaScript ES6+ Vanilla) e toolchains de compilação nativa (MSVC 14.52 / Visual Studio 2026 e 2022, Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo/Rustc 1.100.0, CMake 3.28+ e Git/GitHub).</p>
 </details>
 
 <details>
@@ -119,7 +119,7 @@ Competências técnicas construídas de forma 100% autodidata e movidas por inte
 
 <details>
 <summary><b>🎨 Engenharia de Interfaces Gráficas (GUI), Renderização GPU &amp; Experiência do Usuário</b> — <a href="skills/interfaces-graficas-gpu.html">🔗 Abrir tela exclusiva</a></summary>
-<p>Desenvolvimento desktop nativo com Qt 6 e Qt 6.11 (Qt Widgets, Qt Charts, QGraphicsView/QGraphicsScene, QPainter, QPdfWriter, QPalette, estilização avançada QSS e integração com Desktop Window Manager / Mica do Windows 11), interfaces reativas em modo imediato em Rust com egui/eframe, renderização gráfica 2D/3D acelerada por hardware na GPU (OpenGL 3.3 Core com GLSL 330 Phong, SSAA até 200%, MSAA 16× e Shader SDF, além de WGPU, DirectX 12 e Vulkan para modelos FEA 3D, wireframes estruturais interativos, diagramas vetoriais cromáticos de cargas e mapas de calor a 60 FPS estáveis), além de PySide6, PyQt6 e Tkinter em Python com suporte nativo a temas Claro/Escuro e escalonamento vetorial nítido em monitores HiDPI/4K.</p>
+<p>Desenvolvimento desktop nativo com Qt 6.12.0 (Qt Widgets, Qt Charts, QGraphicsView/QGraphicsScene, QPainter, QPdfWriter, QPalette, estilização avançada QSS e integração com Desktop Window Manager / Mica do Windows 11), interfaces reativas em modo imediato em Rust com egui 0.37 / eframe 0.37, renderização gráfica 2D/3D acelerada por hardware na GPU (OpenGL 3.3 Core com GLSL 330 Phong, SSAA até 200%, MSAA 16× e Shader SDF, além de WGPU, DirectX 12 e Vulkan para modelos FEA 3D, wireframes estruturais interativos, diagramas vetoriais cromáticos de cargas e mapas de calor a 60 FPS estáveis), além de PySide6 6.11, PyQt6 e Tkinter em Python com suporte nativo a temas Claro/Escuro e escalonamento vetorial nítido em monitores HiDPI/4K.</p>
 </details>
 
 <details>
@@ -175,14 +175,14 @@ Competências técnicas construídas de forma 100% autodidata e movidas por inte
 </div>
 
 **OmniFrame 3D**  
-Plataforma desktop nativa de engenharia estrutural tridimensional por Elementos Finitos (**MEF / 3D FEA Suite**) para Windows, arquitetada em **C++23 moderno (`OmniFrameKernel` livre de Qt)**, **Qt 6.11.1**, **Eigen 3.4.0** e **OpenGL 3.3 Core Profile**.
+Plataforma desktop nativa de engenharia estrutural tridimensional por Elementos Finitos (**MEF / 3D FEA Suite**) para Windows, arquitetada em **C++23 moderno (`OmniFrameKernel` livre de Qt)**, **Qt 6.12.0**, **Eigen 3.4.0** e **OpenGL 3.3 Core Profile** (build via **CMake 3.28+** / **MSVC 14.52** / **MinGW-w64 GCC 15.1.0**).
 - **Formulação Unificada 1D/2D/3D & Multi-Análise:** Pórticos e treliças 3D Euler-Bernoulli / Timoshenko (12 DOFs por barra, ângulo *Roll*, rótulas com condensação estática e molas nodais $k$), cascas Mindlin/DKT (`Tri3`, `Quad4`, `Quad8`), sólidos hexa/tetra (`Tet4`, `Tet10`, `Hex8`, `Hex20`) e gerador paramétrico de malhas (`MeshGenerator`), suportando **Estática Linear**, **Modal**, **Flambagem Linear** (com imperfeição inicial), **Varredura Harmônica FRF**, **Espectro de Resposta**, **Dinâmica Transiente/Sísmica (`Newmark-Beta` / `HHT-Alpha`)**, **Não Linear Geométrica (`P-Delta` / `Corrotacional 3D` / `Arc-Length`)** e **Plasticidade Material J2**.
 - **Solvers Esparsos & Recuperação Contínua de Hermite:** Suíte `LinearSolverSuite` em precisão dupla (`SimplicialLDLT` AMD, `SimplicialLLT`, `SparseLU`, `ConjugateGradient`, `BiCGSTAB`) com detecção automática de mecanismos cinemáticos, verificação global de equilíbrio ($\sum F = 0, \sum M = 0$), reconstrução contínua exata via **polinômios cúbicos de Hermite** ($N, V_y, V_z, T_x, M_y, M_z$), **Mapa de Tensão de von Mises**, **Planos de Corte 3D (Clip Planes)**, **contornos DCR** e animação modal/deformada.
-- **Viewport OpenGL 3.3 Core & Interface Adaptativa Qt 6.11.1:** Pipeline GLSL 330 Phong com **SSAA até 200% (`2.00×`)**, **MSAA até `16×`**, downsampling **Catmull-Rom 16-tap com nitidez CAS** e **Shader SDF**, seleção por Raycasting 3D, painéis acopláveis recolhíveis (`Inspetor e Entrada Rápida` rotacionado em `-90°` e `Tabelas de Resultados`), alternância dinâmica de Idioma (`pt-BR` / `en-US`) e Tema (`Escuro` / `Claro`) e **Sessão Guiada Interativa (`F2`)** em 30 etapas com ritmos de leitura em PPM.
+- **Viewport OpenGL 3.3 Core & Interface Adaptativa Qt 6.12.0:** Pipeline GLSL 330 Phong com **SSAA até 200% (`2.00×`)**, **MSAA até `16×`**, downsampling **Catmull-Rom 16-tap com nitidez CAS** e **Shader SDF**, seleção por Raycasting 3D, painéis acopláveis recolhíveis (`Inspetor e Entrada Rápida` rotacionado em `-90°` e `Tabelas de Resultados`), alternância dinâmica de Idioma (`pt-BR` / `en-US`) e Tema (`Escuro` / `Claro`) e **Sessão Guiada Interativa (`F2`)** em 30 etapas com ritmos de leitura em PPM.
 - **Conformidade ABNT NBR, Interoperabilidade & CLI:** Combinações ELU/ELS (`LoadSystem`), auditoria normativa (`NBR 6118:2023`, `NBR 6120:2019`, `NBR 6122:2022`, `NBR 6123:2023`, `NBR 7480:2022` e `NBR 8800:2024`), arquivos `.omniframe` (JSON Schema `2.1.0`), **DXF / IFC4 / VTK / CSV**, relatórios executivos em **PDF A4 / HTML / Markdown**, CLI nativa **`omniframe-cli.exe`** integrada ao Windows (CMD/PowerShell) e **20 suítes CTest** com execução **100% Local-First e Offline**.
 - [Repositório GitHub: OmniFrame3D_cpp](https://github.com/fernandoncidade/OmniFrame3D_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P67Q1S3Z021)
-- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.11.1](https://img.shields.io/badge/Qt-6.11.1-brightgreen?logo=qt) ![Eigen 3.4.0](https://img.shields.io/badge/Eigen-3.4.0-d9534f) ![OpenGL 3.3 Core](https://img.shields.io/badge/OpenGL-3.3_Core-5586A4?logo=opengl) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR_8800_%7C_NBR_6118-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Eigen 3.4.0](https://img.shields.io/badge/Eigen-3.4.0-d9534f) ![OpenGL 3.3 Core](https://img.shields.io/badge/OpenGL-3.3_Core-5586A4?logo=opengl) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR_8800_%7C_NBR_6118-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🏮 Destaque de Projeto: Linceu Lighthouse
 
@@ -193,14 +193,14 @@ Plataforma desktop nativa de engenharia estrutural tridimensional por Elementos 
 </div>
 
 **Linceu Lighthouse**  
-Plataforma desktop nativa em **C++23 e Qt 6.11.1** (`Cpp23ModernCore.h`, `std::jthread`/`std::stop_token`, `std::expected`, `std::format` e tabelas `constexpr O(log n)`) para inteligência local sem IA, rastreamento histórico e auditoria determinística do sistema de arquivos do Windows.
+Plataforma desktop nativa em **C++23 e Qt 6.12.0** (`Cpp23ModernCore.h`, `std::jthread`/`std::stop_token`, `std::expected`, `std::format` e tabelas `constexpr O(log n)`, compilada com **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) para inteligência local sem IA, rastreamento histórico e auditoria determinística do sistema de arquivos do Windows.
 - **Monitoramento Semântico & Concorrência Cooperativa:** Captura via APIs Win32 assíncronas (`ReadDirectoryChangesW`) com `std::jthread`/`std::stop_token`, varredura em lotes de 16 itens e correlação semântica real para operações `RENAMED` e `MOVED`.
 - **SHA-256 & Entropia de Shannon em Passagem Única:** Análise criptográfica e cálculo de entropia em uma única leitura (`≥ 7,25 bits/byte`, regra `entropia_anomala_payload` +15 pontos no risco), quarentena e restauração segura com APIs `std::expected`.
-- **Inteligência Local sem IA, SQLite WAL & 17 Gráficos:** Banco relacional SQLite WAL com mais de 30 categorias de metadados antes e depois de cada alteração, estatísticas em passagem única (`WelfordAccumulator`), ordenação determinística `<=>` e 17 visualizações gráficas nativas (`QPainter`, `QOpenGLWidget`, Qt Quick).
+- **Inteligência Local sem IA, SQLite 3 WAL & 17 Gráficos:** Banco relacional SQLite 3 WAL com mais de 30 categorias de metadados antes e depois de cada alteração, estatísticas em passagem única (`WelfordAccumulator`), ordenação determinística `<=>` e 17 visualizações gráficas nativas (`QPainter`, `QOpenGLWidget`, Qt Quick).
 - **Exportação Multiformato, CLI, 6 Idiomas & Privacidade Soberana:** Exportação nativa em `.xlsx` (OpenXML próprio), `.csv`, `.txt`, `.json`, `.xml` e `.db`, ferramenta CLI `linceu-lighthouse-cli.exe` (`scan`/`metadata`), 6 idiomas, licença GNU AGPLv3 e execução 100% Local-First Offline (zero nuvem e zero telemetria).
 - [Repositório GitHub: Linceu_Lighthouse_cpp](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NN8Z5Z700TM)
-- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.11.1](https://img.shields.io/badge/Qt-6.11.1-brightgreen?logo=qt) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🛡️ Destaque de Projeto: ACL Auditor
 
@@ -211,14 +211,14 @@ Plataforma desktop nativa em **C++23 e Qt 6.11.1** (`Cpp23ModernCore.h`, `std::j
 </div>
 
 **ACL Auditor**  
-Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB no Windows, construído nativamente em **C++20 e Qt 6.11**.
+Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB no Windows, construído nativamente em **C++23 e Qt 6.12.0** (com **SQLite 3**, **CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**).
 - **Análise de Acesso Efetivo (Effective Access):** Responde com exatidão causal o motivo pelo qual um usuário ou grupo possui determinada permissão, simulando tokens, grupos aninhados e regras de herança.
 - **Detecção de Riscos e Conformidade:** Identifica vulnerabilidades de segurança, diretórios graváveis por todos (*world-writable*), SIDs órfãos e caminhos de escalonamento de privilégios em serviços do Windows (caminhos não citados / *unquoted paths*).
 - **Remediação Segura com Rollback:** Gera planos de remediação auditáveis garantindo backup obrigatório (`icacls /save`) e restauração segura (`icacls /restore`).
 - **Relatórios Auditáveis:** Exportação completa de snapshots e relatórios técnicos em HTML e PDF.
 - [Repositório GitHub: ACL_Auditor_cpp](https://github.com/fernandoncidade/ACL_Auditor_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NX5XZLL8WXW)
-- ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus) ![Qt 6.11](https://img.shields.io/badge/Qt-6.11-brightgreen?logo=qt) ![NTFS & SMB](https://img.shields.io/badge/Windows-NTFS%20%26%20SMB-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![NTFS & SMB](https://img.shields.io/badge/Windows-NTFS%20%26%20SMB-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## ⚡ Destaque de Projeto: Munin App
 
@@ -229,7 +229,7 @@ Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB no Windows,
 </div>
 
 **Munin App**  
-Visualizador e analisador de logs massivos de altíssimo desempenho para Windows, arquitetado em **C++20 com Qt6**.
+Visualizador e analisador de logs massivos de altíssimo desempenho para Windows, arquitetado em **C++23 com Qt 6.12.0** (**CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**).
 - **Abertura Instantânea de Gigabytes:** Leitura *zero-copy* sob demanda via *Memory-Mapped Files* Win32 (`CreateFileMappingW` e `MapViewOfFile`), eliminando esgotamento de memória RAM.
 - **Indexação SIMD > 3 GB/s:** Escaneamento vetorial ultrarrápido com instruções AVX2 e SSE4.2 com fallback escalar para indexar offsets em tempo recorde.
 - **Busca Paralela Multi-Core:** Particionamento dinâmico entre todos os núcleos de CPU com suporte a Regex JIT e filtragem instantânea de linhas.
@@ -237,7 +237,7 @@ Visualizador e analisador de logs massivos de altíssimo desempenho para Windows
 - **Inspetor Hierárquico JSON:** Dissecação e árvore formatada com realce sintático para logs estruturados modernos.
 - [Repositório GitHub: Munin_App_cpp](https://github.com/fernandoncidade/Munin_App_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PP4GVHR5THC)
-- ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![SIMD AVX2](https://img.shields.io/badge/SIMD-AVX2%20%2F%20SSE4.2-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![SIMD AVX2](https://img.shields.io/badge/SIMD-AVX2%20%2F%20SSE4.2-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🦅 Destaque de Projeto: Huginn Sentinel
 
@@ -248,14 +248,14 @@ Visualizador e analisador de logs massivos de altíssimo desempenho para Windows
 </div>
 
 **Huginn Sentinel**  
-Plataforma desktop nativa em **Rust (2021/2024)** com interface gráfica em modo imediato via **egui/eframe** e aceleração gráfica por hardware (OpenGL/WGPU) para visibilidade total, histórico estruturado e auditoria determinística do sistema de arquivos do Windows.
-- **Monitoramento Contínuo em Tempo Real:** Captura via APIs Win32 assíncronas (`ReadDirectoryChangesW`, engine `notify` e canais `crossbeam-channel`), com correlação semântica precisa de eventos (`RENAMED` e `MOVED` reais sem falsos registros de exclusão).
-- **Histórico Pesquisável e Inteligência sem IA:** Banco de dados relacional SQLite local (`rusqlite` em modo WAL, escrita desacoplada em background com `DbWriter`), enriquecido com 58 categorias abrangentes de metadados antes e depois de cada alteração, análises estatísticas com boxplots de dispersão volumétrica e 17 visualizações gráficas nativas.
+Plataforma desktop nativa em **Rust 2024 (`Cargo 1.100.0`)** com interface gráfica em modo imediato via **egui 0.37.0 / eframe 0.37.0** e aceleração gráfica por hardware (OpenGL/WGPU) para visibilidade total, histórico estruturado e auditoria determinística do sistema de arquivos do Windows.
+- **Monitoramento Contínuo em Tempo Real:** Captura via APIs Win32 assíncronas (`ReadDirectoryChangesW`, engine `notify 8.2.1` e canais `crossbeam-channel 0.5.17`), com correlação semântica precisa de eventos (`RENAMED` e `MOVED` reais sem falsos registros de exclusão).
+- **Histórico Pesquisável e Inteligência sem IA:** Banco de dados relacional SQLite 3 local (`rusqlite 0.41.0` em modo WAL, escrita desacoplada em background com `DbWriter`), enriquecido com 58 categorias abrangentes de metadados antes e depois de cada alteração, análises estatísticas com boxplots de dispersão volumétrica e 17 visualizações gráficas nativas.
 - **Segurança, Auditoria e Integridade:** Linha de base criptográfica (hashes SHA-256), cálculo determinístico de score de risco (0–100), quarentena segura de arquivos e exportação forense (XLSX, CSV, JSON, XML, TXT e SQLite).
 - **100% Local & Offline (Local-First):** Zero nuvem, zero telemetria, sem contas e sem modelos de IA/LLM — total soberania de dados.
 - [Repositório GitHub: HuginnSentinel_rs](https://github.com/fernandoncidade/HuginnSentinel_rs)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NHQTGB26LMK)
-- ![Rust](https://img.shields.io/badge/Rust-2021%2F2024-dea584?logo=rust) ![egui](https://img.shields.io/badge/GUI-egui%20%2F%20eframe-orange) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🏗️ Destaque de Projeto: Concrete Mix Designer
 
@@ -266,7 +266,7 @@ Plataforma desktop nativa em **Rust (2021/2024)** com interface gráfica em modo
 </div>
 
 **Concrete Mix Designer**  
-Aplicação desktop de alta precisão em **C++20 e Qt6** para dosagem experimental e racional de concreto de cimento Portland pelo **Método IPT/EPUSP** (Helene & Terzian, 1992).
+Aplicação desktop de alta precisão em **C++23 e Qt 6.12.0** (`QtWidgets`, `Qt Charts`, `OpenGLWidgets`, `Sql`, compilação via **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) para dosagem experimental e racional de concreto de cimento Portland pelo **Método IPT/EPUSP** (Helene & Terzian, 1992).
 - **Modelagem Matemática Completa:** Integração rigorosa das leis de Abrams (exponencial e polinomial), Lyse (linear) e Molinari (hiperbólica), empacotamento binário de agregados graúdos e determinação experimental do teor de argamassa seca ($\alpha$).
 - **Diagrama de Dosagem IPT em 4 Quadrantes:** Renderização interativa de curvas de regressão via Qt Charts e exportação vetorial em alta resolução (PNG e PDF).
 - **Conformidade Normativa Automatizada:** Verificação instantânea de requisitos das normas ABNT NBR 12655:2022, NBR 6118:2023, NBR 7211:2022, NBR 7212:2025 e NBR 8953:2015.
@@ -274,7 +274,7 @@ Aplicação desktop de alta precisão em **C++20 e Qt6** para dosagem experiment
 - **Relatórios Técnicos de Engenharia:** Memorial de cálculo detalhado com exportação nativa em PDF A4 (300 DPI), HTML5 e Markdown (.md).
 - [Repositório GitHub: Concrete_Mix_Designer_cpp](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PB3M1HPF8M4)
-- ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Concrete-orange) ![NBR](https://img.shields.io/badge/Standards-ABNT%20NBR-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Concrete-orange) ![NBR](https://img.shields.io/badge/Standards-ABNT%20NBR-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 💨 Destaque de Projeto: Eolo Platform
 
@@ -285,7 +285,7 @@ Aplicação desktop de alta precisão em **C++20 e Qt6** para dosagem experiment
 </div>
 
 **Eolo Platform**  
-Plataforma desktop de engenharia estrutural nativa em **Rust (2021/2024)** com interface reativa em **egui/eframe** e aceleração gráfica por hardware (WGPU/GPU) para cálculo, simulação e determinação de **ações devidas ao vento em edificações** em rigorosa conformidade com a norma **ABNT NBR 6123:2023** e **ABNT NBR 8800:2024**.
+Plataforma desktop de engenharia estrutural nativa em **Rust 2024 (`Cargo 1.100.0`)** com interface reativa em **egui 0.37.0 / eframe 0.37.0**, persistência SQLite 3 (`rusqlite 0.41.0`) e aceleração gráfica por hardware (WGPU/GPU) para cálculo, simulação e determinação de **ações devidas ao vento em edificações** em rigorosa conformidade com a norma **ABNT NBR 6123:2023** e **ABNT NBR 8800:2024**.
 - **Parâmetros Meteorológicos e Fatores de Vento:** Velocidade básica V₀ por curvas isopléticas e banco de dados integrado de estações FAB (Tabela C.1), fatores S₁ (topográfico), S₂ (rugosidade do terreno I a V e classes dimensionais A/B/C) e S₃ (fator estatístico/ocupação), determinando a velocidade característica V_k e a pressão dinâmica q (kN/m² e kgf/m²).
 - **Geometria Paramétrica e Tipologias Estruturais:** Suporte a galpões com telhado a duas águas simétrico (Tabela 7), uma água (Tabela 8), coberturas em arco/abóbadas cilíndricas, sheds industriais com lanternim e marquises isoladas. Determinação automatizada de coeficientes de pressão externa (Cpe) para paredes e telhados com zonas de alta sucção nas bordas e oitões.
 - **Aberturas, Permeabilidade e Coeficiente Interno (Cpi):** Modelagem de faces permeáveis e aberturas dominantes, cálculo das combinações críticas de sobrepressão e sucção/arrancamento (Δp) e conversão em cargas distribuídas lineares (kN/m) para pórticos e terças prontas para softwares de análise matricial (Ftool, SAP2000, CYPE, Eberick).
@@ -294,7 +294,7 @@ Plataforma desktop de engenharia estrutural nativa em **Rust (2021/2024)** com i
 - **100% Local-First & Offline:** Totalmente autônomo, sem telemetria, sem nuvem e sem bibliotecas externas pesadas.
 - [Repositório GitHub: EoloPlatform_rs](https://github.com/fernandoncidade/EoloPlatform_rs)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NHTCM7PZ9MM)
-- ![Rust](https://img.shields.io/badge/Rust-2021%2F2024-dea584?logo=rust) ![egui](https://img.shields.io/badge/GUI-egui%20%2F%20eframe-orange) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![ABNT NBR 6123](https://img.shields.io/badge/Standards-ABNT%20NBR%206123%3A2023-blue) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Structural-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![ABNT NBR 6123](https://img.shields.io/badge/Standards-ABNT%20NBR%206123%3A2023-blue) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Structural-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## ⛰️ Destaque de Projeto: GeoEstabil
 
@@ -305,14 +305,14 @@ Plataforma desktop de engenharia estrutural nativa em **Rust (2021/2024)** com i
 </div>
 
 **GeoEstabil**  
-Ferramenta desktop nativa em **Rust (Edição 2021)** com interface gráfica em modo imediato via **egui/eframe** e utilitário de linha de comando (`geoestabil-cli.exe`) para estudo acadêmico, ensino e análise computacional de **estabilidade de taludes**, **empuxos de terra**, **fundações** e **dimensionamento de muros de arrimo** com base nas formulações de referência das normas **ABNT NBR 11682:2009**, **ABNT NBR 6122:2022** e **ABNT NBR 6118:2023**.
-- **Motor de Estabilidade de Taludes com Paralelismo em CPU (`Rayon`):** Métodos de Equilíbrio Limite por Fatias (**Bishop Simplificado** iterativo com $m_\alpha$, **Fellenius** e **Janbu Simplificado** com fator corretivo $f_0$), varredura paramétrica paralela sobre malhas de centros $(X_c, Y_c)$ e raios $R$, múltiplas camadas Mohr-Coulomb ($c', \phi', \gamma, \gamma_{\text{sat}}$), lençol freático (poropressão $u$), sobrecarga ($q$) e **Mapa de Calor (Heatmap FS)** contínuo.
+Ferramenta desktop nativa em **Rust 2024 (`Cargo 1.100.0`)** com interface gráfica em modo imediato via **egui 0.37.0 / eframe 0.37.0** e utilitário de linha de comando (`geoestabil-cli.exe`) para estudo acadêmico, ensino e análise computacional de **estabilidade de taludes**, **empuxos de terra**, **fundações** e **dimensionamento de muros de arrimo** com base nas formulações de referência das normas **ABNT NBR 11682:2009**, **ABNT NBR 6122:2022** e **ABNT NBR 6118:2023**.
+- **Motor de Estabilidade de Taludes com Paralelismo em CPU (`Rayon 1.10.0`):** Métodos de Equilíbrio Limite por Fatias (**Bishop Simplificado** iterativo com $m_\alpha$, **Fellenius** e **Janbu Simplificado** com fator corretivo $f_0$), varredura paramétrica paralela sobre malhas de centros $(X_c, Y_c)$ e raios $R$, múltiplas camadas Mohr-Coulomb ($c', \phi', \gamma, \gamma_{\text{sat}}$), lençol freático (poropressão $u$), sobrecarga ($q$) e **Mapa de Calor (Heatmap FS)** contínuo.
 - **Muros de Contenção e Fundações:** Suporte a **Muros de Flexão em Concreto Armado (Perfil L/T Cantilever)** e **Muros de Gravidade (Concreto Ciclópico / Gabião)** com dente de ancoragem opcional, empuxos ativos e passivos por **Rankine** e **Coulomb**, cunha hidrostática e verificações de Tombamento ($FS \ge 1{,}50$), Deslizamento ($FS \ge 1{,}50$), Excentricidade ($e \le B/6$) e Capacidade de Carga Última por **Hansen/Meyerhof** ($FS \ge 2{,}00$).
 - **Dimensionamento Estrutural em Concreto Armado (ABNT NBR 6118:2023):** Cálculo à flexão simples (Domínio 3 dúctil $\xi \le 0{,}45$), taxa mínima ($\rho_{\min} = 0{,}15\%$), cortante sem estribos ($V_{Rd1} \ge V_d$), estimativa de abertura de fissuras ($w_k \le 0{,}30\text{ mm}$) e sugestão de bitolas comerciais ($\varnothing 8{,}0$ a $\varnothing 25{,}0\text{ mm}$) para **Fuste**, **Ponta** e **Calcanhar**.
-- **Memorial de Cálculo, SVG Vetorial & Persistência Local:** Exportação direta de relatórios em HTML5/PDF (A4), Markdown (`.md`) e perfis vetoriais SVG (`.svg`), manual bilíngue integrado e persistência 100% local e offline em SQLite (`geoestabil.db`) e arquivos `.geoestabil`.
+- **Memorial de Cálculo, SVG Vetorial & Persistência Local:** Exportação direta de relatórios em HTML5/PDF (A4), Markdown (`.md`) e perfis vetoriais SVG (`.svg`), manual bilíngue integrado e persistência 100% local e offline em SQLite 3 (`rusqlite 0.41.0` / `geoestabil.db`) e arquivos `.geoestabil`.
 - [Repositório GitHub: GeoEstabil_rs](https://github.com/fernandoncidade/GeoEstabil_rs)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P9BDZ9RHRC7)
-- ![Rust](https://img.shields.io/badge/Rust-2021-dea584?logo=rust) ![egui](https://img.shields.io/badge/GUI-egui%20%2F%20eframe-orange) ![Rayon](https://img.shields.io/badge/Parallel-Rayon%20CPU-red) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR%2011682%20%7C%206122%20%7C%206118-blue) ![Geotechnical](https://img.shields.io/badge/Engineering-Geotechnical%20%2F%20Civil-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![Rayon 1.10.0](https://img.shields.io/badge/Rayon-1.10.0-red) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR%2011682%20%7C%206122%20%7C%206118-blue) ![Geotechnical](https://img.shields.io/badge/Engineering-Geotechnical%20%2F%20Civil-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 📋 Destaque de Projeto: EisenPo
 
@@ -323,14 +323,14 @@ Ferramenta desktop nativa em **Rust (Edição 2021)** com interface gráfica em 
 </div>
 
 **EisenPo**  
-Aplicação desktop nativa em **C++ e Qt6** para organização e priorização de tarefas com base na Matriz de Eisenhower (Urgente/Importante).
+Aplicação desktop nativa em **C++23 e Qt 6.12.0** (com **SQLite 3**, **CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**) para organização e priorização de tarefas com base na Matriz de Eisenhower (Urgente/Importante).
 - **Quatro Quadrantes Dinâmicos:** Classificação ágil entre tarefas pendentes e concluídas com movimentação automática.
-- **Exportação & Importação:** Suporte a planilhas Excel (XLSX), arquivos PDF estruturados e persistência local segura em JSON.
+- **Exportação & Importação:** Suporte a planilhas Excel (XLSX), arquivos PDF estruturados e persistência local segura em JSON e SQLite 3.
 - **Módulos e Plugins Opcionais:** Inclui módulo de foco Pomodoro com ciclos de trabalho/pausa sincronizados e integração com o Método Feynman para aprendizado e revisão ativa de conceitos.
 - **Visualização Temporal:** Calendário integrado para exibição de tarefas por dia, semana e mês.
 - [Repositório GitHub: EisenPo_cpp](https://github.com/fernandoncidade/EisenPo_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9MW96RN044TT)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
 
 ## 🌟 Destaque de Projeto: Lúmen
 
@@ -341,11 +341,11 @@ Aplicação desktop nativa em **C++ e Qt6** para organização e priorização d
 </div>
 
 **Lúmen**  
-Aplicativo desktop em **C++ e Qt6** voltado para apoiar jovens e adultos neurodivergentes (TEA, TDAH, Dislexia) no estudo, foco e organização pessoal.
+Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (com **SQLite 3** `UnifiedTaskStore`, **CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**) voltado para apoiar jovens e adultos neurodivergentes (TEA, TDAH, Dislexia) no estudo, foco e organização pessoal.
 - Integra leitor acessível com vozes neurais, ferramentas de priorização de tarefas, timers Pomodoro com alertas visuais suaves, mapas mentais e recursos para explicação ativa (Método Feynman).
 - [Repositório GitHub: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9N70CLLMVRPN)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Acessibilidade](https://img.shields.io/badge/Acessibilidade-TEA%20%7C%20TDAH%20%7C%20Dislexia-teal)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Acessibilidade](https://img.shields.io/badge/Acessibilidade-TEA%20%7C%20TDAH%20%7C%20Dislexia-teal)
 
 ## 🗂️ Destaque de Projeto: Eisenhower Organizer
 
@@ -356,10 +356,10 @@ Aplicativo desktop em **C++ e Qt6** voltado para apoiar jovens e adultos neurodi
 </div>
 
 **Eisenhower Organizer**  
-Aplicativo leve e rápido para organizar tarefas usando a Matriz de Eisenhower (Importante/Urgente). Permite criar, classificar, marcar como concluídas e exportar/importar tarefas de forma simples e intuitiva.
+Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (com **SQLite 3** `UnifiedTaskStore`, **CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**) leve e rápido para organizar tarefas usando a Matriz de Eisenhower (Importante/Urgente). Permite criar, classificar, marcar como concluídas e exportar/importar tarefas de forma simples e intuitiva.
 - [Repositório GitHub: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P289X0185C3)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt)
 
 ## 📦 Destaque de Projeto: Compression Manager
 
@@ -370,10 +370,10 @@ Aplicativo leve e rápido para organizar tarefas usando a Matriz de Eisenhower (
 </div>
 
 **Compression Manager**  
-Aplicativo desktop completo para automação de backups e compressão de arquivos. Conta com interface gráfica intuitiva, suporte a múltiplos formatos de arquivamento e perfis rápidos de backup.
+Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (`Core`, `Gui`, `Widgets`, `PrintSupport`, compilado via **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) para automação de backups e compressão de arquivos com criptografia **AES-256**, segregado nas edições **Full** (`RAR, ZIP, 7Z, TAR, WIM` via motores 7-Zip + WinRAR) e **Standart** (`ZIP, 7Z, TAR, WIM` via 7-Zip).
 - [Repositório GitHub: Compression_Manager_cpp](https://github.com/fernandoncidade/Compression_Manager_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PJMT90R953K)
-- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![Qt](https://img.shields.io/badge/GUI-Qt%20Framework-brightgreen?logo=qt)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![AES-256](https://img.shields.io/badge/Encryption-AES--256-red)
 
 ## 💰 Destaque de Projeto: Economia APP
 
@@ -384,10 +384,10 @@ Aplicativo desktop completo para automação de backups e compressão de arquivo
 </div>
 
 **Economia APP**  
-Ferramenta para cálculos financeiros e suporte à disciplina de Engenharia Econômica. Automatiza cálculos de juros simples e compostos, anuidades, gradientes, equivalência de taxas, tabelas de amortização (SAC, Price, SAM), análise de viabilidade de investimentos (VPL / VAUE) e depreciação com memória de cálculo detalhada.
+Ferramenta desktop nativa em **C++23 e Qt 6.12.0** (`Widgets`, `PrintSupport`, `MathRenderer` via `QPainter`, suíte CTest, **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) para cálculos financeiros e suporte à disciplina de Engenharia Econômica. Automatiza cálculos de juros simples e compostos, anuidades, gradientes, equivalência de taxas, tabelas de amortização (SAC, Price, SAM), análise de viabilidade de investimentos (VPL / VAUE) e depreciação com memória de cálculo detalhada.
 - [Repositório GitHub: Economia_APP_cpp](https://github.com/fernandoncidade/Economia_APP_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PLR0KD6KSJJ)
-- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Finanças](https://img.shields.io/badge/Engenharia-Econ%C3%B4mica-green)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Finanças](https://img.shields.io/badge/Engenharia-Econ%C3%B4mica-green)
 
 ## 📚 Destaque de Projeto: Launcher EBook
 
@@ -398,9 +398,9 @@ Ferramenta para cálculos financeiros e suporte à disciplina de Engenharia Econ
 </div>
 
 **Launcher EBook**  
-Aplicação desktop nativa em **C++/Qt6** para catalogar e-books e documentos locais, exibir metadados básicos, gerar estatísticas de acervo e abrir arquivos com aplicativos associados do sistema ou com um executável personalizado.
+Aplicação desktop nativa em **C++23 e Qt 6.12.0** (**CMake 3.28+**, **Ninja 1.13.2**, **MSVC 14.52** / **MinGW-w64 GCC 15.1.0**) para catalogar e-books e documentos locais, exibir metadados básicos, gerar estatísticas de acervo e abrir arquivos com aplicativos associados do sistema ou com um executável personalizado.
 - [Repositório GitHub: Launcher_EBook](https://github.com/fernandoncidade/Launcher_EBook)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Qt6-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt)
 
 ## 👥 Destaque de Projeto: Compare - Following and Follower
 
@@ -411,34 +411,35 @@ Aplicação desktop nativa em **C++/Qt6** para catalogar e-books e documentos lo
 </div>
 
 **Compare - Following and Follower**  
-Aplicativo desktop em Python/PySide6 para comparar, de forma prática e visual, quem você segue e quem te segue no GitHub, transformando grandes listas em relatórios claros para gestão do seu perfil.
+Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `requests 2.34.2`, `urllib3 2.7.0`, empacotado com **Nuitka 4.1.3**) para comparar, de forma prática e visual, quem você segue e quem te segue no GitHub, transformando grandes listas em relatórios claros para gestão do seu perfil.
 - [Repositório GitHub: Compare_Following_Follower](https://github.com/fernandoncidade/Compare_Following_Follower)
-- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![PySide6](https://img.shields.io/badge/PySide6-Qt%20Framework-brightgreen?logo=qt)
+- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![PySide6 6.11.1](https://img.shields.io/badge/PySide6-6.11.1-41CD52?logo=qt)
 
 ## 🎯 Principais Projetos
 
-- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp): Plataforma desktop nativa em C++23 / Qt 6.11.1 / Eigen 3.4.0 / OpenGL 3.3 Core para análise estrutural tridimensional por elementos finitos (1D/2D/3D, estática, modal, flambagem, harmônica, espectral, transiente e não linear geométrica/J2) com auditoria ABNT NBR e CLI (`omniframe-cli.exe`).
-- [**Linceu Lighthouse**](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp): Plataforma desktop nativa em C++23 / Qt 6.11.1 / SQLite WAL para inteligência local sem IA, histórico pesquisável, entropia de Shannon e auditoria determinística de arquivos no Windows com CLI (`linceu-lighthouse-cli.exe`).
-- [**ACL Auditor**](https://github.com/fernandoncidade/ACL_Auditor_cpp): Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB com análise de acesso efetivo e riscos (C++20 / Qt 6.11).
-- [**Munin App**](https://github.com/fernandoncidade/Munin_App_cpp): Visualizador de logs massivos ultraveloz com Win32 Memory-Mapped Files e aceleração SIMD AVX2/SSE4.2 (C++20 / Qt6).
-- [**Huginn Sentinel**](https://github.com/fernandoncidade/HuginnSentinel_rs): Plataforma local em Rust (egui/WGPU/SQLite) para monitoramento em tempo real, inteligência e auditoria determinística do sistema de arquivos do Windows.
-- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Plataforma de engenharia em Rust (egui/WGPU) para cálculo de ações de vento em edificações conforme ABNT NBR 6123:2023 com diagramas de carga 3D.
-- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Plataforma geotécnica e estrutural em Rust (egui/Rayon/SQLite) para estabilidade de taludes, empuxos de terra, fundações e muros de arrimo conforme ABNT NBR 11682:2009, NBR 6122:2022 e NBR 6118:2023.
-- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): Software de alta precisão em C++20/Qt6 para dosagem racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR.
-- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Aplicação desktop em C++/Qt6 para organização e priorização de tarefas pela Matriz de Eisenhower com módulos Pomodoro e Feynman.
-- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Plataforma desktop em C++/Qt6 voltada à acessibilidade cognitiva, foco e estudo para neurodivergentes (TEA, TDAH, Dislexia).
-- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Organizador ágil e leve de tarefas em C++/Qt6 baseado na Matriz de Eisenhower.
-- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Aplicativo completo de backup e compressão de arquivos com interface gráfica intuitiva.
-- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Ferramenta para cálculos financeiros e Engenharia Econômica com passos detalhados e histórico.
-- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): Aplicação desktop em C++/Qt6 para catalogação de e-books e documentos locais.
-- [**Agenda Avaliações Acadêmicas**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): Sistema para gerenciamento de atividades avaliativas em ambientes educacionais, usando PySide6.
-- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Aplicativo desktop para comparar seguidores e seguidos no GitHub.
-- [**Programa Urna Eletrônica**](https://github.com/fernandoncidade/Programa_Urna_Eletronica): Sistema de votação eletrônica em C++, simulando urna com apuração automática.
+- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp): Plataforma desktop nativa em C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3 Core para análise estrutural tridimensional por elementos finitos (1D/2D/3D, estática, modal, flambagem, harmônica, espectral, transiente e não linear geométrica/J2) com auditoria ABNT NBR e CLI (`omniframe-cli.exe`).
+- [**Linceu Lighthouse**](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp): Plataforma desktop nativa em C++23 / Qt 6.12.0 / SQLite 3 WAL para inteligência local sem IA, histórico pesquisável, entropia de Shannon e auditoria determinística de arquivos no Windows com CLI (`linceu-lighthouse-cli.exe`).
+- [**ACL Auditor**](https://github.com/fernandoncidade/ACL_Auditor_cpp): Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB com análise de acesso efetivo e riscos (C++23 / Qt 6.12.0 / SQLite 3).
+- [**Munin App**](https://github.com/fernandoncidade/Munin_App_cpp): Visualizador de logs massivos ultraveloz com Win32 Memory-Mapped Files e aceleração SIMD AVX2/SSE4.2 (C++23 / Qt 6.12.0).
+- [**Huginn Sentinel**](https://github.com/fernandoncidade/HuginnSentinel_rs): Plataforma local em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0 / rusqlite 0.41.0 / notify 8.2.1 / crossbeam-channel 0.5.17) para monitoramento em tempo real, inteligência e auditoria determinística do sistema de arquivos do Windows.
+- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Plataforma de engenharia em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / WGPU / rusqlite 0.41.0) para cálculo de ações de vento em edificações conforme ABNT NBR 6123:2023 com diagramas de carga 3D.
+- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Plataforma geotécnica e estrutural em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / Rayon 1.10.0 / rusqlite 0.41.0) para estabilidade de taludes, empuxos de terra, fundações e muros de arrimo conforme ABNT NBR 11682:2009, NBR 6122:2022 e NBR 6118:2023.
+- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): Software de alta precisão em C++23 / Qt 6.12.0 para dosagem racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR.
+- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Aplicação desktop em C++23 / Qt 6.12.0 para organização e priorização de tarefas pela Matriz de Eisenhower com módulos Pomodoro e Feynman.
+- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Plataforma desktop em C++23 / Qt 6.12.0 voltada à acessibilidade cognitiva, foco e estudo para neurodivergentes (TEA, TDAH, Dislexia).
+- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Organizador ágil e leve de tarefas em C++23 / Qt 6.12.0 baseado na Matriz de Eisenhower.
+- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Aplicativo nativo em C++23 / Qt 6.12.0 de backup e compressão de arquivos (edições Full e Standart com criptografia AES-256).
+- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Ferramenta nativa em C++23 / Qt 6.12.0 para cálculos financeiros e Engenharia Econômica com passos detalhados e histórico.
+- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): Aplicação desktop em C++23 / Qt 6.12.0 para catalogação de e-books e documentos locais.
+- [**Agenda Avaliações Acadêmicas**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): Sistema para gerenciamento de atividades avaliativas em ambientes educacionais, usando Python 3.10+ / PySide6 6.11.0 / ReportLab 4.4.10 / Nuitka 4.0.8.
+- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Aplicativo desktop em Python 3.10+ / PySide6 6.11.1 / Nuitka 4.1.3 para comparar seguidores e seguidos no GitHub.
+- [**Programa Urna Eletrônica**](https://github.com/fernandoncidade/Programa_Urna_Eletronica): Sistema de votação eletrônica em C++20 (CMake 3.29+), simulando urna com apuração automática.
 
 ## 📊 Dashboards de Análise de Dados
-- [Streamlit/Plotly/Pandas Management](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management)
-- [Pareto Diagram/ABC Curve](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve)
-- [TkInter Pareto/ABC](https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve)
+- [Taipy Management Dashboard](https://github.com/fernandoncidade/Dashboard_Taipy) *(Python 3.10+ / Taipy 4.0.2 / Pandas 2.3.3 / Polars 1.34.0 / NumPy 2.3.4)*
+- [Streamlit/Plotly/Pandas Management](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management) *(Python 3.10+ / Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)*
+- [Pareto Diagram/ABC Curve](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve) *(Python 3.10+ / Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)*
+- [TkInter Pareto/ABC](https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve) *(Python 3.10+ / Tkinter / Matplotlib 3.8.2 / Pandas 2.1.4)*
 
 ## 🎓 Formação Acadêmica & Trajetória Autodidata
 
@@ -565,7 +566,7 @@ Aplicativo desktop em Python/PySide6 para comparar, de forma prática e visual, 
 
 ## 🌻 About Me 🌻
 
-Hello, I'm Fernando Nillsson Cidade! Undergraduate student in the Bachelor of Civil Engineering at the Federal University of Paraná (UFPR) — everything I develop stems from an intense self-taught activity and deep scientific and technological curiosity. Self-taught software developer with solid hands-on practice in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C, and Python (3.10+), dedicated to studying and implementing ultra-high-performance native systems architecture, clean and memory-safe code design, advanced data structures and algorithms, multi-core parallelism and SIMD vectorization, cybersecurity and forensic file system auditing, real-time massive log processing, 3D finite element structural (FEA), wind, geotechnical, and concrete technology simulation (ABNT NBR standards), engineering economics, data science, data compression, cognitive accessibility for neurodivergent users, and productivity tooling — combining Qt6, egui/WGPU, OpenGL 3.3 Core, Eigen, the Win32 API, and local relational databases with total data sovereignty (100% offline and zero telemetry).
+Hello, I'm Fernando Nillsson Cidade! Undergraduate student in the Bachelor of Civil Engineering at the Federal University of Paraná (UFPR) — everything I develop stems from an intense self-taught activity and deep scientific and technological curiosity. Self-taught software developer with solid hands-on practice in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions, Cargo 1.100.0), C (C99/C11), and Python (3.10+), dedicated to studying and implementing ultra-high-performance native systems architecture, clean and memory-safe code design, advanced data structures and algorithms, multi-core parallelism and SIMD vectorization, cybersecurity and forensic file system auditing, real-time massive log processing, 3D finite element structural (FEA), wind, geotechnical, and concrete technology simulation (ABNT NBR standards), engineering economics, data science, data compression, cognitive accessibility for neurodivergent users, and productivity tooling — combining Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, the Win32 API, and local relational databases with total data sovereignty (100% offline and zero telemetry).
 
 ## 🚀 Skills
 
@@ -573,7 +574,7 @@ Technical competencies built through 100% self-taught study and driven by intens
 
 <details>
 <summary><b>⚙️ Programming Languages, Compilers &amp; Standards</b> — <a href="skills/linguagens-compiladores.html">🔗 Open dedicated screen</a></summary>
-<p>C++ (C++17, C++20, and C++23 — STL, templates, concepts, std::span, systems and high-performance programming), Rust (2021 and 2024 Editions — strict compile-time memory safety, ownership/borrowing, lifetimes, traits, and native CLI/GUI binaries), C (C99/C11 — binary manipulation, pointers, and low-level algorithms), Python (3.10+ — Type Hints, PEP 8, automation, data science, and desktop applications), Web Technologies (Semantic HTML5, Modern CSS3 with Grid/Flexbox and CSS Variables, Vanilla ES6+ JavaScript), and native build toolchains (MSVC 2022, Clang/LLVM, MinGW-w64/GCC, Cargo/Rustc, CMake, and Git/GitHub).</p>
+<p>C++ (C++17, C++20, and C++23 — STL, templates, concepts, std::span, systems and high-performance programming), Rust (2021 and 2024 Editions, Cargo 1.100.0 — strict compile-time memory safety, ownership/borrowing, lifetimes, traits, and native CLI/GUI binaries), C (C99/C11 — binary manipulation, pointers, and low-level algorithms), Python (3.10+ — Type Hints, PEP 8, automation, data science, and desktop applications), Web Technologies (Semantic HTML5, Modern CSS3 with Grid/Flexbox and CSS Variables, Vanilla ES6+ JavaScript), and native build toolchains (MSVC 14.52 / Visual Studio 2026 &amp; 2022, Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo/Rustc 1.100.0, CMake 3.28+, and Git/GitHub).</p>
 </details>
 
 <details>
@@ -598,7 +599,7 @@ Technical competencies built through 100% self-taught study and driven by intens
 
 <details>
 <summary><b>🎨 Graphical User Interface (GUI) Engineering, GPU Rendering &amp; User Experience</b> — <a href="skills/interfaces-graficas-gpu.html">🔗 Open dedicated screen</a></summary>
-<p>Native desktop development with Qt 6 and Qt 6.11 (Qt Widgets, Qt Charts, QGraphicsView/QGraphicsScene, QPainter, QPdfWriter, QPalette, advanced QSS styling, and Windows 11 Desktop Window Manager / Mica integration), immediate-mode reactive interfaces in Rust with egui/eframe, hardware-accelerated 2D/3D GPU graphics rendering (OpenGL 3.3 Core with GLSL 330 Phong, up to 200% SSAA, 16× MSAA, and Shader SDF, alongside WGPU, DirectX 12, and Vulkan for 3D FEA models, interactive structural wireframes, chromatic vector load diagrams, and heatmaps at a steady 60 FPS), as well as PySide6, PyQt6, and Tkinter in Python with native Light/Dark theme support and crisp vector scaling on HiDPI/4K displays.</p>
+<p>Native desktop development with Qt 6.12.0 (Qt Widgets, Qt Charts, QGraphicsView/QGraphicsScene, QPainter, QPdfWriter, QPalette, advanced QSS styling, and Windows 11 Desktop Window Manager / Mica integration), immediate-mode reactive interfaces in Rust with egui 0.37 / eframe 0.37, hardware-accelerated 2D/3D GPU graphics rendering (OpenGL 3.3 Core with GLSL 330 Phong, up to 200% SSAA, 16× MSAA, and Shader SDF, alongside WGPU, DirectX 12, and Vulkan for 3D FEA models, interactive structural wireframes, chromatic vector load diagrams, and heatmaps at a steady 60 FPS), as well as PySide6 6.11, PyQt6, and Tkinter in Python with native Light/Dark theme support and crisp vector scaling on HiDPI/4K displays.</p>
 </details>
 
 <details>
@@ -654,14 +655,14 @@ Technical competencies built through 100% self-taught study and driven by intens
 </div>
 
 **OmniFrame 3D**  
-Native Windows 3D Finite Element structural engineering desktop suite (**3D Space Frame & Truss FEA Suite**) built in **modern C++23 (Qt-free `OmniFrameKernel`)**, **Qt 6.11.1**, **Eigen 3.4.0**, and **OpenGL 3.3 Core Profile**.
+Native Windows 3D Finite Element structural engineering desktop suite (**3D Space Frame & Truss FEA Suite**) built in **modern C++23 (Qt-free `OmniFrameKernel`)**, **Qt 6.12.0**, **Eigen 3.4.0**, and **OpenGL 3.3 Core Profile** (built with **CMake 3.28+** / **MSVC 14.52** / **MinGW-w64 GCC 15.1.0**).
 - **Unified 1D/2D/3D Formulation & Multi-Physics Solvers:** 3D Euler-Bernoulli / Timoshenko frames & trusses (12 DOFs per member, Roll angle, static hinge condensation, and nodal spring supports $k$), Mindlin/DKT shells (`Tri3`, `Quad4`, `Quad8`), hexa/tetra solids (`Tet4`, `Tet10`, `Hex8`, `Hex20`), and parametric mesh generation (`MeshGenerator`), supporting **Linear Static**, **Modal**, **Linear Buckling** (with initial imperfection seeding), **Harmonic FRF Sweep**, **Response Spectrum**, **Transient/Seismic (`Newmark-Beta` / `HHT-Alpha`)**, **Geometric Nonlinear (`P-Delta` / `3D Corotational` / `Arc-Length`)**, and **J2 Plasticity**.
 - **Sparse Linear Suite & Continuous Hermite Recovery:** Double-precision `LinearSolverSuite` (`SimplicialLDLT` AMD, `SimplicialLLT`, `SparseLU`, `ConjugateGradient`, `BiCGSTAB`) with automatic kinematic mechanism detection, global equilibrium check ($\sum F = 0, \sum M = 0$), exact continuous internal force recovery via **cubic Hermite polynomials** ($N, V_y, V_z, T_x, M_y, M_z$), **von Mises Stress Contour**, **3D Clip Planes**, **DCR utilization contours**, and modal/deformed animation.
-- **OpenGL 3.3 Core Viewport & Adaptive Qt 6.11.1 UI:** GLSL 330 Phong pipeline with **SSAA up to 200% (`2.00×`)**, **GPU MSAA up to `16×`**, **Catmull-Rom 16-tap downsampling with CAS sharpening**, and **Shader SDF** anti-aliased lines, 3D Raycasting selection, collapsible dock panels (`-90°` rotated side Inspector and bottom Result Tables), live Language (`en-US` / `pt-BR`) and Theme (`Dark` / `Light`) switching, and a **30-step Interactive Guided Session (`F2`)** with WPM reading paces.
+- **OpenGL 3.3 Core Viewport & Adaptive Qt 6.12.0 UI:** GLSL 330 Phong pipeline with **SSAA up to 200% (`2.00×`)**, **GPU MSAA up to `16×`**, **Catmull-Rom 16-tap downsampling with CAS sharpening**, and **Shader SDF** anti-aliased lines, 3D Raycasting selection, collapsible dock panels (`-90°` rotated side Inspector and bottom Result Tables), live Language (`en-US` / `pt-BR`) and Theme (`Dark` / `Light`) switching, and a **30-step Interactive Guided Session (`F2`)** with WPM reading paces.
 - **ABNT NBR Audit, Interoperability & CLI:** ULS/SLS load combinations (`LoadSystem`), normative verification (`NBR 6118:2023`, `NBR 6120:2019`, `NBR 6122:2022`, `NBR 6123:2023`, `NBR 7480:2022`, and `NBR 8800:2024`), `.omniframe` JSON Schema `2.1.0`, **DXF / IFC4 / VTK / CSV** export, **A4 PDF / HTML / Markdown** engineering reports, integrated Windows CLI **`omniframe-cli.exe`**, and **20 modular CTest suites** with **100% Local-First Offline** execution.
 - [GitHub Repository: OmniFrame3D_cpp](https://github.com/fernandoncidade/OmniFrame3D_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P67Q1S3Z021)
-- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.11.1](https://img.shields.io/badge/Qt-6.11.1-brightgreen?logo=qt) ![Eigen 3.4.0](https://img.shields.io/badge/Eigen-3.4.0-d9534f) ![OpenGL 3.3 Core](https://img.shields.io/badge/OpenGL-3.3_Core-5586A4?logo=opengl) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR_8800_%7C_NBR_6118-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Eigen 3.4.0](https://img.shields.io/badge/Eigen-3.4.0-d9534f) ![OpenGL 3.3 Core](https://img.shields.io/badge/OpenGL-3.3_Core-5586A4?logo=opengl) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR_8800_%7C_NBR_6118-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🏮 Project Highlight: Linceu Lighthouse
 
@@ -672,14 +673,14 @@ Native Windows 3D Finite Element structural engineering desktop suite (**3D Spac
 </div>
 
 **Linceu Lighthouse**  
-Native Windows desktop application engineered in **C++23 and Qt 6.11.1** (`Cpp23ModernCore.h`, `std::jthread`/`std::stop_token`, `std::expected`, `std::format`, and `constexpr O(log n)` lookup tables) providing AI-free file intelligence, searchable history, and deterministic auditing.
+Native Windows desktop application engineered in **C++23 and Qt 6.12.0** (`Cpp23ModernCore.h`, `std::jthread`/`std::stop_token`, `std::expected`, `std::format`, and `constexpr O(log n)` lookup tables; built with **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) providing AI-free file intelligence, searchable history, and deterministic auditing.
 - **Semantic Monitoring & Cooperative Concurrency:** Asynchronous Win32 capture (`ReadDirectoryChangesW`) backed by `std::jthread`/`std::stop_token`, 16-item chunked scanning, and true semantic correlation for `RENAMED` and `MOVED` operations.
 - **Single-Pass SHA-256 & Shannon Entropy:** Combined hashing and entropy anomaly detection in one read pass (`≥ 7.25 bits/byte`, triggering `entropia_anomala_payload` +15 risk points), quarantine, and safe recovery via `std::expected` APIs.
-- **AI-Free Intelligence, SQLite WAL & 17 Native Charts:** Local SQLite WAL database capturing 30+ before/after metadata categories, single-pass `WelfordAccumulator` statistics, deterministic `<=>` tie-breaking, and 17 native visualizations (`QPainter`, `QOpenGLWidget`, Qt Quick).
+- **AI-Free Intelligence, SQLite 3 WAL & 17 Native Charts:** Local SQLite 3 WAL database capturing 30+ before/after metadata categories, single-pass `WelfordAccumulator` statistics, deterministic `<=>` tie-breaking, and 17 native visualizations (`QPainter`, `QOpenGLWidget`, Qt Quick).
 - **6-Format Export, CLI, 6 Languages & Sovereign Privacy:** Native export to `.xlsx` (custom OpenXML), `.csv`, `.txt`, `.json`, `.xml`, and `.db`, `linceu-lighthouse-cli.exe` (`scan`/`metadata`), 6 built-in languages, GNU AGPLv3 open-source license, and 100% Local-First Offline execution (zero cloud, zero telemetry).
 - [GitHub Repository: Linceu_Lighthouse_cpp](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NN8Z5Z700TM)
-- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.11.1](https://img.shields.io/badge/Qt-6.11.1-brightgreen?logo=qt) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🛡️ Project Highlight: ACL Auditor
 
@@ -690,14 +691,14 @@ Native Windows desktop application engineered in **C++23 and Qt 6.11.1** (`Cpp23
 </div>
 
 **ACL Auditor**  
-Enterprise-grade Windows NTFS and SMB permission auditor and security risk analyzer engineered in **C++20 and Qt 6.11**.
+Enterprise-grade Windows NTFS and SMB permission auditor and security risk analyzer engineered in **C++23 and Qt 6.12.0** (with **SQLite 3**, **CMake 3.28+**, **MSVC 14.52**, and **MinGW-w64 GCC 15.1.0**).
 - **Effective Access Explanation:** Decodes causal permission access for any user or group, simulating token evaluation, nested groups, and inheritance chains.
 - **Risk & Vulnerability Detection:** Discovers security misconfigurations, world-writable directories, orphaned SIDs, and privilege escalation vectors in Windows services (unquoted service paths, writable executables).
 - **Safe Remediation with Guaranteed Rollback:** Generates auditable PowerShell/batch scripts enforcing mandatory backups (`icacls /save`) and guaranteed restoration (`icacls /restore`).
 - **Auditable Reports:** Comprehensive snapshots and technical exports formatted in HTML and PDF.
 - [GitHub Repository: ACL_Auditor_cpp](https://github.com/fernandoncidade/ACL_Auditor_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NX5XZLL8WXW)
-- ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus) ![Qt 6.11](https://img.shields.io/badge/Qt-6.11-brightgreen?logo=qt) ![NTFS & SMB](https://img.shields.io/badge/Windows-NTFS%20%26%20SMB-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![NTFS & SMB](https://img.shields.io/badge/Windows-NTFS%20%26%20SMB-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## ⚡ Project Highlight: Munin App
 
@@ -708,7 +709,7 @@ Enterprise-grade Windows NTFS and SMB permission auditor and security risk analy
 </div>
 
 **Munin App**  
-High-performance massive log reader and diagnostic analyzer for Windows, designed natively in **C++20 with Qt6**.
+High-performance massive log reader and diagnostic analyzer for Windows, designed natively in **C++23 with Qt 6.12.0** (**CMake 3.28+**, **MSVC 14.52**, and **MinGW-w64 GCC 15.1.0**).
 - **Instant Gigabyte File Opening:** Zero-copy on-demand paging via Win32 *Memory-Mapped Files* (`CreateFileMappingW` and `MapViewOfFile`), eliminating RAM exhaustion.
 - **SIMD Indexing > 3 GB/s:** High-speed vector parsing with AVX2 and SSE4.2 instructions and scalar fallback to index line offsets in milliseconds.
 - **Multi-Core Parallel Search:** Partitioned search across all CPU logical cores with JIT Regex matching and instant line filtering.
@@ -716,7 +717,7 @@ High-performance massive log reader and diagnostic analyzer for Windows, designe
 - **Hierarchical JSON Inspector:** Interactive syntax-highlighted tree panel for modern structured logs.
 - [GitHub Repository: Munin_App_cpp](https://github.com/fernandoncidade/Munin_App_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PP4GVHR5THC)
-- ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![SIMD AVX2](https://img.shields.io/badge/SIMD-AVX2%20%2F%20SSE4.2-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![SIMD AVX2](https://img.shields.io/badge/SIMD-AVX2%20%2F%20SSE4.2-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🦅 Project Highlight: Huginn Sentinel
 
@@ -727,14 +728,14 @@ High-performance massive log reader and diagnostic analyzer for Windows, designe
 </div>
 
 **Huginn Sentinel**  
-Native desktop platform built in **Rust (2021/2024)** featuring immediate-mode GUI via **egui/eframe** and hardware acceleration (WGPU/OpenGL) for total forensic visibility, structured history, and deterministic auditing over the Windows file system.
-- **Continuous Real-Time Monitoring:** Captures system events via asynchronous Win32 APIs (`ReadDirectoryChangesW`, `notify` engine, and `crossbeam-channel` queues) with true semantic correlation for `RENAMED` and `MOVED` operations without false delete noise.
-- **Searchable History & AI-Free Intelligence:** Automatic local SQLite database in WAL mode with decoupled background writes via `DbWriter`, indexing 58 comprehensive metadata categories before and after each change, volumetric dispersion boxplot analytics, and 17 native charts.
+Native desktop platform built in **Rust 2024 (`Cargo 1.100.0`)** featuring immediate-mode GUI via **egui 0.37.0 / eframe 0.37.0** and hardware acceleration (OpenGL/WGPU) for total forensic visibility, structured history, and deterministic auditing over the Windows file system.
+- **Continuous Real-Time Monitoring:** Captures system events via asynchronous Win32 APIs (`ReadDirectoryChangesW`, `notify 8.2.1` engine, and `crossbeam-channel 0.5.17` queues) with true semantic correlation for `RENAMED` and `MOVED` operations without false delete noise.
+- **Searchable History & AI-Free Intelligence:** Automatic local SQLite 3 database in WAL mode (`rusqlite 0.41.0` with decoupled background writes via `DbWriter`), indexing 58 comprehensive metadata categories before and after each change, volumetric dispersion boxplot analytics, and 17 native charts.
 - **Security, Integrity & Forensic Evidence:** Cryptographic baseline with SHA-256 hashes, deterministic risk scoring (0–100), safe file quarantine, and forensic evidence packaging (XLSX, CSV, JSON, XML, TXT, and raw SQLite).
 - **100% Local & Offline (Local-First):** Zero cloud, zero telemetry, no mandatory accounts, and no AI/LLM models — absolute privacy and data sovereignty.
 - [GitHub Repository: HuginnSentinel_rs](https://github.com/fernandoncidade/HuginnSentinel_rs)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NHQTGB26LMK)
-- ![Rust](https://img.shields.io/badge/Rust-2021%2F2024-dea584?logo=rust) ![egui](https://img.shields.io/badge/GUI-egui%20%2F%20eframe-orange) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🏗️ Project Highlight: Concrete Mix Designer
 
@@ -745,7 +746,7 @@ Native desktop platform built in **Rust (2021/2024)** featuring immediate-mode G
 </div>
 
 **Concrete Mix Designer**  
-High-precision civil engineering desktop application engineered in **C++20 and Qt6** for experimental and rational Portland cement concrete proportioning via the **IPT/EPUSP Method** (Helene & Terzian, 1992).
+High-precision civil engineering desktop application engineered in **C++23 and Qt 6.12.0** (`QtWidgets`, `Qt Charts`, `OpenGLWidgets`, `Sql`; built with **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) for experimental and rational Portland cement concrete proportioning via the **IPT/EPUSP Method** (Helene & Terzian, 1992).
 - **Complete Mathematical Modeling:** Rigorous integration of Abrams' exponential/polynomial laws, Lyse's linear law, and Molinari's hyperbolic law, coarse aggregate binary packing optimization, and experimental dry mortar content ($\alpha$) analysis.
 - **IPT 4-Quadrant Dosage Diagram:** Interactive regression curve rendering via Qt Charts with high-resolution vector export (PNG and PDF).
 - **Automated Normative Compliance:** Instant verification against Brazilian standards: ABNT NBR 12655:2022, NBR 6118:2023, NBR 7211:2022, NBR 7212:2025, and NBR 8953:2015.
@@ -753,7 +754,7 @@ High-precision civil engineering desktop application engineered in **C++20 and Q
 - **Engineering Calculation Reports:** Automated engineering calculation memorial generation with native export to PDF (A4 300 DPI), HTML5, and Markdown (.md).
 - [GitHub Repository: Concrete_Mix_Designer_cpp](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PB3M1HPF8M4)
-- ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Concrete-orange) ![NBR](https://img.shields.io/badge/Standards-ABNT%20NBR-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Concrete-orange) ![NBR](https://img.shields.io/badge/Standards-ABNT%20NBR-blue) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 💨 Project Highlight: Eolo Platform
 
@@ -764,7 +765,7 @@ High-precision civil engineering desktop application engineered in **C++20 and Q
 </div>
 
 **Eolo Platform**  
-High-performance structural engineering desktop application written in native **Rust (2021/2024)** featuring immediate-mode GUI via **egui/eframe** and hardware acceleration (WGPU/GPU) for calculating, simulating, and verifying **wind actions on buildings** in strict compliance with Brazilian codes **ABNT NBR 6123:2023** and **ABNT NBR 8800:2024**.
+High-performance structural engineering desktop application written in native **Rust 2024 (`Cargo 1.100.0`)** featuring immediate-mode GUI via **egui 0.37.0 / eframe 0.37.0**, SQLite 3 storage (`rusqlite 0.41.0`), and hardware acceleration (WGPU/GPU) for calculating, simulating, and verifying **wind actions on buildings** in strict compliance with Brazilian codes **ABNT NBR 6123:2023** and **ABNT NBR 8800:2024**.
 - **Meteorological Parameters & Wind Factors:** Basic wind speed V₀ via isopleth map lookups and integrated official FAB weather station datasets (Table C.1), factors S₁ (topographic relief), S₂ (terrain roughness categories I to V and dimensional classes A/B/C), and S₃ (occupancy statistical factor), evaluating characteristic wind speed V_k and dynamic pressure q (kN/m² and kgf/m²).
 - **Parametric Geometry & Roof Typologies:** Sizing and analysis for symmetric duo-pitch gable warehouses (Table 7), mono-pitch roofs (Table 8), curved cylindrical arch vaults, industrial sawtooth sheds with ridge monitors, and isolated canopies. Automated derivation of external pressure coefficients (Cpe) for walls and roofs with leading-edge high suction zones.
 - **Openings, Permeability & Internal Pressure (Cpi):** Accurate modeling of permeable wall ratios and dominant openings, establishing critical governing pressure/suction load combinations (Δp) and converting them into distributed linear reactions (kN/m) for columns, rafters, and purlins formatted for matrix structural analysis software (Ftool, SAP2000, CYPE, Robot, Eberick).
@@ -773,7 +774,7 @@ High-performance structural engineering desktop application written in native **
 - **100% Local-First & Offline:** Completely standalone, zero telemetry, no cloud dependencies, and no heavy runtime overhead.
 - [GitHub Repository: EoloPlatform_rs](https://github.com/fernandoncidade/EoloPlatform_rs)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NHTCM7PZ9MM)
-- ![Rust](https://img.shields.io/badge/Rust-2021%2F2024-dea584?logo=rust) ![egui](https://img.shields.io/badge/GUI-egui%20%2F%20eframe-orange) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![ABNT NBR 6123](https://img.shields.io/badge/Standards-ABNT%20NBR%206123%3A2023-blue) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Structural-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![ABNT NBR 6123](https://img.shields.io/badge/Standards-ABNT%20NBR%206123%3A2023-blue) ![Civil Engineering](https://img.shields.io/badge/Engineering-Civil%20%2F%20Structural-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## ⛰️ Project Highlight: GeoEstabil
 
@@ -784,14 +785,14 @@ High-performance structural engineering desktop application written in native **
 </div>
 
 **GeoEstabil**  
-Native desktop application built in **Rust (2021 Edition)** featuring immediate-mode GUI via **egui/eframe** and a standalone command-line utility (`geoestabil-cli.exe`) for academic study, teaching, and computational analysis of **slope stability**, **earth pressures**, **foundations**, and **retaining wall design** grounded in the reference formulations of Brazilian standards **ABNT NBR 11682:2009**, **ABNT NBR 6122:2022**, and **ABNT NBR 6118:2023**.
-- **Slope Stability Engine with CPU Parallelism (`Rayon`):** Limit Equilibrium Slice Methods (**Simplified Bishop** iterative with $m_\alpha$, **Fellenius**, and **Simplified Janbu** with correction factor $f_0$), parallel parametric sweep across configurable $(X_c, Y_c, R)$ meshes, multi-layer Mohr-Coulomb strata ($c', \phi', \gamma, \gamma_{\text{sat}}$), phreatic water table (pore pressure $u$), crest surcharge ($q$), and continuous **FS Heatmap** rendering.
+Native desktop application built in **Rust 2024 (`Cargo 1.100.0`)** featuring immediate-mode GUI via **egui 0.37.0 / eframe 0.37.0** and a standalone command-line utility (`geoestabil-cli.exe`) for academic study, teaching, and computational analysis of **slope stability**, **earth pressures**, **foundations**, and **retaining wall design** grounded in the reference formulations of Brazilian standards **ABNT NBR 11682:2009**, **ABNT NBR 6122:2022**, and **ABNT NBR 6118:2023**.
+- **Slope Stability Engine with CPU Parallelism (`Rayon 1.10.0`):** Limit Equilibrium Slice Methods (**Simplified Bishop** iterative with $m_\alpha$, **Fellenius**, and **Simplified Janbu** with correction factor $f_0$), parallel parametric sweep across configurable $(X_c, Y_c, R)$ meshes, multi-layer Mohr-Coulomb strata ($c', \phi', \gamma, \gamma_{\text{sat}}$), phreatic water table (pore pressure $u$), crest surcharge ($q$), and continuous **FS Heatmap** rendering.
 - **Retaining Walls & Foundations:** Supports **Reinforced Concrete Cantilever Walls (L/T Profile)** and **Gravity Walls (Cyclopean Concrete / Gabion)** with optional base shear key, active/passive earth pressures via **Rankine** and **Coulomb**, hydrostatic wedge, and checks for Overturning ($FS \ge 1.50$), Sliding ($FS \ge 1.50$), Middle-Third Eccentricity ($e \le B/6$), and Ultimate Bearing Capacity via **Hansen/Meyerhof** ($FS \ge 2.00$).
 - **Reinforced Concrete Structural Sizing (ABNT NBR 6118:2023):** Flexural sizing calculation (ductile Domain 3 $\xi \le 0.45$), minimum steel ratio ($\rho_{\min} = 0.15\%$), unreinforced shear check ($V_{Rd1} \ge V_d$), crack-width estimation ($w_k \le 0.30\text{ mm}$), and commercial rebar suggestions ($\varnothing 8.0$ to $\varnothing 25.0\text{ mm}$) across **Stem**, **Toe**, and **Heel**.
-- **Calculation Memorial, Vector SVG & Local Persistence:** Direct export of study reports to HTML5/PDF (A4), Markdown (`.md`), and vector SVG profiles (`.svg`), integrated searchable bilingual manual, and 100% local offline persistence in SQLite (`geoestabil.db`) and `.geoestabil` files.
+- **Calculation Memorial, Vector SVG & Local Persistence:** Direct export of study reports to HTML5/PDF (A4), Markdown (`.md`), and vector SVG profiles (`.svg`), integrated searchable bilingual manual, and 100% local offline persistence in SQLite 3 (`rusqlite 0.41.0` / `geoestabil.db`) and `.geoestabil` files.
 - [GitHub Repository: GeoEstabil_rs](https://github.com/fernandoncidade/GeoEstabil_rs)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P9BDZ9RHRC7)
-- ![Rust](https://img.shields.io/badge/Rust-2021-dea584?logo=rust) ![egui](https://img.shields.io/badge/GUI-egui%20%2F%20eframe-orange) ![Rayon](https://img.shields.io/badge/Parallel-Rayon%20CPU-red) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR%2011682%20%7C%206122%20%7C%206118-blue) ![Geotechnical](https://img.shields.io/badge/Engineering-Geotechnical%20%2F%20Civil-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
+- ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![Rayon 1.10.0](https://img.shields.io/badge/Rayon-1.10.0-red) ![ABNT NBR](https://img.shields.io/badge/Standards-NBR%2011682%20%7C%206122%20%7C%206118-blue) ![Geotechnical](https://img.shields.io/badge/Engineering-Geotechnical%20%2F%20Civil-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 📋 Project Highlight: EisenPo
 
@@ -802,14 +803,14 @@ Native desktop application built in **Rust (2021 Edition)** featuring immediate-
 </div>
 
 **EisenPo**  
-Native desktop productivity application in **C++ and Qt6** for organizing and prioritizing tasks through the Eisenhower Matrix (Urgent/Important).
+Native desktop productivity application in **C++23 and Qt 6.12.0** (with **SQLite 3**, **CMake 3.28+**, **MSVC 14.52**, and **MinGW-w64 GCC 15.1.0**) for organizing and prioritizing tasks through the Eisenhower Matrix (Urgent/Important).
 - **Four Dynamic Quadrants:** Agile sorting between pending and completed tasks with automatic list transitions.
-- **Export & Import Support:** Full support for Excel spreadsheets (XLSX), structured PDF files, and persistent local JSON.
+- **Export & Import Support:** Full support for Excel spreadsheets (XLSX), structured PDF files, and persistent local JSON and SQLite 3.
 - **Optional Plugins & Modules:** Dedicated Pomodoro focus module with synchronized work/break intervals and Feynman Technique integration for conceptual study and active review.
 - **Calendar & Timeline View:** Visual inspection of scheduled tasks by day, week, and month.
 - [GitHub Repository: EisenPo_cpp](https://github.com/fernandoncidade/EisenPo_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9MW96RN044TT)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
 
 ## 🌟 Project Highlight: Lúmen
 
@@ -820,11 +821,11 @@ Native desktop productivity application in **C++ and Qt6** for organizing and pr
 </div>
 
 **Lúmen**  
-Desktop application built in **C++ and Qt6** designed to assist neurodivergent students and professionals (ASD, ADHD, Dyslexia) in studying, focusing, and task management.
+Native desktop application built in **C++23 and Qt 6.12.0** (with **SQLite 3** `UnifiedTaskStore`, **CMake 3.28+**, **MSVC 14.52**, and **MinGW-w64 GCC 15.1.0**) designed to assist neurodivergent students and professionals (ASD, ADHD, Dyslexia) in studying, focusing, and task management.
 - Integrates an accessible reader with neural voice support, prioritization utilities, Pomodoro timers with gentle visual cues, mind mapping, and active explanation tools (Feynman Method).
 - [GitHub Repository: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9N70CLLMVRPN)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt) ![Accessibility](https://img.shields.io/badge/Accessibility-ASD%20%7C%20ADHD%20%7C%20Dyslexia-teal)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Accessibility](https://img.shields.io/badge/Accessibility-ASD%20%7C%20ADHD%20%7C%20Dyslexia-teal)
 
 ## 🗂️ Project Highlight: Eisenhower Organizer
 
@@ -835,10 +836,10 @@ Desktop application built in **C++ and Qt6** designed to assist neurodivergent s
 </div>
 
 **Eisenhower Organizer**  
-Lightweight and agile task manager based on the Eisenhower Matrix (Important/Urgent). Allows creating, categorizing, marking as completed, and importing/exporting tasks with speed and simplicity.
+Lightweight and agile native **C++23 and Qt 6.12.0** task manager (**SQLite 3** `UnifiedTaskStore`, **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) based on the Eisenhower Matrix (Important/Urgent). Allows creating, categorizing, marking as completed, and importing/exporting tasks with speed and simplicity.
 - [GitHub Repository: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P289X0185C3)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt)
 
 ## 📦 Project Highlight: Compression Manager
 
@@ -849,10 +850,10 @@ Lightweight and agile task manager based on the Eisenhower Matrix (Important/Urg
 </div>
 
 **Compression Manager**  
-Comprehensive desktop application for automated backups and file compression with an intuitive user interface and multiformat archive support.
+Native **C++23 and Qt 6.12.0** (`Core`, `Gui`, `Widgets`, `PrintSupport`; built with **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) desktop application for automated backups and file compression with **AES-256** encryption, split across **Full** (`RAR, ZIP, 7Z, TAR, WIM` via 7-Zip + WinRAR engines) and **Standart** (`ZIP, 7Z, TAR, WIM` via 7-Zip) editions.
 - [GitHub Repository: Compression_Manager_cpp](https://github.com/fernandoncidade/Compression_Manager_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PJMT90R953K)
-- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![Qt](https://img.shields.io/badge/GUI-Qt%20Framework-brightgreen?logo=qt)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![AES-256](https://img.shields.io/badge/Encryption-AES--256-red)
 
 ## 💰 Project Highlight: Economia APP
 
@@ -863,10 +864,10 @@ Comprehensive desktop application for automated backups and file compression wit
 </div>
 
 **Economia APP**  
-Study and professional calculation aid for Engineering Economics. Automates frequent financial computations (simple/compound interest, annuities, gradients, rate equivalence, amortization schedules SAC/Price/SAM, NPV, EUAW, and depreciation) with step-by-step solution history.
+Native **C++23 and Qt 6.12.0** (`Widgets`, `PrintSupport`, custom `MathRenderer` via `QPainter`, CTest suite; built with **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) study and professional calculation aid for Engineering Economics. Automates frequent financial computations (simple/compound interest, annuities, gradients, rate equivalence, amortization schedules SAC/Price/SAM, NPV, EUAW, and depreciation) with step-by-step solution history.
 - [GitHub Repository: Economia_APP_cpp](https://github.com/fernandoncidade/Economia_APP_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PLR0KD6KSJJ)
-- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-Language-blue?logo=cplusplus) ![Finance](https://img.shields.io/badge/Engineering-Economics-green)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Finance](https://img.shields.io/badge/Engineering-Economics-green)
 
 ## 📚 Project Highlight: Launcher EBook
 
@@ -877,9 +878,9 @@ Study and professional calculation aid for Engineering Economics. Automates freq
 </div>
 
 **Launcher EBook**  
-C++/Qt6 desktop application for cataloging local e-books and documents, displaying essential metadata, computing collection statistics, and opening files with default system viewers or a custom executable.
+Native **C++23 and Qt 6.12.0** (**CMake 3.28+**, **Ninja 1.13.2**, **MSVC 14.52** / **MinGW-w64 GCC 15.1.0**) desktop application for cataloging local e-books and documents, displaying essential metadata, computing collection statistics, and opening files with default system viewers or a custom executable.
 - [GitHub Repository: Launcher_EBook](https://github.com/fernandoncidade/Launcher_EBook)
-- ![C++](https://img.shields.io/badge/C%2B%2B-Qt6-blue?logo=cplusplus) ![Qt6](https://img.shields.io/badge/Qt6-Framework-brightgreen?logo=qt)
+- ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt)
 
 ## 👥 Project Highlight: Compare - Following and Follower
 
@@ -890,34 +891,35 @@ C++/Qt6 desktop application for cataloging local e-books and documents, displayi
 </div>
 
 **Compare - Following and Follower**  
-Python/PySide6 desktop app to easily audit and compare your GitHub connections (who you follow vs. who follows you back), transforming long follower lists into clean, actionable decisions.
+**Python 3.10+ and PySide6 6.11.1** (`shiboken6 6.11.1`, `requests 2.34.2`, `urllib3 2.7.0`, packaged with **Nuitka 4.1.3**) desktop app to easily audit and compare your GitHub connections (who you follow vs. who follows you back), transforming long follower lists into clean, actionable decisions.
 - [GitHub Repository: Compare_Following_Follower](https://github.com/fernandoncidade/Compare_Following_Follower)
-- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![PySide6](https://img.shields.io/badge/PySide6-Qt%20Framework-brightgreen?logo=qt)
+- ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![PySide6 6.11.1](https://img.shields.io/badge/PySide6-6.11.1-41CD52?logo=qt)
 
 ## 🎯 Main Projects
 
-- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp): Native Windows desktop platform in C++23 / Qt 6.11.1 / Eigen 3.4.0 / OpenGL 3.3 Core for 3D finite element structural analysis (1D/2D/3D, static, modal, buckling, harmonic, spectrum, transient, and geometric nonlinear/J2) with ABNT NBR audit and CLI (`omniframe-cli.exe`).
-- [**Linceu Lighthouse**](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp): Native Windows desktop platform in C++23 / Qt 6.11.1 / SQLite WAL for AI-free local file intelligence, searchable history, single-pass Shannon entropy, and deterministic auditing with CLI (`linceu-lighthouse-cli.exe`).
-- [**ACL Auditor**](https://github.com/fernandoncidade/ACL_Auditor_cpp): Enterprise-grade Windows NTFS & SMB permission auditor with effective access explanation and risk detection (C++20 / Qt 6.11).
-- [**Munin App**](https://github.com/fernandoncidade/Munin_App_cpp): Ultra-fast massive log viewer and analyzer leveraging Win32 Memory-Mapped Files and SIMD acceleration (C++20 / Qt6).
-- [**Huginn Sentinel**](https://github.com/fernandoncidade/HuginnSentinel_rs): Local Rust platform (egui/WGPU/SQLite) for real-time monitoring, intelligence, and deterministic Windows file system auditing.
-- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Structural engineering platform in Rust (egui/WGPU) for calculating wind actions on buildings compliant with ABNT NBR 6123:2023 with 3D load diagrams.
-- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Geotechnical and structural engineering platform in Rust (egui/Rayon/SQLite) for slope stability, earth pressures, foundations, and retaining walls per ABNT NBR 11682:2009, NBR 6122:2022, and NBR 6118:2023.
-- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): High-precision C++20/Qt6 engineering software for rational concrete proportioning via the IPT/EPUSP Method and ABNT NBR standards.
-- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Native C++/Qt6 desktop productivity app for task organization via the Eisenhower Matrix with Pomodoro and Feynman modules.
-- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Native C++/Qt6 desktop platform supporting cognitive accessibility, focus, and study for neurodivergent individuals (ASD, ADHD, Dyslexia).
-- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Lightweight and agile C++/Qt6 task manager built on the Eisenhower Matrix.
-- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Comprehensive backup and file compression application with an intuitive GUI.
-- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Financial and Engineering Economics calculation tool with detailed step-by-step history.
-- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): C++/Qt6 desktop application for cataloging local e-books and documents.
-- [**Academic Evaluations Scheduler**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): System for managing academic assessment activities using PySide6.
-- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Desktop app to compare followers and following on GitHub.
-- [**Electronic Ballot Program**](https://github.com/fernandoncidade/Programa_Urna_Eletronica): Electronic voting system in C++, simulating an electronic ballot box with automatic tallying.
+- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp): Native Windows desktop platform in C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3 Core for 3D finite element structural analysis (1D/2D/3D, static, modal, buckling, harmonic, spectrum, transient, and geometric nonlinear/J2) with ABNT NBR audit and CLI (`omniframe-cli.exe`).
+- [**Linceu Lighthouse**](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp): Native Windows desktop platform in C++23 / Qt 6.12.0 / SQLite 3 WAL for AI-free local file intelligence, searchable history, single-pass Shannon entropy, and deterministic auditing with CLI (`linceu-lighthouse-cli.exe`).
+- [**ACL Auditor**](https://github.com/fernandoncidade/ACL_Auditor_cpp): Enterprise-grade Windows NTFS & SMB permission auditor with effective access explanation and risk detection (C++23 / Qt 6.12.0 / SQLite 3).
+- [**Munin App**](https://github.com/fernandoncidade/Munin_App_cpp): Ultra-fast massive log viewer and analyzer leveraging Win32 Memory-Mapped Files and SIMD AVX2/SSE4.2 acceleration (C++23 / Qt 6.12.0).
+- [**Huginn Sentinel**](https://github.com/fernandoncidade/HuginnSentinel_rs): Local Rust 2024 platform (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0 / rusqlite 0.41.0 / notify 8.2.1 / crossbeam-channel 0.5.17) for real-time monitoring, intelligence, and deterministic Windows file system auditing.
+- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Structural engineering platform in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / WGPU / rusqlite 0.41.0) for calculating wind actions on buildings compliant with ABNT NBR 6123:2023 with 3D load diagrams.
+- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Geotechnical and structural engineering platform in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / Rayon 1.10.0 / rusqlite 0.41.0) for slope stability, earth pressures, foundations, and retaining walls per ABNT NBR 11682:2009, NBR 6122:2022, and NBR 6118:2023.
+- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): High-precision C++23 / Qt 6.12.0 engineering software for rational concrete proportioning via the IPT/EPUSP Method and ABNT NBR standards.
+- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Native C++23 / Qt 6.12.0 desktop productivity app for task organization via the Eisenhower Matrix with Pomodoro and Feynman modules.
+- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Native C++23 / Qt 6.12.0 desktop platform supporting cognitive accessibility, focus, and study for neurodivergent individuals (ASD, ADHD, Dyslexia).
+- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Lightweight and agile C++23 / Qt 6.12.0 task manager built on the Eisenhower Matrix.
+- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Native C++23 / Qt 6.12.0 backup and file compression application (Full & Standart editions with AES-256 encryption).
+- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Native C++23 / Qt 6.12.0 financial and Engineering Economics calculation tool with detailed step-by-step history.
+- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): Native C++23 / Qt 6.12.0 desktop application for cataloging local e-books and documents.
+- [**Academic Evaluations Scheduler**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): System for managing academic assessment activities using Python 3.10+ / PySide6 6.11.0 / ReportLab 4.4.10 / Nuitka 4.0.8.
+- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Desktop app in Python 3.10+ / PySide6 6.11.1 / Nuitka 4.1.3 to compare followers and following on GitHub.
+- [**Electronic Ballot Program**](https://github.com/fernandoncidade/Programa_Urna_Eletronica): Electronic voting system in C++20 (CMake 3.29+), simulating an electronic ballot box with automatic tallying.
 
 ## 📊 Data Analysis Dashboards
-- [Streamlit/Plotly/Pandas Management](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management)
-- [Pareto Diagram/ABC Curve](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve)
-- [TkInter Pareto/ABC](https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve)
+- [Taipy Management Dashboard](https://github.com/fernandoncidade/Dashboard_Taipy) *(Python 3.10+ / Taipy 4.0.2 / Pandas 2.3.3 / Polars 1.34.0 / NumPy 2.3.4)*
+- [Streamlit/Plotly/Pandas Management](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management) *(Python 3.10+ / Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)*
+- [Pareto Diagram/ABC Curve](https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve) *(Python 3.10+ / Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)*
+- [TkInter Pareto/ABC](https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve) *(Python 3.10+ / Tkinter / Matplotlib 3.8.2 / Pandas 2.1.4)*
 
 ## 🎓 Academic Background & Self-Taught Journey
 

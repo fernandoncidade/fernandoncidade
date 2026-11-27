@@ -63,68 +63,68 @@
 
   const PAGE_TITLES = {
     'omniframe-3d.html': {
-      pt: 'OmniFrame 3D • Análise Estrutural Tridimensional por Elementos Finitos em C++23, Qt 6.11.1, Eigen & OpenGL 3.3',
-      en: 'OmniFrame 3D • 3D Finite Element Structural Analysis in C++23, Qt 6.11.1, Eigen & OpenGL 3.3'
+      pt: 'OmniFrame 3D • Análise Estrutural Tridimensional por Elementos Finitos em C++23, Qt 6.12.0, Eigen 3.4.0 & OpenGL 3.3',
+      en: 'OmniFrame 3D • 3D Finite Element Structural Analysis in C++23, Qt 6.12.0, Eigen 3.4.0 & OpenGL 3.3'
     },
     'linceu-lighthouse.html': {
-      pt: 'Linceu Lighthouse • Auditoria Forense e Monitoramento de Arquivos em C++23 e Qt 6.11.1',
-      en: 'Linceu Lighthouse • Forensic File Audit & Directory Monitoring in C++23 & Qt 6.11.1'
+      pt: 'Linceu Lighthouse • Auditoria Forense e Monitoramento de Arquivos em C++23 e Qt 6.12.0',
+      en: 'Linceu Lighthouse • Forensic File Audit & Directory Monitoring in C++23 & Qt 6.12.0'
     },
     'acl-auditor.html': {
-      pt: 'ACL Auditor • Auditoria de Permissões NTFS e Segurança Corporativa em C++20',
-      en: 'ACL Auditor • NTFS Permissions & Enterprise Security Auditing in C++20'
+      pt: 'ACL Auditor • Auditoria de Permissões NTFS e Segurança Corporativa em C++23 e Qt 6.12.0',
+      en: 'ACL Auditor • NTFS Permissions & Enterprise Security Auditing in C++23 & Qt 6.12.0'
     },
     'munin-app.html': {
-      pt: 'Munin App • Visualizador de Logs Massivos, SIMD e Regex em C++20',
-      en: 'Munin App • Massive Log Viewer, SIMD & Regex in C++20'
+      pt: 'Munin App • Visualizador de Logs Massivos, SIMD e Regex em C++23 e Qt 6.12.0',
+      en: 'Munin App • Massive Log Viewer, SIMD & Regex in C++23 & Qt 6.12.0'
     },
     'eisenpo.html': {
-      pt: 'EisenPo • Matriz de Eisenhower, Pomodoro e Técnica Feynman em C++',
-      en: 'EisenPo • Eisenhower Matrix, Pomodoro & Feynman Technique in C++'
+      pt: 'EisenPo • Matriz de Eisenhower, Pomodoro e Técnica Feynman em C++23 e Qt 6.12.0',
+      en: 'EisenPo • Eisenhower Matrix, Pomodoro & Feynman Technique in C++23 & Qt 6.12.0'
     },
     'lumen.html': {
-      pt: 'Lúmen • Acessibilidade Cognitiva, TEA, TDAH e Método Feynman em C++',
-      en: 'Lumen • Cognitive Accessibility, ASD, ADHD & Feynman Method in C++'
+      pt: 'Lúmen • Acessibilidade Cognitiva, TEA, TDAH e Método Feynman em C++23 e Qt 6.12.0',
+      en: 'Lumen • Cognitive Accessibility, ASD, ADHD & Feynman Method in C++23 & Qt 6.12.0'
     },
     'eisenhower-organizer.html': {
-      pt: 'Eisenhower Organizer • Gestão Ágil e Leve de Prioridades em C++',
-      en: 'Eisenhower Organizer • Lightweight & Fast Priority Management in C++'
+      pt: 'Eisenhower Organizer • Gestão Ágil e Leve de Prioridades em C++23 e Qt 6.12.0',
+      en: 'Eisenhower Organizer • Lightweight & Fast Priority Management in C++23 & Qt 6.12.0'
     },
     'compression-manager.html': {
-      pt: 'COMPRESSION MANAGER • Automação de Backups e Compactação AES-256 em Python e Qt',
-      en: 'COMPRESSION MANAGER • Automated Backup & AES-256 Compression in Python & Qt'
+      pt: 'COMPRESSION MANAGER • Automação de Backups e Compactação AES-256 em C++23 e Qt 6.12.0',
+      en: 'COMPRESSION MANAGER • Automated Backup & AES-256 Compression in C++23 & Qt 6.12.0'
     },
     'economia-app.html': {
-      pt: 'Economia APP • Engenharia Econômica, VPL, TIR e Amortização SAC/Price',
-      en: 'Economia APP • Engineering Economics, NPV, IRR & Amortization SAC/Price'
+      pt: 'Economia APP • Engenharia Econômica, VPL, TIR e Amortização SAC/Price em C++23 e Qt 6.12.0',
+      en: 'Economia APP • Engineering Economics, NPV, IRR & Amortization SAC/Price in C++23 & Qt 6.12.0'
     },
     'launcher-ebook.html': {
-      pt: 'Launcher EBook • Gerenciador de Livros Digitais e PDFs em C++17',
-      en: 'Launcher EBook • Digital Books & PDF Cataloging Manager in C++17'
+      pt: 'Launcher EBook • Gerenciador de Livros Digitais e PDFs em C++23 e Qt 6.12.0',
+      en: 'Launcher EBook • Digital Books & PDF Cataloging Manager in C++23 & Qt 6.12.0'
     },
     'compare-following-follower.html': {
-      pt: 'Compare Following & Follower • Auditoria de Conexões do GitHub em Python',
-      en: 'Compare Following & Follower • GitHub Network Audit in Python'
+      pt: 'Compare Following & Follower • Auditoria de Conexões do GitHub em Python 3.10+ e PySide6 6.11.1',
+      en: 'Compare Following & Follower • GitHub Network Audit in Python 3.10+ & PySide6 6.11.1'
     },
     'agenda-avaliacoes-academicas.html': {
-      pt: 'Agenda Avaliações Acadêmicas • Gestão de Provas, Médias e Semestre em Python',
-      en: 'Academic Evaluations Scheduler • Semester Exams & Grades Manager in Python'
+      pt: 'Agenda Avaliações Acadêmicas • Gestão de Provas, Médias e Semestre em Python 3.10+ e PySide6 6.11.0',
+      en: 'Academic Evaluations Scheduler • Semester Exams & Grades Manager in Python 3.10+ & PySide6 6.11.0'
     },
     'huginn.html': {
-      pt: 'Huginn Sentinel • Monitoramento do Sistema de Arquivos, Histórico e Auditoria em Rust',
-      en: 'Huginn Sentinel • File System Monitoring, History & Deterministic Audit in Rust'
+      pt: 'Huginn Sentinel • Monitoramento do Sistema de Arquivos, Histórico e Auditoria em Rust 2024 e egui 0.37',
+      en: 'Huginn Sentinel • File System Monitoring, History & Deterministic Audit in Rust 2024 & egui 0.37'
     },
     'eolo-platform.html': {
-      pt: 'Eolo Platform • Ações de Vento em Edificações conforme ABNT NBR 6123:2023 em Rust',
-      en: 'Eolo Platform • Wind Loads on Buildings per ABNT NBR 6123:2023 in Rust'
+      pt: 'Eolo Platform • Ações de Vento em Edificações conforme ABNT NBR 6123:2023 em Rust 2024 e egui 0.37',
+      en: 'Eolo Platform • Wind Loads on Buildings per ABNT NBR 6123:2023 in Rust 2024 & egui 0.37'
     },
     'geoestabil.html': {
-      pt: 'GeoEstabil • Estabilidade de Taludes, Muros de Arrimo e Fundações conforme ABNT NBR 11682/6122/6118 em Rust',
-      en: 'GeoEstabil • Slope Stability, Retaining Walls & Foundations per ABNT NBR 11682/6122/6118 in Rust'
+      pt: 'GeoEstabil • Estabilidade de Taludes, Muros de Arrimo e Fundações conforme ABNT NBR 11682/6122/6118 em Rust 2024 e egui 0.37',
+      en: 'GeoEstabil • Slope Stability, Retaining Walls & Foundations per ABNT NBR 11682/6122/6118 in Rust 2024 & egui 0.37'
     },
     'concrete_mix_design.html': {
-      pt: 'Concrete Mix Designer • Dosagem Experimental de Concreto pelo Método IPT/EPUSP em C++20',
-      en: 'Concrete Mix Designer • Experimental Concrete Proportioning via IPT/EPUSP in C++20'
+      pt: 'Concrete Mix Designer • Dosagem Experimental de Concreto pelo Método IPT/EPUSP em C++23 e Qt 6.12.0',
+      en: 'Concrete Mix Designer • Experimental Concrete Proportioning via IPT/EPUSP in C++23 & Qt 6.12.0'
     }
   };
 
@@ -523,12 +523,12 @@
       heading: 'Habilidades & Engenharia de Software do Autor',
       intro: 'Competências técnicas construídas de forma 100% autodidata e movidas por intensa curiosidade científica, paralelamente à minha graduação no Bacharelado em Engenharia Civil pela UFPR. Clique no título de qualquer habilidade abaixo para abrir sua tela exclusiva com a descrição completa de arquitetura, design de código, estruturas de dados, algoritmos e boas práticas:',
       items: [
-        { slug: 'linguagens-compiladores', icon: '💻', category: 'Linguagens de Programação, Compiladores & Padrões', text: 'Domínio autodidata de C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (Edições 2021/2024 — ownership, lifetimes, traits e binários CLI/GUI), C (C99/C11), Python (3.10+ — Type Hints, PEP 8) e Tecnologias Web (HTML5, CSS3, JS ES6+) com toolchains MSVC 2022, Clang/LLVM, MinGW-w64, Cargo e CMake.' },
+        { slug: 'linguagens-compiladores', icon: '💻', category: 'Linguagens de Programação, Compiladores & Padrões', text: 'Domínio autodidata de C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (Edições 2021/2024, Cargo 1.100.0 — ownership, lifetimes, traits e binários CLI/GUI), C (C99/C11), Python (3.10+ — Type Hints, PEP 8) e Tecnologias Web (HTML5, CSS3, JS ES6+) com toolchains MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0 e CMake 3.28+.' },
         { slug: 'arquitetura-software', icon: '🏛️', category: 'Arquitetura de Software & Padrões de Projeto', text: 'Arquitetura Limpa e em Camadas (Apresentação, Domínio e Persistência), Orientação a Eventos (Signals & Slots), Modelo de Atores e Produtor-Consumidor (DbWriter), Model-View-Delegate, janelas não-modais (Modeless Dialogs), sistemas modulares, I18N bilíngue em tempo real e arquitetura 100% Local-First / Zero-Trust Offline.' },
         { slug: 'design-codigo-boas-praticas', icon: '🧩', category: 'Design de Código, Lógica Computacional & Boas Práticas', text: 'Aplicação rigorosa de SOLID, Clean Code, DRY, KISS e YAGNI, gestão determinística de recursos via RAII e smart pointers, semântica Move e Zero-Copy, Fearless Concurrency sem data races, contratos defensivos, persistência transacional atômica contra quedas de energia (ReplaceFileW / ACID) e 13 apps na Microsoft Store.' },
         { slug: 'estruturas-dados-algoritmos', icon: '🧮', category: 'Estruturas de Dados, Algoritmos & Complexidade', text: 'Ring Buffers e canais lock-free MPMC, Hash Sets/Maps com busca O(1), árvores DOM/SAX/NTFS, grafos dirigidos por forças físicas, compressão LZ77 e LZMA, autômatos Regex JIT (PCRE2), solvers esparsos via Eigen (Cholesky LDLT/SparseLU), polinômios de Hermite, métodos numéricos (Newton-Raphson/Brent-Dekker) e Thread Pools Work-Stealing (Rayon).' },
         { slug: 'engenharia-computacao-baixo-nivel', icon: '⚡', category: 'Engenharia de Computação, Baixo Nível, SIMD & Paralelismo', text: 'Programação próxima ao hardware x86-64, Memory-Mapped Files (CreateFileMappingW / MapViewOfFile) para abertura instantânea de múltiplos gigabytes com RAM constante, vetorização SIMD de 256/128 bits (AVX2, SSE4.2 > 3,0 GB/s), I/O assíncrono de kernel sub-milissegundo, ponto flutuante IEEE 754 e integração Win32 API.' },
-        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'Engenharia de Interfaces Gráficas (GUI), GPU & UX', text: 'Desenvolvimento desktop nativo com Qt 6/6.11 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS e Windows 11 Mica), interfaces reativas em modo imediato em Rust com egui/eframe, renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DirectX 12 e Vulkan a 60 FPS), PySide6/PyQt6/Tkinter e suporte HiDPI/4K.' },
+        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'Engenharia de Interfaces Gráficas (GUI), GPU & UX', text: 'Desenvolvimento desktop nativo com Qt 6.12.0 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS e Windows 11 Mica), interfaces reativas em modo imediato em Rust com egui 0.37 / eframe 0.37, renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DirectX 12 e Vulkan a 60 FPS), PySide6 6.11 / PyQt6 / Tkinter e suporte HiDPI/4K.' },
         { slug: 'ciberseguranca-auditoria-forense', icon: '🛡️', category: 'Cibersegurança, Auditoria Forense, Criptografia & FIM', text: 'Monitoramento de integridade em tempo real (FIM) com correlação semântica no kernel, análise binária de descritores NTFS/SMB (DACL, SACL, SIDs), simulação do Security Reference Monitor para Acesso Efetivo, detecção de escalonamento de privilégios, remediação com rollback icacls, SHA-256, AES-256-CBC/GCM e LGPD/GDPR/ISO 27001.' },
         { slug: 'engenharia-civil-computacional', icon: '🏗️', category: 'Engenharia Civil, Estrutural & Geotécnica Computacional', text: 'Modelagem matemática e verificação normativa ABNT NBR: análise estrutural 3D por Elementos Finitos (OmniFrame 3D — 1D/2D/3D, NBR 8800/6118/6120/7480), ação de ventos (NBR 6123), estabilidade de taludes e fundações (Bishop, Fellenius, Janbu, Rankine, Coulomb, Hansen/Meyerhof — NBR 11682/6122), muros em concreto armado (NBR 6118) e dosagem IPT/EPUSP (NBR 12655).' },
         { slug: 'engenharia-economica-ciencia-dados', icon: '📊', category: 'Engenharia Econômica, Finanças, Ciência de Dados & BDs', text: 'Modelagem financeira com arredondamento ABNT, amortização (SAC, Price, SAM, Bullet), viabilidade econômica (VPL, TIR, MTIR, VAUE, Payback), bancos embarcados SQLite3 em modo WAL concorrente, ciência de dados e BI em Python (Taipy, Streamlit, Plotly, Pandas, SciPy), Curva ABC/Pareto e relatórios PDF A4 300 DPI, XLSX e SVG.' },
@@ -539,12 +539,12 @@
       heading: 'Author\'s Skills & Software Engineering',
       intro: 'Technical competencies built through 100% self-taught study and driven by intense scientific curiosity, alongside my undergraduate studies in the Bachelor of Civil Engineering at UFPR. Click on any skill title below to open its dedicated screen with the complete description of architecture, code design, data structures, algorithms, and best practices:',
       items: [
-        { slug: 'linguagens-compiladores', icon: '💻', category: 'Programming Languages, Compilers & Standards', text: 'Self-taught mastery of C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (2021/2024 Editions — ownership, lifetimes, traits, and native CLI/GUI binaries), C (C99/C11), Python (3.10+ — Type Hints, PEP 8), and Web Technologies (HTML5, CSS3, ES6+ JS) with MSVC 2022, Clang/LLVM, MinGW-w64, Cargo, and CMake toolchains.' },
+        { slug: 'linguagens-compiladores', icon: '💻', category: 'Programming Languages, Compilers & Standards', text: 'Self-taught mastery of C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (2021/2024 Editions, Cargo 1.100.0 — ownership, lifetimes, traits, and native CLI/GUI binaries), C (C99/C11), Python (3.10+ — Type Hints, PEP 8), and Web Technologies (HTML5, CSS3, ES6+ JS) with MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, and CMake 3.28+ toolchains.' },
         { slug: 'arquitetura-software', icon: '🏛️', category: 'Software Architecture & Design Patterns', text: 'Clean and Layered Architecture (Presentation, Domain, and Persistence), Event-Driven Design (Signals & Slots), Actor and Producer-Consumer Models (DbWriter), Model-View-Delegate, modeless window management (Modeless Dialogs), modular plugin systems, real-time bilingual I18N, and 100% Local-First / Zero-Trust Offline architecture.' },
         { slug: 'design-codigo-boas-praticas', icon: '🧩', category: 'Code Design, Computational Logic & Best Practices', text: 'Strict application of SOLID, Clean Code, DRY, KISS, and YAGNI, deterministic resource management via RAII and smart pointers, Move Semantics and Zero-Copy processing, data-race-free Fearless Concurrency, defensive contracts, power-safe atomic transactional persistence (ReplaceFileW / ACID), and 13 Microsoft Store apps.' },
         { slug: 'estruturas-dados-algoritmos', icon: '🧮', category: 'Data Structures, Algorithms & Complexity', text: 'Circular Ring Buffers and lock-free MPMC channels, Hash Sets/Maps with O(1) lookup, DOM/SAX/NTFS hierarchical trees, force-directed spatial graphs, LZ77 and LZMA lossless compression, JIT-compiled Regex automata (PCRE2), sparse FEA solvers via Eigen (Cholesky LDLT/SparseLU), cubic Hermite polynomials, numerical solvers (Newton-Raphson/Brent-Dekker), and Work-Stealing thread pools.' },
         { slug: 'engenharia-computacao-baixo-nivel', icon: '⚡', category: 'Computer Engineering, Low-Level Systems, SIMD & Parallelism', text: 'Hardware-close x86-64 systems programming, Memory-Mapped Files (CreateFileMappingW / MapViewOfFile) for instant multi-gigabyte opening with constant RAM, 256/128-bit SIMD CPU vectorization (AVX2, SSE4.2 > 3.0 GB/s), sub-millisecond asynchronous kernel I/O, IEEE 754 floating-point math, and native Win32 API integration.' },
-        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'GUI Engineering, GPU Rendering & User Experience', text: 'Native desktop development with Qt 6/6.11 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS, and Windows 11 Mica), immediate-mode reactive UIs in Rust with egui/eframe, hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DirectX 12, and Vulkan at 60 FPS), PySide6/PyQt6/Tkinter, and crisp HiDPI/4K scaling.' },
+        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'GUI Engineering, GPU Rendering & User Experience', text: 'Native desktop development with Qt 6.12.0 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS, and Windows 11 Mica), immediate-mode reactive UIs in Rust with egui 0.37 / eframe 0.37, hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DirectX 12, and Vulkan at 60 FPS), PySide6 6.11 / PyQt6 / Tkinter, and crisp HiDPI/4K scaling.' },
         { slug: 'ciberseguranca-auditoria-forense', icon: '🛡️', category: 'Cybersecurity, Forensic Auditing, Cryptography & FIM', text: 'Real-time File Integrity Monitoring (FIM) with deterministic kernel correlation, binary analysis of NTFS/SMB security descriptors (DACL, SACL, SIDs), Security Reference Monitor emulation for Effective Access, privilege escalation detection, safe icacls rollback remediation, SHA-256, AES-256-CBC/GCM, and GDPR/LGPD/ISO 27001 compliance.' },
         { slug: 'engenharia-civil-computacional', icon: '🏗️', category: 'Computational Civil, Structural & Geotechnical Engineering', text: 'Analytical mathematical modeling and automated ABNT NBR compliance: 3D Finite Element structural analysis (OmniFrame 3D — 1D/2D/3D, NBR 8800/6118/6120/7480), wind actions (NBR 6123), slope stability and foundations (Bishop, Fellenius, Janbu, Rankine, Coulomb, Hansen/Meyerhof — NBR 11682/6122), retaining walls (NBR 6118), and IPT/EPUSP mix design (NBR 12655).' },
         { slug: 'engenharia-economica-ciencia-dados', icon: '📊', category: 'Engineering Economics, Finance, Data Science & Databases', text: 'Accounting-precision financial modeling with ABNT rounding, loan amortization (SAC, Price, SAM, Bullet), economic feasibility (NPV, IRR, MIRR, EUAW, Payback), embedded concurrent WAL SQLite3 databases, Python data science and BI (Taipy, Streamlit, Plotly, Pandas, SciPy), ABC/Pareto analytics, and 300 DPI A4 PDF, XLSX, and SVG reports.' },

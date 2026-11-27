@@ -1094,6 +1094,7 @@
       color:#334155;
       display:-webkit-box;
       -webkit-line-clamp:3;
+      line-clamp:3;
       -webkit-box-orient:vertical;
       overflow:hidden;
       text-overflow:ellipsis;
@@ -1190,13 +1191,13 @@
     // Traduções simples do texto de tagline exibido no cabeçalho.
     // Usado por updateHeaderTagline() para ajustar conforme CURRENT_LANG.
     const HEADER_T = {
-      ptbr: "Graduando em Engenharia Civil (UFPR) • Desenvolvedor de Software Autodidata • C++17/20/23 • Rust • C • Python",
-      enus: "Civil Engineering Undergraduate (UFPR) • Self-Taught Software Developer • C++17/20/23 • Rust • C • Python"
+      ptbr: "Graduando em Engenharia Civil (UFPR) • Desenvolvedor de Software Autodidata • C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C11 • Python 3.10+",
+      enus: "Civil Engineering Undergraduate (UFPR) • Self-Taught Software Developer • C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C11 • Python 3.10+"
     };
 
     const FOOTER_SUB_T = {
-      ptbr: "Graduando no Bacharelado em Engenharia Civil (UFPR) • Programação Autodidata & Curiosidade Científica • C++17/20/23 • Rust • C • Python • 100% Offline & Open Source",
-      enus: "Bachelor of Civil Engineering Undergraduate (UFPR) • Self-Taught Programming & Scientific Curiosity • C++17/20/23 • Rust • C • Python • 100% Offline & Open Source"
+      ptbr: "Graduando no Bacharelado em Engenharia Civil (UFPR) • Programação Autodidata & Curiosidade Científica • C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C11 • Python 3.10+ • 100% Offline & Open Source",
+      enus: "Bachelor of Civil Engineering Undergraduate (UFPR) • Self-Taught Programming & Scientific Curiosity • C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C11 • Python 3.10+ • 100% Offline & Open Source"
     };
 
     const SKILLS_DATA = {
@@ -1204,12 +1205,12 @@
         title: "🚀 Habilidades",
         intro: "Competências técnicas construídas de forma 100% autodidata e movidas por intensa curiosidade científica, paralelamente à minha graduação no Bacharelado em Engenharia Civil pela UFPR. Clique no título de qualquer habilidade abaixo para abrir sua tela exclusiva com a descrição completa de arquitetura, design de código, estruturas de dados, algoritmos e boas práticas:",
         items: [
-          { num: "01", slug: "skills/linguagens-compiladores.html", icon: "⚙️", category: "Linguagens de Programação, Compiladores & Padrões", summary: "Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 2022, Clang/LLVM, GCC, Cargo e CMake." },
+          { num: "01", slug: "skills/linguagens-compiladores.html", icon: "⚙️", category: "Linguagens de Programação, Compiladores & Padrões", summary: "Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024, Cargo 1.100.0), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0 e CMake 3.28+." },
           { num: "02", slug: "skills/arquitetura-software.html", icon: "🏛️", category: "Arquitetura de Software & Padrões de Projeto", summary: "Concepção de arquiteturas limpas e em camadas com desacoplamento estrito entre UI, Domínio e Persistência, aplicando programação orientada a eventos (Signals & Slots), modelo Produtor-Consumidor, Model-View-Delegate, I18N bilíngue e soberania 100% offline." },
           { num: "03", slug: "skills/design-codigo-boas-praticas.html", icon: "💎", category: "Design de Código, Lógica Computacional & Boas Práticas", summary: "Aplicação rigorosa de SOLID, Clean Code, DRY, KISS e YAGNI, gerenciamento determinístico de memória via RAII e ponteiros inteligentes, semântica de movimentação, leitura Zero-Copy, concorrência sem condições de corrida e persistência atômica ACID." },
           { num: "04", slug: "skills/estruturas-dados-algoritmos.html", icon: "🧮", category: "Estruturas de Dados, Algoritmos & Complexidade", summary: "Implementação de Ring Buffers, canais lock-free MPMC, Hash Maps O(1), árvores NTFS/JSON, grafos dirigidos por forças, compressão LZ77/LZMA, Regex JIT, solvers esparsos (Cholesky LDLT via Eigen), interpolação de Hermite e Thread Pools Work-Stealing." },
           { num: "05", slug: "skills/engenharia-computacao-baixo-nivel.html", icon: "⚡", category: "Engenharia de Computação, Baixo Nível, SIMD & Paralelismo", summary: "Programação de sistemas próxima ao hardware x86-64 com mapeamento direto em memória virtual (Memory-Mapped Files), vetorização SIMD AVX2/SSE4.2 acima de 3,0 GB/s, I/O assíncrono de kernel sub-milissegundo e integração nativa com subsistemas Win32." },
-          { num: "06", slug: "skills/interfaces-graficas-gpu.html", icon: "🎨", category: "Engenharia de Interfaces Gráficas (GUI) & Renderização GPU", summary: "Construção de interfaces desktop nativas de alta responsividade com Qt6/Qt 6.11, PySide6 e egui/eframe em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K." },
+          { num: "06", slug: "skills/interfaces-graficas-gpu.html", icon: "🎨", category: "Engenharia de Interfaces Gráficas (GUI) & Renderização GPU", summary: "Construção de interfaces desktop nativas de alta responsividade com Qt 6.12.0, PySide6 6.11 e egui 0.37 / eframe 0.37 em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K." },
           { num: "07", slug: "skills/ciberseguranca-auditoria-forense.html", icon: "🛡️", category: "Cibersegurança, Auditoria Forense & Criptografia", summary: "Monitoramento de integridade de arquivos (FIM) em tempo real com correlação semântica no kernel, auditoria forense de descritores DACL/SACL e Acesso Efetivo NTFS/SMB, detecção de escalonamento de privilégios, criptografia AES-256/SHA-256 e relatórios LGPD/ISO." },
           { num: "08", slug: "skills/engenharia-civil-computacional.html", icon: "🏗️", category: "Engenharia Civil, Estrutural & Geotécnica Computacional", summary: "Aplicação dos estudos no Bacharelado em Engenharia Civil (UFPR) e programação autodidata em análise estrutural 3D por elementos finitos (NBR 8800/6118), ações do vento (NBR 6123), estabilidade de taludes e muros (NBR 11682/6122) e dosagem IPT/EPUSP." },
           { num: "09", slug: "skills/engenharia-economica-ciencia-dados.html", icon: "📈", category: "Engenharia Econômica, Ciência de Dados & Bancos de Dados", summary: "Modelagem financeira de precisão contábil (SAC, Price, VPL, TIR, MTIR e VAUE), arquitetura de bancos relacionais SQLite3 em modo concorrente WAL, dashboards estatísticos em Python (Pareto, Curva ABC e Boxplots) e exportação nativa em PDF vetorial A4 e XLSX." },
@@ -1220,12 +1221,12 @@
         title: "🚀 Skills",
         intro: "Technical competencies built through 100% self-taught study and driven by intense scientific curiosity, alongside my undergraduate studies in the Bachelor of Civil Engineering at UFPR. Click on any skill title below to open its dedicated screen with the complete description of architecture, code design, data structures, algorithms, and best practices:",
         items: [
-          { num: "01", slug: "skills/linguagens-compiladores.html", icon: "⚙️", category: "Programming Languages, Compilers & Standards", summary: "Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 2022, Clang/LLVM, GCC, Cargo, and CMake toolchains." },
+          { num: "01", slug: "skills/linguagens-compiladores.html", icon: "⚙️", category: "Programming Languages, Compilers & Standards", summary: "Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions, Cargo 1.100.0), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, and CMake 3.28+ toolchains." },
           { num: "02", slug: "skills/arquitetura-software.html", icon: "🏛️", category: "Software Architecture & Design Patterns", summary: "Design of clean, layered architectures with strict decoupling across UI, Domain, and Persistence layers, applying event-driven programming (Signals & Slots), Producer-Consumer models, Model-View-Delegate, bilingual I18N, and 100% offline data sovereignty." },
           { num: "03", slug: "skills/design-codigo-boas-praticas.html", icon: "💎", category: "Code Design, Computational Logic & Best Practices", summary: "Strict application of SOLID, Clean Code, DRY, KISS, and YAGNI, deterministic memory management via RAII and smart pointers, move semantics, Zero-Copy reading, data-race-free concurrency, and power-safe atomic ACID persistence." },
           { num: "04", slug: "skills/estruturas-dados-algoritmos.html", icon: "🧮", category: "Data Structures, Algorithms & Complexity", summary: "Implementation of Ring Buffers, lock-free MPMC channels, O(1) Hash Maps, NTFS/JSON trees, force-directed graphs, LZ77/LZMA compression, Regex JIT, sparse solvers (Eigen Cholesky LDLT), Hermite interpolation, and Work-Stealing Thread Pools." },
           { num: "05", slug: "skills/engenharia-computacao-baixo-nivel.html", icon: "⚡", category: "Computer Engineering, Low-Level Systems, SIMD & Parallelism", summary: "Hardware-close x86-64 systems programming with direct virtual Memory-Mapped Files, AVX2/SSE4.2 SIMD vectorization exceeding 3.0 GB/s, sub-millisecond asynchronous kernel I/O, and native integration with Win32 subsystems." },
-          { num: "06", slug: "skills/interfaces-graficas-gpu.html", icon: "🎨", category: "Graphical User Interface (GUI) Engineering & GPU Rendering", summary: "Construction of highly responsive native desktop interfaces with Qt6/Qt 6.11, PySide6, and Rust egui/eframe, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling." },
+          { num: "06", slug: "skills/interfaces-graficas-gpu.html", icon: "🎨", category: "Graphical User Interface (GUI) Engineering & GPU Rendering", summary: "Construction of highly responsive native desktop interfaces with Qt 6.12.0, PySide6 6.11, and Rust egui 0.37 / eframe 0.37, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling." },
           { num: "07", slug: "skills/ciberseguranca-auditoria-forense.html", icon: "🛡️", category: "Cybersecurity, Forensic Auditing & Cryptography", summary: "Real-time File Integrity Monitoring (FIM) with kernel semantic correlation, forensic auditing of DACL/SACL descriptors and NTFS/SMB Effective Access, privilege escalation detection, AES-256/SHA-256 cryptography, and GDPR/LGPD/ISO compliance reporting." },
           { num: "08", slug: "skills/engenharia-civil-computacional.html", icon: "🏗️", category: "Computational Civil, Structural & Geotechnical Engineering", summary: "Application of Bachelor of Civil Engineering studies (UFPR) and self-taught programming to 3D finite element structural analysis (NBR 8800/6118), wind loads (NBR 6123), slope stability and retaining walls (NBR 11682/6122), and IPT/EPUSP mix design." },
           { num: "09", slug: "skills/engenharia-economica-ciencia-dados.html", icon: "📈", category: "Engineering Economics, Data Science & Databases", summary: "Accounting-precision financial modeling (SAC, Price, NPV, IRR, MIRR, and EUAW), concurrent WAL SQLite3 relational database architecture, statistical Python dashboards (Pareto, ABC Curve, and Boxplots), and native 300 DPI vector A4 PDF and XLSX export." },
@@ -1700,7 +1701,7 @@
   <div class="header">
     <img class="avatar" src="https://raw.githubusercontent.com/fernandoncidade/fernandoncidade/main/image_perfil/photo_2024-12-26_12-19-42.jpg" alt="Avatar">
     <h1 class="title">Fernando Nillsson Cidade</h1>
-    <div id="tagline" class="tagline">Graduando em Engenharia Civil (UFPR) • Desenvolvedor de Software Autodidata • C++17/20/23 • Rust • C • Python</div>
+    <div id="tagline" class="tagline">Graduando em Engenharia Civil (UFPR) • Desenvolvedor de Software Autodidata • C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C11 • Python 3.10+</div>
     <div class="header-links">
       <a href="https://github.com/fernandoncidade" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="http://lattes.cnpq.br/1220810284745516" target="_blank" rel="noopener noreferrer">Lattes</a>
@@ -1741,7 +1742,7 @@
 
     <section id="sec-ptbr" class="lang-section active">
       <div class="note">
-        <b>Olá, eu sou o Fernando Nillsson Cidade!</b> Graduando no Bacharelado em Engenharia Civil pela Universidade Federal do Paraná (UFPR) — tudo o que desenvolvo nasce de uma intensa atividade autodidata e de muita curiosidade científica e tecnológica. Desenvolvedor de software autodidata com sólida prática em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C e Python (3.10+), dedicado ao estudo e implementação de arquitetura de sistemas nativos de altíssima performance, design de código limpo e seguro em memória, estruturas de dados e algoritmos avançados, paralelismo multi-core e vetorização SIMD, cibersegurança e auditoria forense de sistemas de arquivos, processamento massivo de logs em tempo real, simulação estrutural 3D por elementos finitos (FEA), eólica, geotécnica e de tecnologia do concreto (normas ABNT NBR), engenharia econômica, ciência de dados, compressão de dados, acessibilidade cognitiva para neurodivergentes e ferramentas de produtividade — aliando Qt6, egui/WGPU, OpenGL 3.3 Core, Eigen, Win32 API e bancos de dados relacionais locais com soberania total de dados (100% offline e zero telemetria).
+        <b>Olá, eu sou o Fernando Nillsson Cidade!</b> Graduando no Bacharelado em Engenharia Civil pela Universidade Federal do Paraná (UFPR) — tudo o que desenvolvo nasce de uma intensa atividade autodidata e de muita curiosidade científica e tecnológica. Desenvolvedor de software autodidata com sólida prática em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024, Cargo 1.100.0), C (C99/C11) e Python (3.10+), dedicado ao estudo e implementação de arquitetura de sistemas nativos de altíssima performance, design de código limpo e seguro em memória, estruturas de dados e algoritmos avançados, paralelismo multi-core e vetorização SIMD, cibersegurança e auditoria forense de sistemas de arquivos, processamento massivo de logs em tempo real, simulação estrutural 3D por elementos finitos (FEA), eólica, geotécnica e de tecnologia do concreto (normas ABNT NBR), engenharia econômica, ciência de dados, compressão de dados, acessibilidade cognitiva para neurodivergentes e ferramentas de produtividade — aliando Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, Win32 API e bancos de dados relacionais locais com soberania total de dados (100% offline e zero telemetria).
       </div>
 
       <div class="grid">
@@ -1756,12 +1757,12 @@
                   <div class="skill-preview-head-info">
                     <div class="skill-preview-meta">
                       <span class="skill-num-badge">01 / 10</span>
-                      <span class="skill-tech-pill">C++17/20/23 • Rust 2021/2024 • C99/C11 • Python 3.10+</span>
+                      <span class="skill-tech-pill">C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C99/C11 • Python 3.10+</span>
                     </div>
                     <h4 class="skill-preview-title"><a href="skills/linguagens-compiladores.html" class="skill-preview-title-link" title="Abrir página completa da habilidade">Linguagens de Programação, Compiladores &amp; Padrões <span class="skill-arrow">→</span></a></h4>
                   </div>
                 </div>
-                <p class="skill-preview-summary">Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 2022, Clang/LLVM, GCC, Cargo e CMake.</p>
+                <p class="skill-preview-summary">Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024, Cargo 1.100.0), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0 e CMake 3.28+.</p>
                 <div class="skill-preview-footer"><a href="skills/linguagens-compiladores.html" class="skill-explore-link">🔍 Ver habilidade completa</a></div>
               </div>
 
@@ -1831,12 +1832,12 @@
                   <div class="skill-preview-head-info">
                     <div class="skill-preview-meta">
                       <span class="skill-num-badge">06 / 10</span>
-                      <span class="skill-tech-pill">Qt 6.11 • egui • OpenGL 3.3 (SSAA/MSAA/SDF) • WGPU</span>
+                      <span class="skill-tech-pill">Qt 6.12.0 • egui 0.37 • OpenGL 3.3 (SSAA/MSAA/SDF) • WGPU</span>
                     </div>
                     <h4 class="skill-preview-title"><a href="skills/interfaces-graficas-gpu.html" class="skill-preview-title-link" title="Abrir página completa da habilidade">Engenharia de Interfaces Gráficas (GUI) &amp; Renderização GPU <span class="skill-arrow">→</span></a></h4>
                   </div>
                 </div>
-                <p class="skill-preview-summary">Construção de interfaces desktop nativas de alta responsividade com Qt6/Qt 6.11, PySide6 e egui/eframe em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K.</p>
+                <p class="skill-preview-summary">Construção de interfaces desktop nativas de alta responsividade com Qt 6.12.0, PySide6 6.11 e egui 0.37 / eframe 0.37 em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K.</p>
                 <div class="skill-preview-footer"><a href="skills/interfaces-graficas-gpu.html" class="skill-explore-link">🔍 Ver habilidade completa</a></div>
               </div>
 
@@ -1905,22 +1906,22 @@
           <div class="card">
             <h3>🎯 Principais Projetos</h3>
             <ul class="subtopics">
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/OmniFrame3D_cpp">OmniFrame 3D (C++23 / Qt 6.11.1 / Eigen / OpenGL 3.3)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp">Linceu Lighthouse (C++23 / Qt 6.11.1)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/ACL_Auditor_cpp">ACL Auditor (C++20 / Qt 6.11)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Munin_App_cpp">Munin App (C++20 / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/HuginnSentinel_rs">Huginn Sentinel (Rust / egui / SQLite)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EoloPlatform_rs">Eolo Platform (Rust / egui / WGPU)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/GeoEstabil_rs">GeoEstabil (Rust / egui / Rayon)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp">Concrete Mix Designer (C++20 / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EisenPo_cpp">EisenPo (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Lúmen (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Eisenhower Organizer (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compression_Manager_cpp">Compression Manager (Python / Qt)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Economia_APP_cpp">Economia APP (Python / C++)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Launcher_EBook">Launcher EBook (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas">Agenda Avaliações Acadêmicas (Python / PySide6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compare_Following_Follower">Compare - Following and Follower (Python / PySide6)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/OmniFrame3D_cpp">OmniFrame 3D (C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp">Linceu Lighthouse (C++23 / Qt 6.12.0 / SQLite 3 WAL)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/ACL_Auditor_cpp">ACL Auditor (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Munin_App_cpp">Munin App (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/HuginnSentinel_rs">Huginn Sentinel (Rust 2024 / Cargo 1.100.0 / egui 0.37.0 / rusqlite 0.41.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EoloPlatform_rs">Eolo Platform (Rust 2024 / Cargo 1.100.0 / egui 0.37.0 / WGPU)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/GeoEstabil_rs">GeoEstabil (Rust 2024 / Cargo 1.100.0 / egui 0.37.0 / Rayon 1.10.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp">Concrete Mix Designer (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EisenPo_cpp">EisenPo (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Lúmen (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Eisenhower Organizer (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compression_Manager_cpp">Compression Manager (C++23 / Qt 6.12.0 / AES-256)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Economia_APP_cpp">Economia APP (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Launcher_EBook">Launcher EBook (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas">Agenda Avaliações Acadêmicas (Python 3.10+ / PySide6 6.11.0 / ReportLab 4.4.10)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compare_Following_Follower">Compare - Following and Follower (Python 3.10+ / PySide6 6.11.1)</a></li>
             </ul>
           </div>
 
@@ -1936,7 +1937,7 @@
                     <a href="apps/omniframe-3d.html" class="store-app-title-link" title="Ver subpágina do OmniFrame 3D">
                       <span class="store-app-name">OmniFrame 3D</span>
                     </a>
-                    <span class="store-app-tag">Análise Estrutural 3D (MEF / OpenGL)</span>
+                    <span class="store-app-tag">Análise Estrutural 3D (C++23 • Qt 6.12.0 • OpenGL 3.3)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9P67Q1S3Z021" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -1951,7 +1952,7 @@
                     <a href="apps/linceu-lighthouse.html" class="store-app-title-link" title="Ver subpágina do Linceu Lighthouse">
                       <span class="store-app-name">Linceu Lighthouse</span>
                     </a>
-                    <span class="store-app-tag">Monitoramento & Integridade (FIM)</span>
+                    <span class="store-app-tag">Monitoramento &amp; Integridade FIM (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NN8Z5Z700TM" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -1966,7 +1967,7 @@
                     <a href="apps/acl-auditor.html" class="store-app-title-link" title="Ver subpágina do ACL Auditor">
                       <span class="store-app-name">ACL Auditor</span>
                     </a>
-                    <span class="store-app-tag">Auditoria NTFS & Permissões SMB</span>
+                    <span class="store-app-tag">Auditoria NTFS &amp; Permissões SMB (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NX5XZLL8WXW" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -1981,7 +1982,7 @@
                     <a href="apps/munin-app.html" class="store-app-title-link" title="Ver subpágina do Munin App">
                       <span class="store-app-name">Munin App</span>
                     </a>
-                    <span class="store-app-tag">Leitor de Logs Massivos (SIMD)</span>
+                    <span class="store-app-tag">Leitor de Logs Massivos SIMD (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PP4GVHR5THC" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -1996,7 +1997,7 @@
                     <a href="apps/huginn.html" class="store-app-title-link" title="Ver subpágina do Huginn Sentinel">
                       <span class="store-app-name">Huginn Sentinel</span>
                     </a>
-                    <span class="store-app-tag">Monitoramento & Integridade (Rust)</span>
+                    <span class="store-app-tag">Monitoramento &amp; Integridade (Rust 2024 • egui 0.37)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NHQTGB26LMK" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2011,7 +2012,7 @@
                     <a href="apps/concrete_mix_design.html" class="store-app-title-link" title="Ver subpágina do Concrete Mix Designer">
                       <span class="store-app-name">Concrete Mix Designer</span>
                     </a>
-                    <span class="store-app-tag">Dosagem de Concreto (IPT / NBR)</span>
+                    <span class="store-app-tag">Dosagem de Concreto IPT / NBR (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PB3M1HPF8M4" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2026,7 +2027,7 @@
                     <a href="apps/eolo-platform.html" class="store-app-title-link" title="Ver subpágina do Eolo Platform">
                       <span class="store-app-name">Eolo Platform</span>
                     </a>
-                    <span class="store-app-tag">Ações de Vento (NBR 6123 & Rust)</span>
+                    <span class="store-app-tag">Ações de Vento NBR 6123 (Rust 2024 • egui 0.37)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NHTCM7PZ9MM" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2041,7 +2042,7 @@
                     <a href="apps/geoestabil.html" class="store-app-title-link" title="Ver subpágina do GeoEstabil">
                       <span class="store-app-name">GeoEstabil</span>
                     </a>
-                    <span class="store-app-tag">Taludes & Muros de Arrimo (NBR & Rust)</span>
+                    <span class="store-app-tag">Taludes &amp; Muros de Arrimo (Rust 2024 • egui 0.37)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9P9BDZ9RHRC7" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2056,7 +2057,7 @@
                     <a href="apps/eisenpo.html" class="store-app-title-link" title="Ver subpágina do EisenPo">
                       <span class="store-app-name">EisenPo</span>
                     </a>
-                    <span class="store-app-tag">Matriz Eisenhower, Pomodoro & Feynman</span>
+                    <span class="store-app-tag">Eisenhower, Pomodoro &amp; Feynman (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9MW96RN044TT" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2071,7 +2072,7 @@
                     <a href="apps/eisenhower-organizer.html" class="store-app-title-link" title="Ver subpágina do Eisenhower Organizer">
                       <span class="store-app-name">EISENHOWER ORGANIZER</span>
                     </a>
-                    <span class="store-app-tag">Gestão & Priorização de Tarefas</span>
+                    <span class="store-app-tag">Gestão &amp; Priorização de Tarefas (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9P289X0185C3" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2086,7 +2087,7 @@
                     <a href="apps/lumen.html" class="store-app-title-link" title="Ver subpágina do Lúmen">
                       <span class="store-app-name">Lúmen</span>
                     </a>
-                    <span class="store-app-tag">Apoio a Estudos (TEA / TDAH / Dislexia)</span>
+                    <span class="store-app-tag">Apoio a Estudos TEA/TDAH/Dislexia (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9N70CLLMVRPN" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2101,7 +2102,7 @@
                     <a href="apps/compression-manager.html" class="store-app-title-link" title="Ver subpágina do Compression Manager">
                       <span class="store-app-name">COMPRESSION MANAGER</span>
                     </a>
-                    <span class="store-app-tag">Backup & Compressão Inteligente</span>
+                    <span class="store-app-tag">Backup &amp; Compressão AES-256 (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PJMT90R953K" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2116,7 +2117,7 @@
                     <a href="apps/economia-app.html" class="store-app-title-link" title="Ver subpágina do Economia APP">
                       <span class="store-app-name">Economia APP</span>
                     </a>
-                    <span class="store-app-tag">Engenharia Econômica & Finanças</span>
+                    <span class="store-app-tag">Engenharia Econômica &amp; Finanças (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PLR0KD6KSJJ" target="_blank" rel="noopener noreferrer">Obter</a>
@@ -2127,9 +2128,10 @@
           <div class="card">
             <h3>📊 Dashboards</h3>
             <ul class="subtopics">
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management">Streamlit/Plotly/Pandas Management</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve">Pareto/ABC (Streamlit)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve">Pareto/ABC (TkInter)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Taipy">Dashboard Taipy (Python 3.10+ / Taipy 4.0.2 / Pandas 2.3.3 / Polars 1.34.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management">Streamlit/Plotly/Pandas Management (Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve">Pareto/ABC (Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve">Pareto/ABC (TkInter / Matplotlib 3.8.2 / Pandas 2.1.4)</a></li>
             </ul>
           </div>
 
@@ -2165,11 +2167,11 @@
                 <img src="image_perfil/omniframe.png" alt="OmniFrame 3D" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++23 • Qt 6.11.1 • Eigen • OpenGL 3.3 Core • 100% Offline</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Eigen 3.4.0 • OpenGL 3.3 Core • 100% Offline</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/omniframe-3d.html" class="project-title-link" title="Ver subpágina do OmniFrame 3D">OmniFrame 3D</a></h2>
               </div>
             </div>
-            <p>Plataforma nativa de engenharia estrutural tridimensional por Elementos Finitos (MEF/FEA) para Windows em C++23 (<code>OmniFrameKernel</code> livre de Qt), Qt 6.11.1, Eigen 3.4.0 e OpenGL 3.3 Core. Abrange elementos 1D/2D/3D (Euler-Bernoulli/Timoshenko, cascas Tri3/Quad4/Quad8 e sólidos Tet4/Tet10/Hex8/Hex20), análises estática linear, modal, flambagem, harmônica, espectro de resposta, transiente/sísmica e não linear geométrica/plasticidade J2, recuperação contínua de Hermite, viewport com SSAA 200%/MSAA 16×/Shader SDF, auditoria ABNT NBR, interoperabilidade <code>.omniframe</code>/DXF/IFC4/VTK, relatórios PDF A4 e CLI <code>omniframe-cli.exe</code>.</p>
+            <p>Plataforma nativa de engenharia estrutural tridimensional por Elementos Finitos (MEF/FEA) para Windows em C++23 (<code>OmniFrameKernel</code> livre de Qt), Qt 6.12.0, Eigen 3.4.0 e OpenGL 3.3 Core (CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0). Abrange elementos 1D/2D/3D (Euler-Bernoulli/Timoshenko, cascas Tri3/Quad4/Quad8 e sólidos Tet4/Tet10/Hex8/Hex20), análises estática linear, modal, flambagem, harmônica, espectro de resposta, transiente/sísmica e não linear geométrica/plasticidade J2, recuperação contínua de Hermite, viewport com SSAA 200%/MSAA 16×/Shader SDF, auditoria ABNT NBR, interoperabilidade <code>.omniframe</code>/DXF/IFC4/VTK, relatórios PDF A4 e CLI <code>omniframe-cli.exe</code>.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/OmniFrame3D_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9P67Q1S3Z021" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2183,11 +2185,11 @@
                 <img src="image_perfil/linceu_sem_fundo.png" alt="Linceu Lighthouse" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++23 • Qt 6.11.1 • SQLite WAL • 100% Offline</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 WAL • 100% Offline</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/linceu-lighthouse.html" class="project-title-link" title="Ver subpágina do Linceu Lighthouse">Linceu Lighthouse</a></h2>
               </div>
             </div>
-            <p>Plataforma desktop nativa em C++23 (<code>Cpp23ModernCore.h</code>, <code>std::jthread</code>/<code>std::stop_token</code>, <code>std::expected</code>, tabelas <code>constexpr O(log n)</code>) e Qt 6.11.1 para inteligência local sem IA, histórico pesquisável e auditoria determinística do sistema de arquivos no Windows. Monitoramento em tempo real via Win32 (<code>ReadDirectoryChangesW</code>) com correlação semântica <code>RENAMED</code>/<code>MOVED</code>, SHA-256 + Entropia de Shannon em passagem única (<code>&ge; 7,25 bits/byte</code>), SQLite WAL com 30+ metadados, estatísticas Welford, 17 gráficos nativos, exportação em 6 formatos (<code>.xlsx</code>, <code>.csv</code>, <code>.txt</code>, <code>.json</code>, <code>.xml</code>, <code>.db</code>), CLI <code>linceu-lighthouse-cli.exe</code> e 6 idiomas.</p>
+            <p>Plataforma desktop nativa em C++23 (<code>Cpp23ModernCore.h</code>, <code>std::jthread</code>/<code>std::stop_token</code>, <code>std::expected</code>, tabelas <code>constexpr O(log n)</code>) e Qt 6.12.0 para inteligência local sem IA, histórico pesquisável e auditoria determinística do sistema de arquivos no Windows. Monitoramento em tempo real via Win32 (<code>ReadDirectoryChangesW</code>) com correlação semântica <code>RENAMED</code>/<code>MOVED</code>, SHA-256 + Entropia de Shannon em passagem única (<code>&ge; 7,25 bits/byte</code>), SQLite 3 WAL com 30+ metadados, estatísticas Welford, 17 gráficos nativos, exportação em 6 formatos (<code>.xlsx</code>, <code>.csv</code>, <code>.txt</code>, <code>.json</code>, <code>.xml</code>, <code>.db</code>), CLI <code>linceu-lighthouse-cli.exe</code> e 6 idiomas.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NN8Z5Z700TM" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2201,11 +2203,11 @@
                 <img src="image_perfil/acl_auditor.png" alt="ACL Auditor" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++20 • Qt 6.11 • NTFS & SMB</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • NTFS &amp; SMB</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/acl-auditor.html" class="project-title-link" title="Ver subpágina do ACL Auditor">ACL Auditor</a></h2>
               </div>
             </div>
-            <p>Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB no Windows. Análise explicativa de acesso efetivo (Effective Access), simulação de tokens e cadeias de herança, detecção de vulnerabilidades e riscos de escalonamento em serviços do Windows, com relatórios auditáveis em HTML e PDF.</p>
+            <p>Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB no Windows, arquitetado nativamente em C++23, Qt 6.12.0 e SQLite 3. Análise explicativa de acesso efetivo (Effective Access), simulação de tokens e cadeias de herança, detecção de vulnerabilidades e riscos de escalonamento em serviços do Windows, com relatórios auditáveis em HTML e PDF.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/ACL_Auditor_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NX5XZLL8WXW" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2219,11 +2221,11 @@
                 <img src="image_perfil/munin.png" alt="Munin App" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++20 • Qt6 • SIMD AVX2 • Zero-Copy</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SIMD AVX2 • Zero-Copy</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/munin-app.html" class="project-title-link" title="Ver subpágina do Munin App">Munin App</a></h2>
               </div>
             </div>
-            <p>Visualizador e analisador de logs massivos de altíssimo desempenho para Windows. Abertura instantânea de arquivos gigantescos via Memory-Mapped Files Win32, indexação vetorial SIMD (AVX2/SSE4.2) a mais de 3 GB/s, busca paralela multi-core com Regex JIT, monitoramento Live Tail em tempo real, histograma temporal time-slice e inspetor hierárquico de JSON.</p>
+            <p>Visualizador e analisador de logs massivos de altíssimo desempenho para Windows em C++23 e Qt 6.12.0. Abertura instantânea de arquivos gigantescos via Memory-Mapped Files Win32, indexação vetorial SIMD (AVX2/SSE4.2) a mais de 3 GB/s, busca paralela multi-core com Regex JIT, monitoramento Live Tail em tempo real, histograma temporal time-slice e inspetor hierárquico de JSON.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Munin_App_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PP4GVHR5THC" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2237,11 +2239,11 @@
                 <img src="image_perfil/huginn.png" alt="Huginn Sentinel" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Rust • egui • WGPU • SQLite WAL • 100% Offline</span>
+                <span class="badge-tech">Rust 2024 • Cargo 1.100.0 • egui 0.37.0 • WGPU • SQLite 3 WAL</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/huginn.html" class="project-title-link" title="Ver subpágina do Huginn Sentinel">Huginn Sentinel</a></h2>
               </div>
             </div>
-            <p>Plataforma local em Rust para monitoramento contínuo, inteligência e auditoria determinística do sistema de arquivos do Windows. Notificações kernel assíncronas (<code>ReadDirectoryChangesW</code> e canais <code>crossbeam-channel</code>), detecção semântica real de Renamed/Moved, baseline SHA-256, score de risco, análise estatística com boxplots e banco de dados SQLite local com 58 categorias de metadados.</p>
+            <p>Plataforma local em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0) para monitoramento contínuo, inteligência e auditoria determinística do sistema de arquivos do Windows. Notificações kernel assíncronas (<code>ReadDirectoryChangesW</code>, <code>notify 8.2.1</code> e canais <code>crossbeam-channel 0.5.17</code>), detecção semântica real de Renamed/Moved, baseline SHA-256, score de risco, análise estatística com boxplots e banco de dados SQLite 3 local (<code>rusqlite 0.41.0</code>) com 58 categorias de metadados.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/HuginnSentinel_rs" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NHQTGB26LMK" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2255,11 +2257,11 @@
                 <img src="image_perfil/concrete_mix_design.png" alt="Concrete Mix Designer" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++20 • Qt6 • Engenharia Civil • ABNT NBR</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Engenharia Civil • ABNT NBR</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/concrete_mix_design.html" class="project-title-link" title="Ver subpágina do Concrete Mix Designer">Concrete Mix Designer</a></h2>
               </div>
             </div>
-            <p>Software de engenharia civil para dosagem experimental e racional de concreto de cimento Portland pelo Método IPT/EPUSP. Modela Leis de Abrams, Lyse e Molinari, empacotamento binário de britas, teor de argamassa seca (α), Diagrama IPT em 4 quadrantes, conformidade com ABNT NBR 12655/6118/7211/7212/8953, receita de canteiro em padiolas e memorial de cálculo em PDF.</p>
+            <p>Software de engenharia civil em C++23 e Qt 6.12.0 (<code>QtWidgets</code>, <code>Qt Charts</code>, <code>OpenGLWidgets</code>, <code>Sql</code>) para dosagem experimental e racional de concreto de cimento Portland pelo Método IPT/EPUSP. Modela Leis de Abrams, Lyse e Molinari, empacotamento binário de britas, teor de argamassa seca (α), Diagrama IPT em 4 quadrantes, conformidade com ABNT NBR 12655/6118/7211/7212/8953, receita de canteiro em padiolas e memorial de cálculo em PDF.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PB3M1HPF8M4" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2273,11 +2275,11 @@
                 <img src="image_perfil/eolo.png" alt="Eolo Platform" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Rust • egui • WGPU • ABNT NBR 6123:2023 • 100% Offline</span>
+                <span class="badge-tech">Rust 2024 • Cargo 1.100.0 • egui 0.37.0 • WGPU • ABNT NBR 6123</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/eolo-platform.html" class="project-title-link" title="Ver subpágina do Eolo Platform">Eolo Platform</a></h2>
               </div>
             </div>
-            <p>Plataforma de engenharia estrutural em Rust para cálculo e simulação de ações devidas ao vento em edificações em conformidade estrita com a ABNT NBR 6123:2023 e NBR 8800:2024. Modelagem paramétrica de galpões e coberturas industriais, fatores meteorológicos S1, S2 e S3 com estações FAB integradas, cálculo automatizado de coeficientes de pressão externa (Cpe) e interna (Cpi), reações lineares para pórticos e terças (kN/m), visualização de diagrama de cargas com wireframe 3D acelerado na GPU e emissão automática de memorial de cálculo estrutural.</p>
+            <p>Plataforma de engenharia estrutural em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0 / rusqlite 0.41.0) para cálculo e simulação de ações devidas ao vento em edificações em conformidade estrita com a ABNT NBR 6123:2023 e NBR 8800:2024. Modelagem paramétrica de galpões e coberturas industriais, fatores meteorológicos S1, S2 e S3 com estações FAB integradas, cálculo automatizado de coeficientes de pressão externa (Cpe) e interna (Cpi), reações lineares para pórticos e terças (kN/m), visualização de diagrama de cargas com wireframe 3D acelerado na GPU e emissão automática de memorial de cálculo estrutural.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/EoloPlatform_rs" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NHTCM7PZ9MM" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2291,11 +2293,11 @@
                 <img src="image_perfil/geoestabil.png" alt="GeoEstabil" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Rust • egui • Rayon • ABNT NBR 11682 / 6122 / 6118 • 100% Offline</span>
+                <span class="badge-tech">Rust 2024 • Cargo 1.100.0 • egui 0.37.0 • Rayon 1.10.0 • ABNT NBR</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/geoestabil.html" class="project-title-link" title="Ver subpágina do GeoEstabil">GeoEstabil</a></h2>
               </div>
             </div>
-            <p>Plataforma desktop em Rust para estudo e análise computacional de estabilidade de taludes e encostas (Bishop Simplificado, Fellenius e Janbu com varredura paralela via Rayon e Heatmap FS), empuxos de terra (Rankine e Coulomb), verificação de fundações (Hansen/Meyerhof) e dimensionamento em concreto armado de muros de contenção (fuste, ponta e calcanhar) segundo as normas ABNT NBR 11682:2009, NBR 6122:2022 e NBR 6118:2023, com exportação para HTML5/PDF (A4), Markdown e SVG vetorial.</p>
+            <p>Plataforma desktop em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0) para estudo e análise computacional de estabilidade de taludes e encostas (Bishop Simplificado, Fellenius e Janbu com varredura paralela via Rayon 1.10.0 e Heatmap FS), empuxos de terra (Rankine e Coulomb), verificação de fundações (Hansen/Meyerhof) e dimensionamento em concreto armado de muros de contenção (fuste, ponta e calcanhar) segundo as normas ABNT NBR 11682:2009, NBR 6122:2022 e NBR 6118:2023, com persistência SQLite 3 (<code>rusqlite 0.41.0</code>) e exportação para HTML5/PDF (A4), Markdown e SVG vetorial.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/GeoEstabil_rs" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9P9BDZ9RHRC7" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2309,11 +2311,11 @@
                 <img src="image_perfil/eisenpo.png" alt="EisenPo" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Matriz de Eisenhower</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • Matriz de Eisenhower</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/eisenpo.html" class="project-title-link" title="Ver subpágina do EisenPo">EisenPo</a></h2>
               </div>
             </div>
-            <p>Aplicação para priorização de tarefas usando a Matriz de Eisenhower (Urgente/Importante). Conta com persistência local em JSON, exportação/importação em planilhas Excel (XLSX) e PDF, visualização por calendário (dia, semana, mês) e módulos opcionais integrados de foco Pomodoro e Método Feynman.</p>
+            <p>Aplicação desktop nativa em C++23 e Qt 6.12.0 para priorização de tarefas usando a Matriz de Eisenhower (Urgente/Importante). Conta com persistência local em JSON e SQLite 3, exportação/importação em planilhas Excel (XLSX) e PDF, visualização por calendário (dia, semana, mês) e módulos opcionais integrados de foco Pomodoro e Método Feynman.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/EisenPo_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9MW96RN044TT" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2327,11 +2329,11 @@
                 <img src="image_perfil/autismo.png" alt="Lúmen" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Acessibilidade</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • Acessibilidade</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/lumen.html" class="project-title-link" title="Ver subpágina do Lúmen">Lúmen</a></h2>
               </div>
             </div>
-            <p>Aplicativo desktop voltado para apoiar jovens e adultos neurodivergentes (TEA, TDAH, Dislexia) em estudo e organização. Integra leitor acessível com vozes neurais, ferramentas de priorização de tarefas, timers Pomodoro, mapas mentais e recursos para explicação ativa (Método Feynman).</p>
+            <p>Aplicativo desktop nativo em C++23 e Qt 6.12.0 (SQLite 3 <code>UnifiedTaskStore</code>) voltado para apoiar jovens e adultos neurodivergentes (TEA, TDAH, Dislexia) em estudo e organização. Integra leitor acessível com vozes neurais, ferramentas de priorização de tarefas, timers Pomodoro, mapas mentais e recursos para explicação ativa (Método Feynman).</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9N70CLLMVRPN" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2345,11 +2347,11 @@
                 <img src="image_perfil/eisenhower.png" alt="Eisenhower Organizer" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Produtividade</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • Produtividade</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/eisenhower-organizer.html" class="project-title-link" title="Ver subpágina do Eisenhower Organizer">Eisenhower Organizer</a></h2>
               </div>
             </div>
-            <p>Aplicativo leve para priorizar tarefas usando a Matriz de Eisenhower, com foco em produtividade, velocidade e simplicidade no gerenciamento diário.</p>
+            <p>Aplicativo desktop nativo em C++23 e Qt 6.12.0 (SQLite 3 <code>UnifiedTaskStore</code>) para priorizar tarefas usando a Matriz de Eisenhower, com foco em produtividade, velocidade e simplicidade no gerenciamento diário.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9P289X0185C3" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2363,11 +2365,11 @@
                 <img src="image_perfil/Manager-BackUp.png" alt="Compression Manager" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Python 3.10+ • Qt • Backup</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • AES-256 • Backup</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/compression-manager.html" class="project-title-link" title="Ver subpágina do Compression Manager">Compression Manager</a></h2>
               </div>
             </div>
-            <p>Aplicativo de backup e compressão de arquivos com interface gráfica intuitiva, automação de rotinas e suporte a múltiplos formatos de arquivamento.</p>
+            <p>Aplicativo desktop nativo em C++23 e Qt 6.12.0 (<code>Core</code>, <code>Gui</code>, <code>Widgets</code>, <code>PrintSupport</code>) para automação de backups e compressão de arquivos com criptografia AES-256, segregado nas edições Full (RAR, ZIP, 7Z, TAR, WIM via motores 7-Zip + WinRAR) e Standart (ZIP, 7Z, TAR, WIM via 7-Zip).</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Compression_Manager_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PJMT90R953K" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2381,11 +2383,11 @@
                 <img src="image_perfil/economia.png" alt="Economia APP" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Python • C++ • Finanças</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Finanças</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/economia-app.html" class="project-title-link" title="Ver subpágina do Economia APP">Economia APP</a></h2>
               </div>
             </div>
-            <p>Ferramenta de apoio ao estudo de Economia de Engenharia que automatiza cálculos financeiros frequentes (juros simples/compostos, anuidades, equivalência, amortização SAC/Price/SAM, VPL, VAUE e depreciação) com memória de cálculo detalhada.</p>
+            <p>Ferramenta desktop nativa em C++23 e Qt 6.12.0 (<code>Widgets</code>, <code>PrintSupport</code>, <code>MathRenderer</code> via <code>QPainter</code> e suíte CTest) para apoio à Engenharia Econômica que automatiza cálculos financeiros frequentes (juros simples/compostos, anuidades, equivalência, amortização SAC/Price/SAM, VPL, VAUE e depreciação) com memória de cálculo detalhada.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Economia_APP_cpp" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PLR0KD6KSJJ" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2399,11 +2401,11 @@
                 <img src="image_perfil/launcherebook2_256-256.png" alt="Launcher EBook" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Desktop</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Ninja 1.13.2 • Desktop</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/launcher-ebook.html" class="project-title-link" title="Ver subpágina do Launcher EBook">Launcher EBook</a></h2>
               </div>
             </div>
-            <p>Aplicação desktop em C++/Qt6 para catalogação e gerenciamento de e-books e documentos locais com metadados e estatísticas de leitura.</p>
+            <p>Aplicação desktop nativa em C++23 e Qt 6.12.0 (CMake 3.28+ / Ninja 1.13.2 / MSVC 14.52 / MinGW-w64 GCC 15.1.0) para catalogação e gerenciamento de e-books e documentos locais com metadados e estatísticas de leitura.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Launcher_EBook" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <button type="button" class="cta tertiary btn-open-msg" data-repo="Launcher_EBook" data-app="Launcher EBook">💬 Mensagem</button>
@@ -2416,11 +2418,11 @@
                 <img src="https://raw.githubusercontent.com/fernandoncidade/Compare_Following_Follower/main/source/assets/icons/FollowingFollower_256-256.png" alt="Compare Following Follower" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Python 3.10+ • PySide6</span>
+                <span class="badge-tech">Python 3.10+ • PySide6 6.11.1 • Nuitka 4.1.3</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/compare-following-follower.html" class="project-title-link" title="Ver subpágina do Compare Following Follower">Compare - Following and Follower</a></h2>
               </div>
             </div>
-            <p>Aplicativo desktop para comparar de forma prática conexões no GitHub (quem você segue e quem te segue), permitindo auditoria visual rápida da sua rede.</p>
+            <p>Aplicativo desktop em Python 3.10+ e PySide6 6.11.1 (<code>requests 2.34.2</code>, <code>urllib3 2.7.0</code>, Nuitka 4.1.3) para comparar de forma prática conexões no GitHub (quem você segue e quem te segue), permitindo auditoria visual rápida da sua rede.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Compare_Following_Follower" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <button type="button" class="cta tertiary btn-open-msg" data-repo="Compare_Following_Follower" data-app="Compare - Following and Follower">💬 Mensagem</button>
@@ -2433,11 +2435,11 @@
                 <span class="repo-card-icon-placeholder" style="font-size:2.2rem;margin-right:4px;">🎓</span>
               </a>
               <div>
-                <span class="badge-tech">Python • PySide6</span>
+                <span class="badge-tech">Python 3.10+ • PySide6 6.11.0 • ReportLab 4.4.10</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/agenda-avaliacoes-academicas.html" class="project-title-link" title="Ver subpágina da Agenda Avaliações Acadêmicas">Agenda Avaliações Acadêmicas</a></h2>
               </div>
             </div>
-            <p>Sistema para gerenciamento de atividades avaliativas em ambientes educacionais, usando PySide6 e módulos personalizados para acompanhamento do calendário escolar.</p>
+            <p>Sistema para gerenciamento de atividades avaliativas em ambientes educacionais, usando Python 3.10+, PySide6 6.11.0, SQLite 3, ReportLab 4.4.10 e Nuitka 4.0.8 para acompanhamento do calendário escolar.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas" target="_blank" rel="noopener noreferrer">Ver repositório</a>
               <button type="button" class="cta tertiary btn-open-msg" data-repo="Agenda_Avaliacoes_Academicas" data-app="Agenda Avaliações Acadêmicas">💬 Mensagem</button>
@@ -2449,7 +2451,7 @@
 
     <section id="sec-enus" class="lang-section">
       <div class="note">
-        <b>Hello, I'm Fernando Nillsson Cidade!</b> Undergraduate student in the Bachelor of Civil Engineering at the Federal University of Paraná (UFPR) — everything I develop stems from an intense self-taught activity and deep scientific and technological curiosity. Self-taught software developer with solid hands-on practice in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C, and Python (3.10+), dedicated to studying and implementing ultra-high-performance native systems architecture, clean and memory-safe code design, advanced data structures and algorithms, multi-core parallelism and SIMD vectorization, cybersecurity and forensic file system auditing, real-time massive log processing, 3D finite element structural (FEA), wind, geotechnical, and concrete technology simulation (ABNT NBR standards), engineering economics, data science, data compression, cognitive accessibility for neurodivergent users, and productivity tooling — combining Qt6, egui/WGPU, OpenGL 3.3 Core, Eigen, the Win32 API, and local relational databases with total data sovereignty (100% offline and zero telemetry).
+        <b>Hello, I'm Fernando Nillsson Cidade!</b> Undergraduate student in the Bachelor of Civil Engineering at the Federal University of Paraná (UFPR) — everything I develop stems from an intense self-taught activity and deep scientific and technological curiosity. Self-taught software developer with solid hands-on practice in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions, Cargo 1.100.0), C (C99/C11), and Python (3.10+), dedicated to studying and implementing ultra-high-performance native systems architecture, clean and memory-safe code design, advanced data structures and algorithms, multi-core parallelism and SIMD vectorization, cybersecurity and forensic file system auditing, real-time massive log processing, 3D finite element structural (FEA), wind, geotechnical, and concrete technology simulation (ABNT NBR standards), engineering economics, data science, data compression, cognitive accessibility for neurodivergent users, and productivity tooling — combining Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, the Win32 API, and local relational databases with total data sovereignty (100% offline and zero telemetry).
       </div>
 
       <div class="grid">
@@ -2464,12 +2466,12 @@
                   <div class="skill-preview-head-info">
                     <div class="skill-preview-meta">
                       <span class="skill-num-badge">01 / 10</span>
-                      <span class="skill-tech-pill">C++17/20/23 • Rust 2021/2024 • C99/C11 • Python 3.10+</span>
+                      <span class="skill-tech-pill">C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C99/C11 • Python 3.10+</span>
                     </div>
                     <h4 class="skill-preview-title"><a href="skills/linguagens-compiladores.html" class="skill-preview-title-link" title="Open complete skill page">Programming Languages, Compilers &amp; Standards <span class="skill-arrow">→</span></a></h4>
                   </div>
                 </div>
-                <p class="skill-preview-summary">Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 2022, Clang/LLVM, GCC, Cargo, and CMake toolchains.</p>
+                <p class="skill-preview-summary">Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions, Cargo 1.100.0), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, and CMake 3.28+ toolchains.</p>
                 <div class="skill-preview-footer"><a href="skills/linguagens-compiladores.html" class="skill-explore-link">🔍 View complete skill</a></div>
               </div>
 
@@ -2539,12 +2541,12 @@
                   <div class="skill-preview-head-info">
                     <div class="skill-preview-meta">
                       <span class="skill-num-badge">06 / 10</span>
-                      <span class="skill-tech-pill">Qt 6.11 • egui • OpenGL 3.3 (SSAA/MSAA/SDF) • WGPU</span>
+                      <span class="skill-tech-pill">Qt 6.12.0 • egui 0.37 • OpenGL 3.3 (SSAA/MSAA/SDF) • WGPU</span>
                     </div>
                     <h4 class="skill-preview-title"><a href="skills/interfaces-graficas-gpu.html" class="skill-preview-title-link" title="Open complete skill page">Graphical User Interface (GUI) Engineering &amp; GPU Rendering <span class="skill-arrow">→</span></a></h4>
                   </div>
                 </div>
-                <p class="skill-preview-summary">Construction of highly responsive native desktop interfaces with Qt6/Qt 6.11, PySide6, and Rust egui/eframe, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling.</p>
+                <p class="skill-preview-summary">Construction of highly responsive native desktop interfaces with Qt 6.12.0, PySide6 6.11, and Rust egui 0.37 / eframe 0.37, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling.</p>
                 <div class="skill-preview-footer"><a href="skills/interfaces-graficas-gpu.html" class="skill-explore-link">🔍 View complete skill</a></div>
               </div>
 
@@ -2613,22 +2615,22 @@
           <div class="card">
             <h3>🎯 Main Projects</h3>
             <ul class="subtopics">
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/OmniFrame3D_cpp">OmniFrame 3D (C++23 / Qt 6.11.1 / Eigen / OpenGL 3.3)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp">Linceu Lighthouse (C++23 / Qt 6.11.1)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/ACL_Auditor_cpp">ACL Auditor (C++20 / Qt 6.11)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Munin_App_cpp">Munin App (C++20 / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/HuginnSentinel_rs">Huginn Sentinel (Rust / egui / SQLite)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EoloPlatform_rs">Eolo Platform (Rust / egui / WGPU)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/GeoEstabil_rs">GeoEstabil (Rust / egui / Rayon)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp">Concrete Mix Designer (C++20 / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EisenPo_cpp">EisenPo (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Lúmen (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Eisenhower Organizer (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compression_Manager_cpp">Compression Manager (Python / Qt)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Economia_APP_cpp">Economia APP (Python / C++)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Launcher_EBook">Launcher EBook (C++ / Qt6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas">Academic Evaluations Scheduler (Python / PySide6)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compare_Following_Follower">Compare - Following and Follower (Python / PySide6)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/OmniFrame3D_cpp">OmniFrame 3D (C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp">Linceu Lighthouse (C++23 / Qt 6.12.0 / SQLite 3 WAL)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/ACL_Auditor_cpp">ACL Auditor (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Munin_App_cpp">Munin App (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/HuginnSentinel_rs">Huginn Sentinel (Rust 2024 / Cargo 1.100.0 / egui 0.37.0 / rusqlite 0.41.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EoloPlatform_rs">Eolo Platform (Rust 2024 / Cargo 1.100.0 / egui 0.37.0 / WGPU)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/GeoEstabil_rs">GeoEstabil (Rust 2024 / Cargo 1.100.0 / egui 0.37.0 / Rayon 1.10.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp">Concrete Mix Designer (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/EisenPo_cpp">EisenPo (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Lúmen (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">Eisenhower Organizer (C++23 / Qt 6.12.0 / SQLite 3)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compression_Manager_cpp">Compression Manager (C++23 / Qt 6.12.0 / AES-256)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Economia_APP_cpp">Economia APP (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Launcher_EBook">Launcher EBook (C++23 / Qt 6.12.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas">Academic Evaluations Scheduler (Python 3.10+ / PySide6 6.11.0 / ReportLab 4.4.10)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Compare_Following_Follower">Compare - Following and Follower (Python 3.10+ / PySide6 6.11.1)</a></li>
             </ul>
           </div>
 
@@ -2644,7 +2646,7 @@
                     <a href="apps/omniframe-3d.html" class="store-app-title-link" title="View OmniFrame 3D subpage">
                       <span class="store-app-name">OmniFrame 3D</span>
                     </a>
-                    <span class="store-app-tag">3D Structural Analysis (FEA / OpenGL)</span>
+                    <span class="store-app-tag">3D Structural Analysis (C++23 • Qt 6.12.0 • OpenGL 3.3)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9P67Q1S3Z021" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2659,7 +2661,7 @@
                     <a href="apps/linceu-lighthouse.html" class="store-app-title-link" title="View Linceu Lighthouse subpage">
                       <span class="store-app-name">Linceu Lighthouse</span>
                     </a>
-                    <span class="store-app-tag">File Integrity Monitoring (FIM)</span>
+                    <span class="store-app-tag">File Integrity Monitoring FIM (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NN8Z5Z700TM" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2674,7 +2676,7 @@
                     <a href="apps/acl-auditor.html" class="store-app-title-link" title="View ACL Auditor subpage">
                       <span class="store-app-name">ACL Auditor</span>
                     </a>
-                    <span class="store-app-tag">NTFS & SMB Permission Auditor</span>
+                    <span class="store-app-tag">NTFS &amp; SMB Permission Auditor (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NX5XZLL8WXW" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2689,7 +2691,7 @@
                     <a href="apps/munin-app.html" class="store-app-title-link" title="View Munin App subpage">
                       <span class="store-app-name">Munin App</span>
                     </a>
-                    <span class="store-app-tag">Massive Log Viewer (SIMD)</span>
+                    <span class="store-app-tag">Massive Log Viewer SIMD (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PP4GVHR5THC" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2704,7 +2706,7 @@
                     <a href="apps/huginn.html" class="store-app-title-link" title="View Huginn Sentinel subpage">
                       <span class="store-app-name">Huginn Sentinel</span>
                     </a>
-                    <span class="store-app-tag">Audit & File Monitoring (Rust)</span>
+                    <span class="store-app-tag">Audit &amp; File Monitoring (Rust 2024 • egui 0.37)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NHQTGB26LMK" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2719,7 +2721,7 @@
                     <a href="apps/concrete_mix_design.html" class="store-app-title-link" title="View Concrete Mix Designer subpage">
                       <span class="store-app-name">Concrete Mix Designer</span>
                     </a>
-                    <span class="store-app-tag">Concrete Mix Design (IPT / NBR)</span>
+                    <span class="store-app-tag">Concrete Mix Design IPT / NBR (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PB3M1HPF8M4" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2734,7 +2736,7 @@
                     <a href="apps/eolo-platform.html" class="store-app-title-link" title="View Eolo Platform subpage">
                       <span class="store-app-name">Eolo Platform</span>
                     </a>
-                    <span class="store-app-tag">Wind Loads (NBR 6123 & Rust)</span>
+                    <span class="store-app-tag">Wind Loads NBR 6123 (Rust 2024 • egui 0.37)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9NHTCM7PZ9MM" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2749,7 +2751,7 @@
                     <a href="apps/geoestabil.html" class="store-app-title-link" title="View GeoEstabil subpage">
                       <span class="store-app-name">GeoEstabil</span>
                     </a>
-                    <span class="store-app-tag">Slope Stability & Retaining Walls (NBR & Rust)</span>
+                    <span class="store-app-tag">Slopes &amp; Retaining Walls (Rust 2024 • egui 0.37)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9P9BDZ9RHRC7" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2764,7 +2766,7 @@
                     <a href="apps/eisenpo.html" class="store-app-title-link" title="View EisenPo subpage">
                       <span class="store-app-name">EisenPo</span>
                     </a>
-                    <span class="store-app-tag">Eisenhower Matrix, Pomodoro & Feynman</span>
+                    <span class="store-app-tag">Eisenhower, Pomodoro &amp; Feynman (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9MW96RN044TT" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2779,7 +2781,7 @@
                     <a href="apps/eisenhower-organizer.html" class="store-app-title-link" title="View Eisenhower Organizer subpage">
                       <span class="store-app-name">EISENHOWER ORGANIZER</span>
                     </a>
-                    <span class="store-app-tag">Task Organization & Prioritization</span>
+                    <span class="store-app-tag">Task Organization &amp; Prioritization (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9P289X0185C3" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2794,7 +2796,7 @@
                     <a href="apps/lumen.html" class="store-app-title-link" title="View Lúmen subpage">
                       <span class="store-app-name">Lúmen</span>
                     </a>
-                    <span class="store-app-tag">Study Support (ASD / ADHD / Dyslexia)</span>
+                    <span class="store-app-tag">Study Support ASD/ADHD/Dyslexia (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9N70CLLMVRPN" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2809,7 +2811,7 @@
                     <a href="apps/compression-manager.html" class="store-app-title-link" title="View Compression Manager subpage">
                       <span class="store-app-name">COMPRESSION MANAGER</span>
                     </a>
-                    <span class="store-app-tag">Intelligent Backup & Compression</span>
+                    <span class="store-app-tag">Backup &amp; Compression AES-256 (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PJMT90R953K" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2824,7 +2826,7 @@
                     <a href="apps/economia-app.html" class="store-app-title-link" title="View Economia APP subpage">
                       <span class="store-app-name">Economia APP</span>
                     </a>
-                    <span class="store-app-tag">Engineering Economics & Finance</span>
+                    <span class="store-app-tag">Engineering Economics &amp; Finance (C++23 • Qt 6.12.0)</span>
                   </div>
                 </div>
                 <a class="store-app-btn" href="https://apps.microsoft.com/detail/9PLR0KD6KSJJ" target="_blank" rel="noopener noreferrer">Get</a>
@@ -2835,9 +2837,10 @@
           <div class="card">
             <h3>📊 Dashboards</h3>
             <ul class="subtopics">
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management">Streamlit/Plotly/Pandas Management</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve">Pareto/ABC (Streamlit)</a></li>
-              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve">Pareto/ABC (TkInter)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Taipy">Taipy Management Dashboard (Python 3.10+ / Taipy 4.0.2 / Pandas 2.3.3 / Polars 1.34.0)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Management">Streamlit/Plotly/Pandas Management (Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve">Pareto/ABC (Streamlit 1.29.0 / Plotly 5.18.0 / Pandas 2.1.4)</a></li>
+              <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/fernandoncidade/Dashboard_TkInter_Pareto-Diagram_ABC-Curve">Pareto/ABC (TkInter / Matplotlib 3.8.2 / Pandas 2.1.4)</a></li>
             </ul>
           </div>
 
@@ -2873,11 +2876,11 @@
                 <img src="image_perfil/omniframe.png" alt="OmniFrame 3D" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++23 • Qt 6.11.1 • Eigen • OpenGL 3.3 Core • 100% Offline</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Eigen 3.4.0 • OpenGL 3.3 Core • 100% Offline</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/omniframe-3d.html" class="project-title-link" title="View OmniFrame 3D subpage">OmniFrame 3D</a></h2>
               </div>
             </div>
-            <p>Native Windows 3D Finite Element structural engineering suite engineered in C++23 (Qt-free <code>OmniFrameKernel</code>), Qt 6.11.1, Eigen 3.4.0, and OpenGL 3.3 Core. Covers unified 1D/2D/3D elements (Euler-Bernoulli/Timoshenko beams, Tri3/Quad4/Quad8 shells, and Tet4/Tet10/Hex8/Hex20 solids), linear static, modal, buckling, harmonic FRF, response spectrum, transient/seismic, and geometric nonlinear/J2 plasticity solvers, continuous Hermite force recovery, SSAA 200%/MSAA 16×/Shader SDF viewport, ABNT NBR audit, <code>.omniframe</code>/DXF/IFC4/VTK interop, A4 PDF reports, and <code>omniframe-cli.exe</code>.</p>
+            <p>Native Windows 3D Finite Element structural engineering suite engineered in C++23 (Qt-free <code>OmniFrameKernel</code>), Qt 6.12.0, Eigen 3.4.0, and OpenGL 3.3 Core (CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0). Covers unified 1D/2D/3D elements (Euler-Bernoulli/Timoshenko beams, Tri3/Quad4/Quad8 shells, and Tet4/Tet10/Hex8/Hex20 solids), linear static, modal, buckling, harmonic FRF, response spectrum, transient/seismic, and geometric nonlinear/J2 plasticity solvers, continuous Hermite force recovery, SSAA 200%/MSAA 16×/Shader SDF viewport, ABNT NBR audit, <code>.omniframe</code>/DXF/IFC4/VTK interop, A4 PDF reports, and <code>omniframe-cli.exe</code>.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/OmniFrame3D_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9P67Q1S3Z021" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2891,11 +2894,11 @@
                 <img src="image_perfil/linceu_sem_fundo.png" alt="Linceu Lighthouse" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++23 • Qt 6.11.1 • SQLite WAL • 100% Offline</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 WAL • 100% Offline</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/linceu-lighthouse.html" class="project-title-link" title="View Linceu Lighthouse subpage">Linceu Lighthouse</a></h2>
               </div>
             </div>
-            <p>Native Windows desktop suite engineered in C++23 (<code>Cpp23ModernCore.h</code>, <code>std::jthread</code>/<code>std::stop_token</code>, <code>std::expected</code>, <code>constexpr O(log n)</code> lookup tables) and Qt 6.11.1 for AI-free local file intelligence, searchable history, and deterministic auditing. Features real-time Win32 monitoring (<code>ReadDirectoryChangesW</code>) with true <code>RENAMED</code>/<code>MOVED</code> semantic correlation, single-pass SHA-256 &amp; Shannon entropy anomaly detection (<code>&ge; 7.25 bits/byte</code>), SQLite WAL with 30+ metadata categories, Welford statistics, 17 native charts, 6-format export (<code>.xlsx</code>, <code>.csv</code>, <code>.txt</code>, <code>.json</code>, <code>.xml</code>, <code>.db</code>), <code>linceu-lighthouse-cli.exe</code>, and 6 languages.</p>
+            <p>Native Windows desktop suite engineered in C++23 (<code>Cpp23ModernCore.h</code>, <code>std::jthread</code>/<code>std::stop_token</code>, <code>std::expected</code>, <code>constexpr O(log n)</code> lookup tables) and Qt 6.12.0 for AI-free local file intelligence, searchable history, and deterministic auditing. Features real-time Win32 monitoring (<code>ReadDirectoryChangesW</code>) with true <code>RENAMED</code>/<code>MOVED</code> semantic correlation, single-pass SHA-256 &amp; Shannon entropy anomaly detection (<code>&ge; 7.25 bits/byte</code>), SQLite 3 WAL with 30+ metadata categories, Welford statistics, 17 native charts, 6-format export (<code>.xlsx</code>, <code>.csv</code>, <code>.txt</code>, <code>.json</code>, <code>.xml</code>, <code>.db</code>), <code>linceu-lighthouse-cli.exe</code>, and 6 languages.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NN8Z5Z700TM" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2909,11 +2912,11 @@
                 <img src="image_perfil/acl_auditor.png" alt="ACL Auditor" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++20 • Qt 6.11 • NTFS & SMB</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • NTFS &amp; SMB</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/acl-auditor.html" class="project-title-link" title="View ACL Auditor subpage">ACL Auditor</a></h2>
               </div>
             </div>
-            <p>Enterprise-grade Windows NTFS and SMB permission auditor. Features causal effective access evaluation, token simulation, nested group expansion, security vulnerability detection, and privilege escalation auditing in Windows services, complete with auditable HTML and PDF exports.</p>
+            <p>Enterprise-grade Windows NTFS and SMB permission auditor engineered natively in C++23, Qt 6.12.0, and SQLite 3. Features causal effective access evaluation, token simulation, nested group expansion, security vulnerability detection, and privilege escalation auditing in Windows services, complete with auditable HTML and PDF exports.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/ACL_Auditor_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NX5XZLL8WXW" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2927,11 +2930,11 @@
                 <img src="image_perfil/munin.png" alt="Munin App" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++20 • Qt6 • SIMD AVX2 • Zero-Copy</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SIMD AVX2 • Zero-Copy</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/munin-app.html" class="project-title-link" title="View Munin App subpage">Munin App</a></h2>
               </div>
             </div>
-            <p>Ultra-high performance massive log viewer and diagnostic tool for Windows. Instant opening of gigabyte-scale logs via Win32 Memory-Mapped Files, high-throughput SIMD vector indexing (AVX2/SSE4.2) exceeding 3 GB/s, multi-core parallel search with JIT Regex, real-time Live Tail monitoring, time-slice histogram, and structured JSON tree inspector.</p>
+            <p>Ultra-high performance massive log viewer and diagnostic tool for Windows in C++23 and Qt 6.12.0. Instant opening of gigabyte-scale logs via Win32 Memory-Mapped Files, high-throughput SIMD vector indexing (AVX2/SSE4.2) exceeding 3 GB/s, multi-core parallel search with JIT Regex, real-time Live Tail monitoring, time-slice histogram, and structured JSON tree inspector.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Munin_App_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PP4GVHR5THC" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2945,11 +2948,11 @@
                 <img src="image_perfil/huginn.png" alt="Huginn Sentinel" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Rust • egui • WGPU • SQLite WAL • 100% Offline</span>
+                <span class="badge-tech">Rust 2024 • Cargo 1.100.0 • egui 0.37.0 • WGPU • SQLite 3 WAL</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/huginn.html" class="project-title-link" title="View Huginn Sentinel subpage">Huginn Sentinel</a></h2>
               </div>
             </div>
-            <p>Native local platform in Rust for continuous activity monitoring, structured history, and deterministic file system auditing on Windows. Asynchronous kernel event hooks (<code>ReadDirectoryChangesW</code> and <code>crossbeam-channel</code>), true Rename/Move semantic correlation, SHA-256 baselines, risk scoring, statistical boxplot analytics, and local SQLite database indexing 58 metadata categories.</p>
+            <p>Native local platform in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0) for continuous activity monitoring, structured history, and deterministic file system auditing on Windows. Asynchronous kernel event hooks (<code>ReadDirectoryChangesW</code>, <code>notify 8.2.1</code>, and <code>crossbeam-channel 0.5.17</code>), true Rename/Move semantic correlation, SHA-256 baselines, risk scoring, statistical boxplot analytics, and local SQLite 3 database (<code>rusqlite 0.41.0</code>) indexing 58 metadata categories.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/HuginnSentinel_rs" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NHQTGB26LMK" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2963,11 +2966,11 @@
                 <img src="image_perfil/concrete_mix_design.png" alt="Concrete Mix Designer" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++20 • Qt6 • Civil Engineering • ABNT NBR</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Civil Engineering • ABNT NBR</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/concrete_mix_design.html" class="project-title-link" title="View Concrete Mix Designer subpage">Concrete Mix Designer</a></h2>
               </div>
             </div>
-            <p>Civil engineering software for experimental and rational Portland cement concrete mix proportioning using the IPT/EPUSP Method. Models Abrams, Lyse, and Molinari laws, coarse aggregate binary packing, dry mortar content (α), interactive IPT 4-quadrant diagram, ABNT NBR 12655/6118/7211/7212/8953 compliance, field batching recipes, and PDF reports.</p>
+            <p>Civil engineering software built in C++23 and Qt 6.12.0 (<code>QtWidgets</code>, <code>Qt Charts</code>, <code>OpenGLWidgets</code>, <code>Sql</code>) for experimental and rational Portland cement concrete mix proportioning using the IPT/EPUSP Method. Models Abrams, Lyse, and Molinari laws, coarse aggregate binary packing, dry mortar content (α), interactive IPT 4-quadrant diagram, ABNT NBR 12655/6118/7211/7212/8953 compliance, field batching recipes, and PDF reports.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PB3M1HPF8M4" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2981,11 +2984,11 @@
                 <img src="image_perfil/eolo.png" alt="Eolo Platform" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Rust • egui • WGPU • ABNT NBR 6123:2023 • 100% Offline</span>
+                <span class="badge-tech">Rust 2024 • Cargo 1.100.0 • egui 0.37.0 • WGPU • ABNT NBR 6123</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/eolo-platform.html" class="project-title-link" title="View Eolo Platform subpage">Eolo Platform</a></h2>
               </div>
             </div>
-            <p>Structural engineering platform written in Rust for calculating and simulating wind actions on buildings in strict compliance with ABNT NBR 6123:2023 and NBR 8800:2024. Features parametric modeling of industrial warehouses and roofs, S1, S2, and S3 wind factors with official FAB meteorological stations, automated external (Cpe) and internal (Cpi) pressure coefficients, distributed linear reactions for portal frames and purlins (kN/m), interactive 3D wireframe load diagrams accelerated on the GPU, and automated engineering calculation reports.</p>
+            <p>Structural engineering platform written in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0 / rusqlite 0.41.0) for calculating and simulating wind actions on buildings in strict compliance with ABNT NBR 6123:2023 and NBR 8800:2024. Features parametric modeling of industrial warehouses and roofs, S1, S2, and S3 wind factors with official FAB meteorological stations, automated external (Cpe) and internal (Cpi) pressure coefficients, distributed linear reactions for portal frames and purlins (kN/m), interactive 3D wireframe load diagrams accelerated on the GPU, and automated engineering calculation reports.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/EoloPlatform_rs" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9NHTCM7PZ9MM" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -2999,11 +3002,11 @@
                 <img src="image_perfil/geoestabil.png" alt="GeoEstabil" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Rust • egui • Rayon • ABNT NBR 11682 / 6122 / 6118 • 100% Offline</span>
+                <span class="badge-tech">Rust 2024 • Cargo 1.100.0 • egui 0.37.0 • Rayon 1.10.0 • ABNT NBR</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/geoestabil.html" class="project-title-link" title="View GeoEstabil subpage">GeoEstabil</a></h2>
               </div>
             </div>
-            <p>Desktop geotechnical and structural platform written in Rust for academic study and computational analysis of slope stability (Simplified Bishop, Fellenius, and Janbu with parallel Rayon grid sweeps and FS Heatmaps), earth pressures (Rankine and Coulomb), foundation bearing verification (Hansen/Meyerhof), and reinforced concrete retaining wall sizing (stem, toe, and heel) per ABNT NBR 11682:2009, NBR 6122:2022, and NBR 6118:2023, featuring direct export to HTML5/PDF (A4), Markdown, and vector SVG.</p>
+            <p>Desktop geotechnical and structural platform written in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0) for academic study and computational analysis of slope stability (Simplified Bishop, Fellenius, and Janbu with parallel Rayon 1.10.0 grid sweeps and FS Heatmaps), earth pressures (Rankine and Coulomb), foundation bearing verification (Hansen/Meyerhof), and reinforced concrete retaining wall sizing (stem, toe, and heel) per ABNT NBR 11682:2009, NBR 6122:2022, and NBR 6118:2023, featuring SQLite 3 persistence (<code>rusqlite 0.41.0</code>) and direct export to HTML5/PDF (A4), Markdown, and vector SVG.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/GeoEstabil_rs" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9P9BDZ9RHRC7" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -3017,11 +3020,11 @@
                 <img src="image_perfil/eisenpo.png" alt="EisenPo" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Eisenhower Matrix</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • Eisenhower Matrix</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/eisenpo.html" class="project-title-link" title="View EisenPo subpage">EisenPo</a></h2>
               </div>
             </div>
-            <p>Agile task management and prioritization app based on the Eisenhower Matrix (Urgent/Important). Features persistent local JSON storage, export/import to Excel spreadsheets (XLSX) and PDF, calendar visualization (day, week, month), and integrated modules for Pomodoro focus and Feynman Technique concept review.</p>
+            <p>Native C++23 and Qt 6.12.0 agile task management and prioritization app based on the Eisenhower Matrix (Urgent/Important). Features persistent local JSON and SQLite 3 storage, export/import to Excel spreadsheets (XLSX) and PDF, calendar visualization (day, week, month), and integrated modules for Pomodoro focus and Feynman Technique concept review.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/EisenPo_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9MW96RN044TT" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -3035,11 +3038,11 @@
                 <img src="image_perfil/autismo.png" alt="Lúmen" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Accessibility</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • Accessibility</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/lumen.html" class="project-title-link" title="View Lúmen subpage">Lúmen</a></h2>
               </div>
             </div>
-            <p>Desktop application built to support neurodivergent youth and adults (ASD, ADHD, Dyslexia) in studying and daily organization. Features an accessible reader with neural voices, task prioritization, gentle visual Pomodoro timers, mind maps, and active explanation tools (Feynman Method).</p>
+            <p>Native C++23 and Qt 6.12.0 desktop application (SQLite 3 <code>UnifiedTaskStore</code>) built to support neurodivergent youth and adults (ASD, ADHD, Dyslexia) in studying and daily organization. Features an accessible reader with neural voices, task prioritization, gentle visual Pomodoro timers, mind maps, and active explanation tools (Feynman Method).</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9N70CLLMVRPN" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -3053,11 +3056,11 @@
                 <img src="image_perfil/eisenhower.png" alt="Eisenhower Organizer" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Productivity</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • SQLite 3 • Productivity</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/eisenhower-organizer.html" class="project-title-link" title="View Eisenhower Organizer subpage">Eisenhower Organizer</a></h2>
               </div>
             </div>
-            <p>Lightweight task manager built on the Eisenhower Matrix (Important/Urgent), focused on productivity, speed, and simplicity in daily task prioritization.</p>
+            <p>Lightweight native C++23 and Qt 6.12.0 task manager (SQLite 3 <code>UnifiedTaskStore</code>) built on the Eisenhower Matrix (Important/Urgent), focused on productivity, speed, and simplicity in daily task prioritization.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9P289X0185C3" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -3071,11 +3074,11 @@
                 <img src="image_perfil/Manager-BackUp.png" alt="Compression Manager" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Python 3.10+ • Qt • Backup</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • AES-256 • Backup</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/compression-manager.html" class="project-title-link" title="View Compression Manager subpage">Compression Manager</a></h2>
               </div>
             </div>
-            <p>Complete backup and file compression application with an intuitive user interface, profile management, and support for multiple archive formats.</p>
+            <p>Native C++23 and Qt 6.12.0 (<code>Core</code>, <code>Gui</code>, <code>Widgets</code>, <code>PrintSupport</code>) desktop application for automated backups and file compression with AES-256 encryption, split into Full (RAR, ZIP, 7Z, TAR, WIM via 7-Zip + WinRAR engines) and Standart (ZIP, 7Z, TAR, WIM via 7-Zip) editions.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Compression_Manager_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PJMT90R953K" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -3089,11 +3092,11 @@
                 <img src="image_perfil/economia.png" alt="Economia APP" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Python • C++ • Finance</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Finance</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/economia-app.html" class="project-title-link" title="View Economia APP subpage">Economia APP</a></h2>
               </div>
             </div>
-            <p>Study and engineering tool automating common financial calculations (simple/compound interest, annuities, rate equivalence, amortization SAC/Price/SAM, NPV, EUAW, and depreciation) with step-by-step resolution records.</p>
+            <p>Native C++23 and Qt 6.12.0 (<code>Widgets</code>, <code>PrintSupport</code>, custom <code>MathRenderer</code> via <code>QPainter</code>, CTest suite) study and engineering tool automating common financial calculations (simple/compound interest, annuities, rate equivalence, amortization SAC/Price/SAM, NPV, EUAW, and depreciation) with step-by-step resolution records.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Economia_APP_cpp" target="_blank" rel="noopener noreferrer">Open repository</a>
               <a class="cta secondary" href="https://apps.microsoft.com/detail/9PLR0KD6KSJJ" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
@@ -3107,11 +3110,11 @@
                 <img src="image_perfil/launcherebook2_256-256.png" alt="Launcher EBook" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">C++ • Qt6 • Desktop</span>
+                <span class="badge-tech">C++23 • Qt 6.12.0 • Ninja 1.13.2 • Desktop</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/launcher-ebook.html" class="project-title-link" title="View Launcher EBook subpage">Launcher EBook</a></h2>
               </div>
             </div>
-            <p>C++/Qt6 desktop application for cataloging local e-books and documents, viewing basic metadata, generating library statistics, and launching files with associated viewers.</p>
+            <p>Native C++23 and Qt 6.12.0 (CMake 3.28+ / Ninja 1.13.2 / MSVC 14.52 / MinGW-w64 GCC 15.1.0) desktop application for cataloging local e-books and documents, viewing basic metadata, generating library statistics, and launching files with associated viewers.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Launcher_EBook" target="_blank" rel="noopener noreferrer">Open repository</a>
               <button type="button" class="cta tertiary btn-open-msg" data-repo="Launcher_EBook" data-app="Launcher EBook">💬 Message</button>
@@ -3124,11 +3127,11 @@
                 <img src="https://raw.githubusercontent.com/fernandoncidade/Compare_Following_Follower/main/source/assets/icons/FollowingFollower_256-256.png" alt="Compare Following Follower" class="project-icon">
               </a>
               <div>
-                <span class="badge-tech">Python 3.10+ • PySide6</span>
+                <span class="badge-tech">Python 3.10+ • PySide6 6.11.1 • Nuitka 4.1.3</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/compare-following-follower.html" class="project-title-link" title="View Compare - Following and Follower subpage">Compare - Following and Follower</a></h2>
               </div>
             </div>
-            <p>Practical desktop application to compare and audit GitHub network connections (following vs. followers), turning large lists into clear decisions.</p>
+            <p>Practical Python 3.10+ and PySide6 6.11.1 (<code>requests 2.34.2</code>, <code>urllib3 2.7.0</code>, Nuitka 4.1.3) desktop application to compare and audit GitHub network connections (following vs. followers), turning large lists into clear decisions.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Compare_Following_Follower" target="_blank" rel="noopener noreferrer">Open repository</a>
               <button type="button" class="cta tertiary btn-open-msg" data-repo="Compare_Following_Follower" data-app="Compare - Following and Follower">💬 Message</button>
@@ -3141,11 +3144,11 @@
                 <span class="repo-card-icon-placeholder" style="font-size:2.2rem;margin-right:4px;">🎓</span>
               </a>
               <div>
-                <span class="badge-tech">Python • PySide6</span>
+                <span class="badge-tech">Python 3.10+ • PySide6 6.11.0 • ReportLab 4.4.10</span>
                 <h2 style="margin:0;font-size:1.35rem;"><a href="apps/agenda-avaliacoes-academicas.html" class="project-title-link" title="View Academic Evaluations Scheduler subpage">Academic Evaluations Scheduler</a></h2>
               </div>
             </div>
-            <p>Management system for academic evaluation activities, built with PySide6 and custom modules to track course calendars and deadlines.</p>
+            <p>Management system for academic evaluation activities, built with Python 3.10+, PySide6 6.11.0, SQLite 3, ReportLab 4.4.10, and Nuitka 4.0.8 to track course calendars and deadlines.</p>
             <div class="card-actions">
               <a class="cta" href="https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas" target="_blank" rel="noopener noreferrer">Open repository</a>
               <button type="button" class="cta tertiary btn-open-msg" data-repo="Agenda_Avaliacoes_Academicas" data-app="Academic Evaluations Scheduler">💬 Message</button>
@@ -3199,7 +3202,7 @@
       <a href="https://github.com/fernandoncidade" target="_blank" rel="noopener noreferrer">Perfil no GitHub</a>
     </div>
     <div id="footer-sub" class="footer-sub">
-      Graduando no Bacharelado em Engenharia Civil (UFPR) • Programação Autodidata &amp; Curiosidade Científica • C++17/20/23 • Rust • C • Python • 100% Offline &amp; Open Source
+      Graduando no Bacharelado em Engenharia Civil (UFPR) • Programação Autodidata &amp; Curiosidade Científica • C++17/20/23 • Rust 2024 (Cargo 1.100.0) • C11 • Python 3.10+ • 100% Offline &amp; Open Source
     </div>
   </footer>
 

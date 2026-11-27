@@ -18,8 +18,8 @@
       icon: '⚙️',
       ptTitle: 'Linguagens de Programação, Compiladores & Padrões',
       enTitle: 'Programming Languages, Compilers & Standards',
-      ptSummary: 'Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 2022, Clang/LLVM, GCC, Cargo e CMake.',
-      enSummary: 'Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 2022, Clang/LLVM, GCC, Cargo, and CMake toolchains.'
+      ptSummary: 'Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0 e CMake 3.28+.',
+      enSummary: 'Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, and CMake 3.28+ toolchains.'
     },
     {
       num: '02',
@@ -63,8 +63,8 @@
       icon: '🎨',
       ptTitle: 'Engenharia de Interfaces Gráficas (GUI) & Renderização GPU',
       enTitle: 'Graphical User Interface (GUI) Engineering & GPU Rendering',
-      ptSummary: 'Construção de interfaces desktop nativas de alta responsividade com Qt6/Qt 6.11, PySide6 e egui/eframe em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K.',
-      enSummary: 'Construction of highly responsive native desktop interfaces with Qt6/Qt 6.11, PySide6, and Rust egui/eframe, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling.'
+      ptSummary: 'Construção de interfaces desktop nativas de alta responsividade com Qt 6.12.0, PySide6 6.11 e egui 0.37 / eframe 0.37 em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K.',
+      enSummary: 'Construction of highly responsive native desktop interfaces with Qt 6.12.0, PySide6 6.11, and Rust egui 0.37 / eframe 0.37, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling.'
     },
     {
       num: '07',
