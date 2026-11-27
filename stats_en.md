@@ -1,12 +1,12 @@
 | Repository | Language | Hours | Lines | Commits | Productivity (L/H) |
 |------------|----------|-------|-------|---------|--------------|
-| ACL_Auditor_cpp | C++ | 2542.8h | 21190 | 1 | 8.33 l/h |
+| ACL_Auditor_cpp | C++ | 2797.4h | 23312 | 1 | 8.33 l/h |
 | Agenda_Avaliacoes_Academicas | Python | 523.6h | 6545 | 11 | 12.50 l/h |
-| Agenda_Avaliacoes_Academicas_cpp | C++ | 911.5h | 7596 | 3 | 8.33 l/h |
+| Agenda_Avaliacoes_Academicas_cpp | C++ | 1206.5h | 10054 | 1 | 8.33 l/h |
 | Compare_Following_Follower | Python | 886.3h | 11079 | 5 | 12.50 l/h |
 | Compression_Manager | Python | 569.9h | 5480 | 14 | 9.62 l/h |
 | Compression_Manager_7Z_RAR | Python | 577.8h | 5556 | 10 | 9.62 l/h |
-| Compression_Manager_cpp | C++ | 2092.7h | 13415 | 2 | 6.41 l/h |
+| Compression_Manager_cpp | C++ | 2536.6h | 16260 | 1 | 6.41 l/h |
 | Concrete_Mix_Designer_cpp | C++ | 2895.7h | 24131 | 1 | 8.33 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Management | Python | 58.5h | 1170 | 8 | 20.00 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve | Python | 55.8h | 1116 | 3 | 20.00 l/h |
@@ -18,11 +18,11 @@
 | Eisenhower_Organizer_Lumen_cpp | C++ | 17787.1h | 148226 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
 | EisenPo_cpp | C++ | 12535.6h | 104463 | 1 | 8.33 l/h |
-| EoloPlatform_rs | Rust | 1063.5h | 15953 | 1 | 15.00 l/h |
-| fernandoncidade | HTML | 581.9h | 18184 | 279 | 31.25 l/h |
+| EoloPlatform_rs | Rust | 1088.9h | 16334 | 1 | 15.00 l/h |
+| fernandoncidade | HTML | 584.2h | 18257 | 281 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
-| GeoEstabil_rs | Rust | 1612.7h | 24190 | 2 | 15.00 l/h |
-| HuginnSentinel_rs | Rust | 3984.7h | 59770 | 2 | 15.00 l/h |
+| GeoEstabil_rs | Rust | 1616.8h | 24252 | 1 | 15.00 l/h |
+| HuginnSentinel_rs | Rust | 4001.7h | 60025 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
 | Linceu_Lighthouse_cpp | C++ | 16369.9h | 136416 | 1 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
@@ -41,4 +41,4 @@
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| **TOTAL** | - | 102481.7h | 1049394 | 523 | - |
+| **TOTAL** | - | 103524.0h | 1057590 | 520 | - |
