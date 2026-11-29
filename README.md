@@ -27,9 +27,9 @@
 
 <div align="center">
 
-### 🕒 Total de Tempo Trabalhado: 103524.8h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total de Linhas Escritas: 1057613 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total de Commits: 523 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total de Tempo Trabalhado: 103436.4h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total de Linhas Escritas: 1056876 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total de Commits: 524 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
@@ -59,12 +59,12 @@
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
 | EisenPo_cpp | C++ | 12535.6h | 104463 | 1 | 8.33 l/h |
 | EoloPlatform_rs | Rust | 1088.9h | 16334 | 1 | 15.00 l/h |
-| fernandoncidade | HTML | 585.0h | 18280 | 284 | 31.25 l/h |
+| fernandoncidade | HTML | 585.0h | 18280 | 285 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1616.8h | 24252 | 1 | 15.00 l/h |
 | HuginnSentinel_rs | Rust | 4001.7h | 60025 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
-| Linceu_Lighthouse_cpp | C++ | 16369.9h | 136416 | 1 | 8.33 l/h |
+| Linceu_Lighthouse_cpp | C++ | 16281.5h | 135679 | 1 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
 | Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
 | Munin_App_cpp | C++ | 2118.2h | 17652 | 1 | 8.33 l/h |
@@ -81,7 +81,7 @@
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| **TOTAL** | - | 103524.8h | 1057613 | 523 | - |
+| **TOTAL** | - | 103436.4h | 1056876 | 524 | - |
 <!-- PUBLIC_REPOS_STATS_PT_END -->
 
 ## 🌻 Sobre Mim 🌻
@@ -507,9 +507,9 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 
 <div align="center">
 
-### 🕒 Total Working Time: 103524.8h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total Lines Written: 1057613 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total Commits: 523 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total Working Time: 103436.4h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total Lines Written: 1056876 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total Commits: 524 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
@@ -539,12 +539,12 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
 | EisenPo_cpp | C++ | 12535.6h | 104463 | 1 | 8.33 l/h |
 | EoloPlatform_rs | Rust | 1088.9h | 16334 | 1 | 15.00 l/h |
-| fernandoncidade | HTML | 585.0h | 18280 | 284 | 31.25 l/h |
+| fernandoncidade | HTML | 585.0h | 18280 | 285 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1616.8h | 24252 | 1 | 15.00 l/h |
 | HuginnSentinel_rs | Rust | 4001.7h | 60025 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
-| Linceu_Lighthouse_cpp | C++ | 16369.9h | 136416 | 1 | 8.33 l/h |
+| Linceu_Lighthouse_cpp | C++ | 16281.5h | 135679 | 1 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
 | Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
 | Munin_App_cpp | C++ | 2118.2h | 17652 | 1 | 8.33 l/h |
@@ -561,7 +561,7 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| **TOTAL** | - | 103524.8h | 1057613 | 523 | - |
+| **TOTAL** | - | 103436.4h | 1056876 | 524 | - |
 <!-- PUBLIC_REPOS_STATS_EN_END -->
 
 ## 🌻 About Me 🌻
