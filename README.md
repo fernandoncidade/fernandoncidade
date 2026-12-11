@@ -27,9 +27,9 @@
 
 <div align="center">
 
-### 🕒 Total de Tempo Trabalhado: 92718.8h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total de Linhas Escritas: 938497 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total de Commits: 527 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total de Tempo Trabalhado: 113180.1h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total de Linhas Escritas: 1139026 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total de Commits: 533 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
@@ -46,6 +46,7 @@
 | Compare_Following_Follower | Python | 886.3h | 11079 | 5 | 12.50 l/h |
 | Compression_Manager | Python | 569.9h | 5480 | 14 | 9.62 l/h |
 | Compression_Manager_7Z_RAR | Python | 577.8h | 5556 | 10 | 9.62 l/h |
+| Compression_Manager_cpp | C++ | 2358.4h | 15118 | 1 | 6.41 l/h |
 | Concrete_Mix_Designer_cpp | C++ | 2968.7h | 24739 | 2 | 8.33 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Management | Python | 58.5h | 1170 | 8 | 20.00 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve | Python | 55.8h | 1116 | 3 | 20.00 l/h |
@@ -56,9 +57,12 @@
 | Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_Lumen_cpp | C++ | 17764.9h | 148041 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
-| fernandoncidade | HTML | 584.6h | 18270 | 287 | 31.25 l/h |
+| EisenPo_cpp | C++ | 12315.8h | 102632 | 1 | 8.33 l/h |
+| EoloPlatform_rs | Rust | 881.4h | 13221 | 1 | 15.00 l/h |
+| fernandoncidade | HTML | 584.6h | 18270 | 288 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1616.7h | 24251 | 2 | 15.00 l/h |
+| HuginnSentinel_rs | Rust | 4301.5h | 64523 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
 | Linceu_Lighthouse_cpp | C++ | 16369.9h | 136416 | 1 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
@@ -75,11 +79,11 @@
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| ScaffMind_cpp | C++ | 7267.4h | 60562 | 1 | 8.33 l/h |
+| ScaffMind_cpp | C++ | 7406.5h | 61721 | 1 | 8.33 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| Version_Compiler_Editor_cpp | C++ | 1714.2h | 14285 | 1 | 8.33 l/h |
-| **TOTAL** | - | 92718.8h | 938497 | 527 | - |
+| Version_Compiler_Editor_cpp | C++ | 2179.3h | 18161 | 2 | 8.33 l/h |
+| **TOTAL** | - | 113180.1h | 1139026 | 533 | - |
 <!-- PUBLIC_REPOS_STATS_PT_END -->
 
 ## 🌻 Sobre Mim 🌻
@@ -505,9 +509,9 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 
 <div align="center">
 
-### 🕒 Total Working Time: 92718.8h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total Lines Written: 938497 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total Commits: 527 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total Working Time: 113180.1h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total Lines Written: 1139026 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total Commits: 533 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
@@ -524,6 +528,7 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | Compare_Following_Follower | Python | 886.3h | 11079 | 5 | 12.50 l/h |
 | Compression_Manager | Python | 569.9h | 5480 | 14 | 9.62 l/h |
 | Compression_Manager_7Z_RAR | Python | 577.8h | 5556 | 10 | 9.62 l/h |
+| Compression_Manager_cpp | C++ | 2358.4h | 15118 | 1 | 6.41 l/h |
 | Concrete_Mix_Designer_cpp | C++ | 2968.7h | 24739 | 2 | 8.33 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Management | Python | 58.5h | 1170 | 8 | 20.00 l/h |
 | Dashboard_Streamlit-Plotly-Pandas_Pareto-Diagram_ABC-Curve | Python | 55.8h | 1116 | 3 | 20.00 l/h |
@@ -534,9 +539,12 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_Lumen_cpp | C++ | 17764.9h | 148041 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
-| fernandoncidade | HTML | 584.6h | 18270 | 287 | 31.25 l/h |
+| EisenPo_cpp | C++ | 12315.8h | 102632 | 1 | 8.33 l/h |
+| EoloPlatform_rs | Rust | 881.4h | 13221 | 1 | 15.00 l/h |
+| fernandoncidade | HTML | 584.6h | 18270 | 288 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1616.7h | 24251 | 2 | 15.00 l/h |
+| HuginnSentinel_rs | Rust | 4301.5h | 64523 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
 | Linceu_Lighthouse_cpp | C++ | 16369.9h | 136416 | 1 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
@@ -553,11 +561,11 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| ScaffMind_cpp | C++ | 7267.4h | 60562 | 1 | 8.33 l/h |
+| ScaffMind_cpp | C++ | 7406.5h | 61721 | 1 | 8.33 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| Version_Compiler_Editor_cpp | C++ | 1714.2h | 14285 | 1 | 8.33 l/h |
-| **TOTAL** | - | 92718.8h | 938497 | 527 | - |
+| Version_Compiler_Editor_cpp | C++ | 2179.3h | 18161 | 2 | 8.33 l/h |
+| **TOTAL** | - | 113180.1h | 1139026 | 533 | - |
 <!-- PUBLIC_REPOS_STATS_EN_END -->
 
 ## 🌻 About Me 🌻
