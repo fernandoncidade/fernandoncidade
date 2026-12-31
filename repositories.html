@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repositórios GitHub &amp; Privados • Fernando Nillsson Cidade</title>
+  <meta name="description" content="Índice completo dos 45 repositórios de Fernando Nillsson Cidade: 36 públicos (7 arquivados) e 9 privados documentados sem expor URLs restritas.">
+  <link rel="icon" type="image/jpeg" href="image_perfil/photo_2024-12-26_12-19-42.jpg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('fcc_theme');
+        if (t === 'light') document.documentElement.classList.remove('dark');
+        else document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('fcc_lang');
+        document.documentElement.lang = (l === 'en' || l === 'enus') ? 'en' : 'pt-br';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="repositories">
+
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="image_perfil/photo_2024-12-26_12-19-42.jpg" alt="Fernando Nillsson Cidade" class="brand-avatar">
+        <span>fernandoncidade<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html" class="nav-link"><span class="lang-pt">Início</span><span class="lang-en">Home</span></a>
+        <a href="projects.html" class="nav-link"><span class="lang-pt">Projetos</span><span class="lang-en">Projects</span></a>
+        <a href="repositories.html" class="nav-link active"><span class="lang-pt">Repositórios</span><span class="lang-en">Repositories</span></a>
+        <a href="skills.html" class="nav-link"><span class="lang-pt">Habilidades</span><span class="lang-en">Skills</span></a>
+        <a href="about.html" class="nav-link"><span class="lang-pt">Sobre</span><span class="lang-en">About</span></a>
+      </nav>
+      <div class="nav-controls">
+        <button type="button" class="lang-pill" data-action="toggle-lang">EN-US</button>
+        <button type="button" class="icon-btn" data-action="toggle-theme" aria-label="Alternar tema">☀️</button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Menu mobile">
+    <a href="index.html" class="nav-link"><span class="lang-pt">Início</span><span class="lang-en">Home</span></a>
+    <a href="projects.html" class="nav-link"><span class="lang-pt">Projetos</span><span class="lang-en">Projects</span></a>
+    <a href="repositories.html" class="nav-link active"><span class="lang-pt">Repositórios</span><span class="lang-en">Repositories</span></a>
+    <a href="skills.html" class="nav-link"><span class="lang-pt">Habilidades</span><span class="lang-en">Skills</span></a>
+    <a href="about.html" class="nav-link"><span class="lang-pt">Sobre</span><span class="lang-en">About</span></a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="eyebrow-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="lang-pt">45 Repositórios • 36 Públicos · 9 Privados · 7 Arquivados</span>
+          <span class="lang-en">45 Repositories • 36 Public · 9 Private · 7 Archived</span>
+        </div>
+        <h1 class="page-hero-title">
+          <span class="lang-pt">Índice de <span class="gradient-text">Repositórios</span></span>
+          <span class="lang-en">Repository <span class="gradient-text">Directory</span></span>
+        </h1>
+        <p class="page-hero-lead">
+          <span class="lang-pt">Listagem sincronizada com a API pública do GitHub (sem forks). Repositórios privados são exibidos com link exclusivo para suas subpáginas técnicas — nenhuma URL privada é exposta.</span>
+          <span class="lang-en">Synced live with the public GitHub API (forks excluded). Private repositories link exclusively to their dedicated portfolio subpages — no private URLs are exposed.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section-block compact-top">
+      <div class="wrap">
+        <div class="toolbar-controls">
+          <div id="repo-filter-pills" class="filter-pills"></div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input id="repo-search" type="search" placeholder="Buscar repositório pelo nome..." aria-label="Buscar repositórios">
+          </div>
+        </div>
+
+        <div id="repos-grid" class="bento-3"></div>
+
+        <div class="spotlight-card insights-card">
+          <h2><span class="lang-pt">📈 Estatísticas Públicas do GitHub</span><span class="lang-en">📈 Public GitHub Statistics</span></h2>
+          <img id="gh-insights-img" src="https://yourinsights.vercel.app/api/insight?username=fernandoncidade&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="GitHub Insights" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link">
+            <img src="image_perfil/photo_2024-12-26_12-19-42.jpg" alt="Fernando Nillsson Cidade" class="brand-avatar">
+            <span>fernandoncidade<span class="brand-dot">.</span></span>
+          </a>
+          <p class="footer-brand-desc">
+            <span class="lang-pt">Graduando em Engenharia Civil (UFPR) e desenvolvedor autodidata focado em sistemas nativos, engenharia computacional e acessibilidade — 100% offline.</span>
+            <span class="lang-en">Civil Engineering undergraduate (UFPR) and self-taught developer focused on native systems, computational engineering, and accessibility — 100% offline.</span>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-pt">Navegação</span><span class="lang-en">Navigation</span></h4>
+          <ul>
+            <li><a href="index.html"><span class="lang-pt">Início</span><span class="lang-en">Home</span></a></li>
+            <li><a href="projects.html"><span class="lang-pt">Projetos &amp; Lojas</span><span class="lang-en">Projects &amp; Stores</span></a></li>
+            <li><a href="repositories.html"><span class="lang-pt">Repositórios (45)</span><span class="lang-en">Repositories (45)</span></a></li>
+            <li><a href="skills.html"><span class="lang-pt">Habilidades (10)</span><span class="lang-en">Skills (10)</span></a></li>
+            <li><a href="about.html"><span class="lang-pt">Sobre &amp; Contato</span><span class="lang-en">About &amp; Contact</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-pt">Perfis &amp; Contato</span><span class="lang-en">Profiles &amp; Contact</span></h4>
+          <ul>
+            <li><a href="https://github.com/fernandoncidade" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+            <li><a href="https://github.com/fernandoncidade/fernandoncidade" target="_blank" rel="noopener noreferrer">README ↗</a></li>
+            <li><a href="http://lattes.cnpq.br/1220810284745516" target="_blank" rel="noopener noreferrer">Lattes ↗</a></li>
+            <li><a href="https://orcid.org/0009-0009-5146-9830" target="_blank" rel="noopener noreferrer">ORCID ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2026 Fernando Nillsson Cidade</div>
+        <div class="footer-metrics">
+          <img id="badge-last-commit" src="https://img.shields.io/github/last-commit/fernandoncidade/fernandoncidade?label=Atualizado%20em&style=flat-square" alt="Estatísticas atualizadas em" loading="lazy">
+          <a href="https://hits.sh/fernandoncidade.github.io/fernandoncidade/" target="_blank" rel="noopener noreferrer">
+            <img id="footer-views-badge" src="https://hits.sh/fernandoncidade.github.io/fernandoncidade.svg?style=flat-square&label=Visualizações&color=00e5c8&labelColor=0f172a" alt="Visualizações totais" loading="lazy">
+          </a>
+          <a href="https://visitor-badge.laobi.icu" target="_blank" rel="noopener noreferrer">
+            <img id="footer-unique-badge" src="https://visitor-badge.laobi.icu/badge?page_id=fernandoncidade.landing-unique-visitors&left_text=Visitantes%20%C3%9Anicos&left_color=%230f172a&right_color=%2300e5c8&radius=3&query_only=true" alt="Visitantes únicos" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="btn-top" class="btn-top" type="button" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

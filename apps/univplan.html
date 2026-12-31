@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnivPlan (Android • Em Breve) • Planejador Acadêmico 100% Offline em Kotlin 2.5.0 &amp; Jetpack Compose</title>
+  <meta name="description" content="UnivPlan: Aplicativo Android nativo 100% offline em Kotlin 2.5.0, Jetpack Compose, Material 3 e Room/SQLite v17 com 70 idiomas e 7 widgets. Ainda não publicado na Google Play Store — lançamento em breve.">
+  <link rel="icon" type="image/x-icon" href="../image_perfil/univplan.ico">
+  <link rel="apple-touch-icon" href="../image_perfil/univplan.png">
+  <link rel="stylesheet" href="app-details.css">
+</head>
+<body>
+
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a href="../index.html" class="topbar-back-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span class="lang-pt">Voltar ao Início</span>
+        <span class="lang-en">Back to Home</span>
+      </a>
+      <div class="topbar-actions">
+        <button id="btn-lang-toggle" class="topbar-btn" type="button" title="Alternar Idioma">
+          🌐 <span class="btn-text">EN-US</span>
+        </button>
+        <button id="btn-theme-toggle" class="topbar-btn" type="button" title="Alternar Tema">
+          🌙 <span class="btn-text">Escuro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <section class="app-hero">
+      <div class="app-hero-header">
+        <div class="app-hero-icon-wrapper">
+          <img src="../image_perfil/univplan.png" alt="Ícone UnivPlan" class="app-hero-icon">
+        </div>
+        <div class="app-hero-info">
+          <div class="app-badges-row">
+            <span class="tech-badge">Kotlin 2.5.0</span>
+            <span class="tech-badge">Jetpack Compose</span>
+            <span class="tech-badge">Material 3 + AMOLED</span>
+            <span class="tech-badge">Room / SQLite v17</span>
+            <span class="tech-badge">70 Idiomas Offline</span>
+            <span class="tech-badge android">Android 7.0–16 (API 24–36)</span>
+            <span class="tech-badge offline">100% Offline • Zero Rede</span>
+            <span class="tech-badge coming-soon"><span class="lang-pt">📱 Google Play — Em Breve</span><span class="lang-en">📱 Google Play — Coming Soon</span></span>
+            <span class="tech-badge private"><span class="lang-pt">🔒 Repositório Privado</span><span class="lang-en">🔒 Private Repository</span></span>
+          </div>
+
+          <h1 class="app-hero-title">UnivPlan</h1>
+
+          <p class="app-hero-tagline lang-pt">
+            Planejador Acadêmico Android 100% Offline para Todos os Níveis de Ensino: Grade Semana A/B, Notas BigDecimal, Frequência, Importação PDF/OCR, Calendário Acadêmico, Feriados de 70 Países, Pomodoro, Flashcards SM-2/FSRS e 7 Widgets.
+          </p>
+          <p class="app-hero-tagline lang-en">
+            100% Offline Android Academic Planner for Every Education Level: Week A/B Schedule, BigDecimal Grades, Attendance, Local PDF/OCR Import, Academic Calendar, 70-Country Holidays, Pomodoro, SM-2/FSRS Flashcards &amp; 7 Widgets.
+          </p>
+
+          <div class="app-hero-actions">
+            <span class="btn-cta btn-cta-coming-soon" aria-disabled="true">📱 <span class="lang-pt">Google Play Store — Lançamento em breve</span><span class="lang-en">Google Play Store — Coming Soon</span></span>
+            <span class="btn-cta btn-cta-private" aria-disabled="true">🔒 <span class="lang-pt">Repositório Privado</span><span class="lang-en">Private Repository</span></span>
+            <a href="mailto:linceu_lighthouse@outlook.com?subject=[UnivPlan]%20Contato" class="btn-cta btn-cta-contact">
+              <span>✉</span>
+              <span class="lang-pt">Contato Direto</span>
+              <span class="lang-en">Direct Contact</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="highlight-banner">
+      <div class="highlight-banner-icon">⏳</div>
+      <div>
+        <div class="highlight-banner-title lang-pt">Status de Publicação: Ainda Não Lançado na Google Play Store (Lançamento em Breve)</div>
+        <div class="highlight-banner-title lang-en">Publication Status: Not Yet Released on the Google Play Store (Coming Soon)</div>
+        <div class="highlight-banner-text lang-pt">
+          O <strong>UnivPlan</strong> (<code>v2026.12.29.0</code>) está em estágio avançado de desenvolvimento e verificação (<strong>333 testes unitários em 50 suítes</strong>), porém <strong>ainda não foi publicado na Google Play Store</strong>. Seu lançamento oficial acontecerá em breve sob licença proprietária (<em>All Rights Reserved</em>), 100% offline, sem anúncios e sem rastreamento.
+        </div>
+        <div class="highlight-banner-text lang-en">
+          <strong>UnivPlan</strong> (<code>v2026.12.29.0</code>) is in advanced verification (<strong>333 unit tests across 50 suites</strong>), and has <strong>not yet been published on the Google Play Store</strong>. Official release is coming soon under a proprietary license (<em>All Rights Reserved</em>), 100% offline, ad-free, and tracker-free.
+        </div>
+      </div>
+    </div>
+
+    <!-- Carrossel Mobile -->
+    <section class="app-carousel-section app-carousel" aria-label="Capturas de Tela Android do UnivPlan">
+      <div class="carousel-header">
+        <div>
+          <div class="carousel-title-group">
+            <span class="carousel-title-icon" aria-hidden="true">📱</span>
+            <h2 class="carousel-title">
+              <span class="lang-pt">Capturas de Tela no Android</span>
+              <span class="lang-en">Android Interface Screenshots</span>
+            </h2>
+            <span class="carousel-badge">15 screenshots</span>
+          </div>
+          <p class="carousel-subtitle">
+            <span class="lang-pt">Telas reais executando no Android: Hoje, Grade (Dia/Semana/Mês), Faltas, Notas, Calendário, TO-DO, Eisenhower, Pomodoro, Flashcards e Estúdio.</span>
+            <span class="lang-en">Real Android captures covering Today, Schedule (Day/Week/Month), Attendance, Grades, Calendar, TO-DO, Eisenhower, Pomodoro, Flashcards, and Study Studio.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="carousel-viewport-wrapper">
+        <div class="carousel-viewport mobile-showcase" tabindex="0" role="region" aria-label="Galeria interativa de imagens Android">
+          <button type="button" class="carousel-nav-btn prev" aria-label="Imagem Anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="carousel-track">
+            <div class="carousel-slide" data-caption="UnivPlan • Hoje (Today Dashboard) — Próxima aula, Radar de Saúde Acadêmica e blocos de estudo">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084051_UnivPlan.jpg" alt="UnivPlan Painel Hoje" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Grade Horária — Visualização Diária">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084107_UnivPlan.jpg" alt="UnivPlan Grade Diária" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Grade Horária — Visualização Semanal em blocos">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084126_UnivPlan.jpg" alt="UnivPlan Grade Semanal" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Grade Horária — Visualização Mensal com indicadores">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084133_UnivPlan.jpg" alt="UnivPlan Grade Mensal" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Frequência e Faltas — Limite por disciplina e alertas de risco">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084154_UnivPlan.jpg" alt="UnivPlan Frequência e Faltas" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Notas e Equações BigDecimal — Simulador inverso de nota necessária">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084208_UnivPlan.jpg" alt="UnivPlan Notas e Equações" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Agenda &amp; Foco — Calendário Mensal com filtros por disciplina">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084229_UnivPlan.jpg" alt="UnivPlan Calendário Mensal" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Agenda &amp; Foco — Calendário Semanal">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084244_UnivPlan.jpg" alt="UnivPlan Calendário Semanal" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Agenda &amp; Foco — Calendário Diário">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084259_UnivPlan.jpg" alt="UnivPlan Calendário Diário" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Lista TO-DO com subtarefas, horários e lembretes locais">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084310_UnivPlan.jpg" alt="UnivPlan Lista TO-DO" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Matriz de Eisenhower bidirecional">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084327_UnivPlan.jpg" alt="UnivPlan Matriz de Eisenhower" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Pomodoro em primeiro plano com sons ambientes offline e mapa de 12 semanas">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084347_UnivPlan.jpg" alt="UnivPlan Pomodoro" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Flashcards SM-2 / FSRS filtráveis por disciplina">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084401_UnivPlan.jpg" alt="UnivPlan Flashcards SM-2" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Estúdio — Notas Cornell offline">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084410_UnivPlan.jpg" alt="UnivPlan Notas Cornell" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="UnivPlan • Estúdio — Pesquisa e Marcos acadêmicos">
+              <img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084417_UnivPlan.jpg" alt="UnivPlan Pesquisa e Marcos" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <button type="button" class="carousel-nav-btn next" aria-label="Próxima Imagem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-zoom-trigger" title="🔍 Ampliar"><span>🔍</span><span>Zoom</span></button>
+        </div>
+      </div>
+
+      <div class="carousel-footer-bar">
+        <div class="carousel-caption-wrapper">
+          <span class="carousel-counter">1 / 15</span>
+          <span class="carousel-caption"></span>
+        </div>
+      </div>
+      <div class="carousel-dots" aria-hidden="true"></div>
+      <div class="carousel-thumbnails" aria-label="Miniaturas das capturas de tela">
+        <button type="button" class="carousel-thumb-btn active"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084051_UnivPlan.jpg" alt="Thumb 1" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084107_UnivPlan.jpg" alt="Thumb 2" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084126_UnivPlan.jpg" alt="Thumb 3" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084133_UnivPlan.jpg" alt="Thumb 4" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084154_UnivPlan.jpg" alt="Thumb 5" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084208_UnivPlan.jpg" alt="Thumb 6" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084229_UnivPlan.jpg" alt="Thumb 7" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084244_UnivPlan.jpg" alt="Thumb 8" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084259_UnivPlan.jpg" alt="Thumb 9" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084310_UnivPlan.jpg" alt="Thumb 10" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084327_UnivPlan.jpg" alt="Thumb 11" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084347_UnivPlan.jpg" alt="Thumb 12" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084401_UnivPlan.jpg" alt="Thumb 13" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084410_UnivPlan.jpg" alt="Thumb 14" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_UnivPlan_kts/Screenshot_20261223_084417_UnivPlan.jpg" alt="Thumb 15" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <div class="app-sections-grid">
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>🎓</span>
+          <span class="lang-pt">Funcionalidades Principais</span>
+          <span class="lang-en">Core Capabilities</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <span class="feature-icon">📊</span>
+            <h3 class="feature-title lang-pt">Painel Hoje, Grade A/B &amp; Alarmes</h3>
+            <h3 class="feature-title lang-en">Today Radar, Week A/B &amp; Alarms</h3>
+            <p class="feature-desc lang-pt">
+              Radar de Saúde Acadêmica, blocos inteligentes com detecção de conflito, turnos Manhã/Tarde/Noite, lupa visual por pressão longa, replicação em 3 modos e alarmes personalizáveis por disciplina.
+            </p>
+            <p class="feature-desc lang-en">
+              Academic Health Radar, conflict-aware study blocks, Morning/Afternoon/Night shifts, long-press visual magnifier, 3-mode replication, and customizable per-course class alarms.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">🧮</span>
+            <h3 class="feature-title lang-pt">Notas BigDecimal &amp; Leitor PDF/OCR</h3>
+            <h3 class="feature-title lang-en">BigDecimal Grades &amp; PDF/OCR Import</h3>
+            <p class="feature-desc lang-pt">
+              Fórmulas customizáveis e recuperação/exame final com solucionador inverso "E se?", Diário de Faltas e importação local de comprovantes de matrícula/calendários via <code>pdfbox-android</code> e OCR offline (Tesseract).
+            </p>
+            <p class="feature-desc lang-en">
+              Custom formulas and recovery/final exam equations with inverse "What-if?" solver, Absence Journal, and local enrollment/calendar import via <code>pdfbox-android</code> and offline OCR (Tesseract).
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">⏱️</span>
+            <h3 class="feature-title lang-pt">Agenda, Pomodoro, FSRS &amp; Estúdio</h3>
+            <h3 class="feature-title lang-en">Agenda, Pomodoro, FSRS &amp; Studio</h3>
+            <p class="feature-desc lang-pt">
+              Agenda unificada com feriados nacionais de <strong>70 países</strong>, TO-DO, Eisenhower, Pomodoro com 6+ paisagens sonoras procedurais offline, Flashcards SM-2/FSRS (CSV), Notas Cornell e Marcos de Pesquisa.
+            </p>
+            <p class="feature-desc lang-en">
+              Unified agenda with <strong>70-country</strong> offline national holidays, TO-DO, Eisenhower, Pomodoro with procedural offline soundscapes, SM-2/FSRS Flashcards (CSV), Cornell Notes, and Research Milestones.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">🔐</span>
+            <h3 class="feature-title lang-pt">Bluetooth P2P, QR, .upbak &amp; 7 Widgets</h3>
+            <h3 class="feature-title lang-en">Bluetooth P2P, QR, .upbak &amp; 7 Widgets</h3>
+            <p class="feature-desc lang-pt">
+              Compartilhamento offline via Bluetooth RFCOMM (<code>UPBT v1</code>) ou QR Code animado, backups AES-256-GCM (<code>.upbak</code>), Bloqueio biométrico/PIN, exportação <code>.ics</code>/PDF e 7 widgets configuráveis na tela inicial.
+            </p>
+            <p class="feature-desc lang-en">
+              Offline sharing via Bluetooth RFCOMM (<code>UPBT v1</code>) or animated QR codes, AES-256-GCM encrypted backups (<code>.upbak</code>), biometric/PIN App Lock, <code>.ics</code>/PDF export, and 7 configurable home screen widgets.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>⚙️</span>
+          <span class="lang-pt">Especificações Técnicas</span>
+          <span class="lang-en">Technical Specifications</span>
+        </div>
+
+        <div class="spec-table-container">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th class="lang-pt">Parâmetro</th>
+                <th class="lang-en">Parameter</th>
+                <th class="lang-pt">Especificação</th>
+                <th class="lang-en">Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="lang-pt">Versão / Status</th>
+                <th class="lang-en">Version / Status</th>
+                <td>
+                  <span class="lang-pt"><code>v2026.12.29.0</code> • <strong>Ainda não publicado na Google Play Store (lançamento em breve)</strong></span>
+                  <span class="lang-en"><code>v2026.12.29.0</code> • <strong>Not yet published on the Google Play Store (coming soon)</strong></span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Stack Android</th>
+                <th class="lang-en">Android Stack</th>
+                <td>Kotlin 2.5.0 • Jetpack Compose • Material 3 + AMOLED • Room/SQLite v17 (17 tabelas)</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Compatibilidade</th>
+                <th class="lang-en">Compatibility</th>
+                <td>Android 7.0 Nougat (<code>minSdk = 24</code>) até Android 16 (<code>targetSdk = 36</code>) • 70 idiomas offline + RTL</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Privacidade &amp; Permissões</th>
+                <th class="lang-en">Privacy &amp; Permissions</th>
+                <td>
+                  <span class="lang-pt">Zero <code>INTERNET</code>, zero <code>ACCESS_NETWORK_STATE</code>, zero <code>AD_ID</code> • 100% offline</span>
+                  <span class="lang-en">Zero <code>INTERNET</code>, zero <code>ACCESS_NETWORK_STATE</code>, zero <code>AD_ID</code> • 100% offline</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Testes Automatizados</th>
+                <th class="lang-en">Automated Tests</th>
+                <td>
+                  <span class="lang-pt">333 testes unitários em 50 suítes (JUnit 4 + Robolectric 4.18.1) + 2 suítes instrumentadas</span>
+                  <span class="lang-en">333 unit tests across 50 suites (JUnit 4 + Robolectric 4.18.1) + 2 instrumented suites</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Licenciamento / Repositório</th>
+                <th class="lang-en">Licensing / Repository</th>
+                <td>
+                  <span class="lang-pt">Proprietário (<em>All Rights Reserved</em>) • Repositório Privado no GitHub</span>
+                  <span class="lang-en">Proprietary (<em>All Rights Reserved</em>) • Private GitHub Repository</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="related-apps-section">
+      <h3 class="section-title">
+        <span class="lang-pt">Outros Aplicativos do Ecossistema</span>
+        <span class="lang-en">Other Applications in the Ecosystem</span>
+      </h3>
+      <div class="related-apps-grid">
+        <a href="calconv.html" class="related-app-card">
+          <img src="../image_perfil/calconv.png" alt="CalConv" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">CalConv (Em breve)</div>
+            <div class="related-app-tag">Kotlin 2.5.0 • Android • BigDecimal</div>
+          </div>
+        </a>
+        <a href="scaffmind.html" class="related-app-card">
+          <img src="../image_perfil/scaffmind.png" alt="ScaffMind" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">ScaffMind</div>
+            <div class="related-app-tag">C++23 • Qt 6.12.0 • Estudos STEM</div>
+          </div>
+        </a>
+        <a href="agenda-avaliacoes-academicas.html" class="related-app-card">
+          <img src="../image_perfil/ReviewsManager.ico" alt="Agenda de Avaliações Acadêmicas" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">Agenda de Avaliações</div>
+            <div class="related-app-tag">C++23 • Qt 6.12.0 • Avaliações</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="author-skills-section"></section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div>
+      <span class="lang-pt">Desenvolvido por Fernando Nillsson Cidade</span>
+      <span class="lang-en">Developed by Fernando Nillsson Cidade</span>
+      <span class="footer-divider">•</span>
+      <a href="../index.html"><span class="lang-pt">Página Principal</span><span class="lang-en">Main Page</span></a>
+      <span class="footer-divider">•</span>
+      <a href="https://github.com/fernandoncidade" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="footer-divider">•</span>
+      <span class="lang-pt">Google Play Store (Em breve)</span>
+      <span class="lang-en">Google Play Store (Coming Soon)</span>
+    </div>
+  </footer>
+
+  <button id="btn-top" class="btn-top" type="button" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="app-details.js"></script>
+</body>
+</html>

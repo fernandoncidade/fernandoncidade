@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScaffMind • Ambiente Neuroinclusivo de Estudos STEM em C++23, Qt 6.12.0 &amp; SQLite 3</title>
+  <meta name="description" content="ScaffMind: Aplicativo desktop nativo em C++23, Qt 6.12.0 LTS (zero QSS) e SQLite 3 WAL com 7 módulos integrados para estudos STEM neuroinclusivos (TEA, TDAH e Dislexia), criptografia DPAPI e 100% offline-first.">
+  <link rel="icon" type="image/x-icon" href="../image_perfil/scaffmind.ico">
+  <link rel="apple-touch-icon" href="../image_perfil/scaffmind.png">
+  <link rel="stylesheet" href="app-details.css">
+</head>
+<body>
+
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a href="../index.html" class="topbar-back-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span class="lang-pt">Voltar ao Início</span>
+        <span class="lang-en">Back to Home</span>
+      </a>
+      <div class="topbar-actions">
+        <button id="btn-lang-toggle" class="topbar-btn" type="button" title="Alternar Idioma">
+          🌐 <span class="btn-text">EN-US</span>
+        </button>
+        <button id="btn-theme-toggle" class="topbar-btn" type="button" title="Alternar Tema">
+          🌙 <span class="btn-text">Escuro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <section class="app-hero">
+      <div class="app-hero-header">
+        <div class="app-hero-icon-wrapper">
+          <img src="../image_perfil/scaffmind.png" alt="Ícone ScaffMind" class="app-hero-icon">
+        </div>
+        <div class="app-hero-info">
+          <div class="app-badges-row">
+            <span class="tech-badge">C++23</span>
+            <span class="tech-badge">Qt 6.12.0 LTS (Zero QSS)</span>
+            <span class="tech-badge">SQLite 3 WAL (12 Tabelas)</span>
+            <span class="tech-badge">Windows DPAPI</span>
+            <span class="tech-badge">11 QtTest Suites</span>
+            <span class="tech-badge platform">Windows 10 / 11 (x64)</span>
+            <span class="tech-badge offline">100% Offline-First</span>
+            <span class="tech-badge private"><span class="lang-pt">🔒 Repositório Privado</span><span class="lang-en">🔒 Private Repository</span></span>
+          </div>
+
+          <h1 class="app-hero-title">ScaffMind</h1>
+
+          <p class="app-hero-tagline lang-pt">
+            Ambiente Neuroinclusivo de Estudos STEM em C++23 e Qt 6.12.0 (Zero QSS): 7 Módulos Integrados para Planejamento por Energia, Desvanecimento Gradual, Prancheta Estrutural 2D, Passo Atômico, Prática Intercalada, Recuperação Espaçada e Leitor Técnico com Voz Offline.
+          </p>
+          <p class="app-hero-tagline lang-en">
+            Neuroinclusive STEM Study Workbench in C++23 &amp; Qt 6.12.0 (Zero QSS): 7 Integrated Modules for Energy-Adaptive Planning, Backward Fading, 2D Structural Sketchpad, Atomic Solving, Interleaved Practice, Spaced Retrieval, and Offline-Voice Technical Reading.
+          </p>
+
+          <div class="app-hero-actions">
+            <a href="https://apps.microsoft.com/detail/9NBMGG2V8KGR" class="btn-cta btn-cta-store" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.5 3H2v8.5h9.5V3zm1 0V11.5H22V3h-9.5zM2 12.5V21h9.5v-8.5H2zm10.5 0V21H22v-8.5h-9.5z"/></svg>
+              <span class="lang-pt">Obter na Microsoft Store</span>
+              <span class="lang-en">Get from Microsoft Store</span>
+            </a>
+            <span class="btn-cta btn-cta-private" aria-disabled="true">🔒 <span class="lang-pt">Repositório Privado</span><span class="lang-en">Private Repository</span></span>
+            <a href="mailto:linceu_lighthouse@outlook.com?subject=[ScaffMind]%20Contato" class="btn-cta btn-cta-contact">
+              <span>✉</span>
+              <span class="lang-pt">Contato Direto</span>
+              <span class="lang-en">Direct Contact</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrossel PT-BR -->
+    <section class="app-carousel-section lang-pt app-carousel" aria-label="Capturas de Tela dos 7 Módulos do ScaffMind">
+      <div class="carousel-header">
+        <div>
+          <div class="carousel-title-group">
+            <span class="carousel-title-icon" aria-hidden="true">📸</span>
+            <h2 class="carousel-title">Capturas de Tela &amp; Os 7 Módulos STEM</h2>
+            <span class="carousel-badge">10 capturas de tela</span>
+          </div>
+          <p class="carousel-subtitle">Interface 100% nativa em Qt 6.12.0 Widgets com zero QSS, 4 paletas calmas em QPalette e persistência local SQLite 3 WAL.</p>
+        </div>
+      </div>
+
+      <div class="carousel-viewport-wrapper">
+        <div class="carousel-viewport" tabindex="0" role="region" aria-label="Galeria interativa de imagens">
+          <button type="button" class="carousel-nav-btn prev" aria-label="Imagem Anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="carousel-track">
+            <div class="carousel-slide" data-caption="Módulo 1 — Painel Adaptativo &amp; Energia (Alta Lucidez 30 min, Micro-metas e Painel Tático de Disciplinas)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151243.png" alt="ScaffMind Módulo 1 Painel Adaptativo e Energia" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 2 — Exemplos com Desvanecimento (Backward Fading em 5 níveis e prévia matemática vetorial)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151302.png" alt="ScaffMind Módulo 2 Exemplos com Desvanecimento" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 3 (Aba 1) — Estúdio de Codificação Dupla: Prancheta Vetorial 2D &amp; Alinhamento Vertical (DCL, Deformada, N, V, M)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151324.png" alt="ScaffMind Módulo 3 Prancheta Vetorial 2D" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 3 (Aba 2) — Matrizes 2D de Decisão (comparação de hipóteses, equações e unidades SI)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151338.png" alt="ScaffMind Módulo 3 Matrizes 2D de Decisão" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 3 (Aba 3) — Fluxogramas de Normas ABNT NBR (verificação de flexão simples NBR 6118)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151351.png" alt="ScaffMind Módulo 3 Fluxogramas de Normas NBR" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 4 — Editor de Passo Atômico (1 operação por linha, conversor SI e auditoria obrigatória em 3 passos)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151412.png" alt="ScaffMind Módulo 4 Editor de Passo Atômico" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 5 — Prática Intercalada (microconjuntos mistos e modo Apenas Diagnóstico de Modelo)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151433.png" alt="ScaffMind Módulo 5 Prática Intercalada" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 6 — Recuperação Espaçada Ativa (D+1/D+4/D+14/D+30 e Sketch-and-Explain com esboço cego)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151456.png" alt="ScaffMind Módulo 6 Recuperação Espaçada Ativa" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 7 (Aba 1) — Leitor Técnico em 3 Camadas (PDF/TXT/MD, Régua de Foco e TTS offline SAPI/WinRT)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151514.png" alt="ScaffMind Módulo 7 Leitor Técnico em 3 Camadas" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Módulo 7 (Aba 2) — Galeria do Quadro (organização e transcrição calma de fotos da lousa)">
+              <img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151528.png" alt="ScaffMind Módulo 7 Galeria do Quadro" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <button type="button" class="carousel-nav-btn next" aria-label="Próxima Imagem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-zoom-trigger" title="🔍 Ampliar"><span>🔍</span><span>Ampliar</span></button>
+        </div>
+      </div>
+
+      <div class="carousel-footer-bar">
+        <div class="carousel-caption-wrapper">
+          <span class="carousel-counter">1 / 10</span>
+          <span class="carousel-caption"></span>
+        </div>
+      </div>
+      <div class="carousel-dots" aria-hidden="true"></div>
+      <div class="carousel-thumbnails" aria-label="Miniaturas das capturas de tela">
+        <button type="button" class="carousel-thumb-btn active"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151243.png" alt="Thumb 1" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151302.png" alt="Thumb 2" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151324.png" alt="Thumb 3" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151338.png" alt="Thumb 4" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151351.png" alt="Thumb 5" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151412.png" alt="Thumb 6" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151433.png" alt="Thumb 7" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151456.png" alt="Thumb 8" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151514.png" alt="Thumb 9" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/pt_BR/Captura%20de%20tela%202026-11-29%20151528.png" alt="Thumb 10" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <!-- Carrossel EN-US -->
+    <section class="app-carousel-section lang-en app-carousel" aria-label="ScaffMind 7-Module Screenshots">
+      <div class="carousel-header">
+        <div>
+          <div class="carousel-title-group">
+            <span class="carousel-title-icon" aria-hidden="true">📸</span>
+            <h2 class="carousel-title">Screenshots &amp; The 7 STEM Modules</h2>
+            <span class="carousel-badge">10 screenshots</span>
+          </div>
+          <p class="carousel-subtitle">100% native Qt 6.12.0 Widgets UI with zero QSS, 4 calm QPalette themes, and local SQLite 3 WAL persistence.</p>
+        </div>
+      </div>
+
+      <div class="carousel-viewport-wrapper">
+        <div class="carousel-viewport" tabindex="0" role="region" aria-label="Interactive image gallery">
+          <button type="button" class="carousel-nav-btn prev" aria-label="Previous Image">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="carousel-track">
+            <div class="carousel-slide" data-caption="Module 1 — Adaptive &amp; Energy Dashboard (High Lucidity 30m, Micro-goals &amp; Tactical Course Spreadsheet)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151803.png" alt="ScaffMind Module 1 Adaptive and Energy Dashboard" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 2 — Worked Examples (5-level Backward Fading &amp; vector MathRenderer previews)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151833.png" alt="ScaffMind Module 2 Worked Examples" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 3 (Tab 1) — Dual Coding Studio: 2D Vector Sketchpad &amp; Vertical Alignment (FBD, Deflection, N, V, M)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151856.png" alt="ScaffMind Module 3 Vector Sketchpad" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 3 (Tab 2) — 2D Decision Matrices (side-by-side hypotheses, equations, and SI units)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151910.png" alt="ScaffMind Module 3 2D Decision Matrices" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 3 (Tab 3) — Standards Flowcharts (ABNT NBR 6118 simple bending verification)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151922.png" alt="ScaffMind Module 3 Standards Flowcharts" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 4 — Atomic Step Solver (1 operation/row, SI converter &amp; mandatory 3-step self-audit)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151942.png" alt="ScaffMind Module 4 Atomic Step Solver" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 5 — Interleaved Practice (mixed micro-sets &amp; Model Diagnosis Only mode)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152002.png" alt="ScaffMind Module 5 Interleaved Practice" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 6 — Active Spaced Retrieval (D+1/D+4/D+14/D+30 schedule &amp; blind Sketch-and-Explain)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152022.png" alt="ScaffMind Module 6 Active Spaced Retrieval" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 7 (Tab 1) — Three-Layer Technical Reader (PDF/TXT/MD, Focus Ruler &amp; offline SAPI/WinRT TTS)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152040.png" alt="ScaffMind Module 7 Technical Reader" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="Module 7 (Tab 2) — Board Gallery (calm post-lecture whiteboard photo transcription)">
+              <img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152054.png" alt="ScaffMind Module 7 Board Gallery" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <button type="button" class="carousel-nav-btn next" aria-label="Next Image">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-zoom-trigger" title="🔍 Enlarge"><span>🔍</span><span>Enlarge</span></button>
+        </div>
+      </div>
+
+      <div class="carousel-footer-bar">
+        <div class="carousel-caption-wrapper">
+          <span class="carousel-counter">1 / 10</span>
+          <span class="carousel-caption"></span>
+        </div>
+      </div>
+      <div class="carousel-dots" aria-hidden="true"></div>
+      <div class="carousel-thumbnails" aria-label="Screenshot thumbnails">
+        <button type="button" class="carousel-thumb-btn active"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151803.png" alt="Thumb 1" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151833.png" alt="Thumb 2" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151856.png" alt="Thumb 3" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151910.png" alt="Thumb 4" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151922.png" alt="Thumb 5" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20151942.png" alt="Thumb 6" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152002.png" alt="Thumb 7" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152022.png" alt="Thumb 8" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152040.png" alt="Thumb 9" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_ScaffMind_cpp/en_US/Captura%20de%20tela%202026-11-29%20152054.png" alt="Thumb 10" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <div class="app-sections-grid">
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>🧠</span>
+          <span class="lang-pt">Neuroinclusão &amp; Prótese Cognitiva para STEM</span>
+          <span class="lang-en">Neuroinclusion &amp; STEM Cognitive Prosthesis</span>
+        </div>
+
+        <h2 class="section-title">
+          <span class="lang-pt">Foco Calmo para Cálculo, Física e Engenharia Civil</span>
+          <span class="lang-en">Calm Focus for Calculus, Physics &amp; Civil Engineering</span>
+        </h2>
+
+        <p class="section-lead lang-pt">
+          O <strong>ScaffMind</strong> (<code>v2026.12.1.0</code>) foi projetado como uma prótese cognitiva calma, previsível e livre de telemetria para estudantes de Física, Cálculo e Engenharia Civil com perfil neurodivergente (TEA, TDAH, Dislexia, fadiga executiva e ansiedade avaliativa). Toda a interface usa exclusivamente widgets nativos do Qt 6.12.0 e 4 paletas calmas em <code>QPalette</code> (<em>Nativo</em>, <em>Papel Quente / Sépia</em>, <em>Escuro Suave / Ardósia</em> e <em>Alto Contraste Calmo</em>), com zero QSS, zero QML e zero Qt WebEngine.
+        </p>
+        <p class="section-lead lang-en">
+          <strong>ScaffMind</strong> (<code>v2026.12.1.0</code>) is engineered as a calm, predictable, zero-telemetry cognitive prosthesis for Physics, Calculus, and Civil Engineering students living with neurodivergence (ASD, ADHD, Dyslexia, executive fatigue, and exam anxiety). The entire GUI uses pure native Qt 6.12.0 widgets and 4 calm <code>QPalette</code> themes (<em>System Native</em>, <em>Warm Paper / Sepia</em>, <em>Soft Dark Slate</em>, and <em>Calm High Contrast</em>), with zero QSS, zero QML, and zero Qt WebEngine.
+        </p>
+
+        <div class="highlight-banner">
+          <div class="highlight-banner-icon">🔒</div>
+          <div>
+            <div class="highlight-banner-title lang-pt">Soberania de Dados, Windows DPAPI &amp; Voz Offline por Padrão</div>
+            <div class="highlight-banner-title lang-en">Data Sovereignty, Windows DPAPI &amp; Offline-First Speech</div>
+            <div class="highlight-banner-text lang-pt">
+              Banco local <code>%LOCALAPPDATA%\ScaffMind\scaffmind.db</code> (SQLite 3 WAL, 12 tabelas), criptografia nativa <strong>Windows DPAPI</strong> para o perfil sensível de acessibilidade (<code>SensitiveDataProtector</code>), backups JSON atômicos (<code>QSaveFile</code>) e vozes locais offline (SAPI / WinRT) por padrão — com opt-in explícito para Edge Neural TTS.
+            </div>
+            <div class="highlight-banner-text lang-en">
+              Local database <code>%LOCALAPPDATA%\ScaffMind\scaffmind.db</code> (SQLite 3 WAL, 12 tables), native <strong>Windows DPAPI</strong> encryption at rest for sensitive accessibility settings (<code>SensitiveDataProtector</code>), atomic JSON backups (<code>QSaveFile</code>), and offline local voices (SAPI / WinRT) by default — with explicit opt-in for Edge Neural TTS.
+            </div>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <span class="feature-icon">⚡</span>
+            <h3 class="feature-title lang-pt">Energia, Micro-Metas &amp; Backward Fading</h3>
+            <h3 class="feature-title lang-en">Energy Planning &amp; Backward Fading</h3>
+            <p class="feature-desc lang-pt">
+              Modos <em>Alta Lucidez</em> (30 min), <em>Moderada</em> (22 min) e <em>Baixa Energia</em> (15 min) com planilha tática de disciplinas (<code>ExcelSheetWidget</code>) e exemplos resolvidos em 5 níveis de desvanecimento gradual.
+            </p>
+            <p class="feature-desc lang-en">
+              <em>High Lucidity</em> (30m), <em>Moderate</em> (22m), and <em>Low Energy</em> (15m) presets paired with an Excel-like course tracker (<code>ExcelSheetWidget</code>) and 5-level backward-faded worked examples.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">📐</span>
+            <h3 class="feature-title lang-pt">Estúdio de Codificação Dupla (2D + NBR)</h3>
+            <h3 class="feature-title lang-en">Dual Coding Studio (2D + NBR)</h3>
+            <p class="feature-desc lang-pt">
+              Prancheta vetorial com nós, cargas pontuais, momentos, apoios e <strong>Alinhamento Vertical</strong> (DCL → Deformada → N → V → M), além de Matrizes 2D de Decisão e Fluxogramas de Normas ABNT NBR.
+            </p>
+            <p class="feature-desc lang-en">
+              Vector drafting board with nodes, point loads, moments, supports, and <strong>Vertical Alignment</strong> (FBD → Deflection → N → V → M), plus 2D Decision Matrices and ABNT NBR Flowcharts.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">🧩</span>
+            <h3 class="feature-title lang-pt">Passo Atômico &amp; Prática Intercalada</h3>
+            <h3 class="feature-title lang-en">Atomic Solver &amp; Interleaved Practice</h3>
+            <p class="feature-desc lang-pt">
+              Planilha de 1 operação algébrica por linha com conversor SI/Engenharia e auditoria em 3 passos, mais microconjuntos intercalados de 4–6 questões e modo <em>Apenas Diagnóstico de Modelo</em>.
+            </p>
+            <p class="feature-desc lang-en">
+              One-operation-per-row algebra worksheet with SI/Engineering converter and 3-step self-audit, plus 4–6 item interleaved sets and a low-fatigue <em>Model Diagnosis Only</em> mode.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">📖</span>
+            <h3 class="feature-title lang-pt">Sketch-and-Explain &amp; Leitor 3 Camadas</h3>
+            <h3 class="feature-title lang-en">Sketch-and-Explain &amp; 3-Layer Reader</h3>
+            <p class="feature-desc lang-pt">
+              Agenda D+1/D+4/D+14/D+30 com comparação visual lado a lado do esboço, importação assíncrona de <code>.pdf</code> (<code>Qt6::Pdf</code>), <code>.txt</code> e <code>.md</code>, Régua de Foco e Galeria do Quadro.
+            </p>
+            <p class="feature-desc lang-en">
+              D+1/D+4/D+14/D+30 review schedule with side-by-side sketch comparison, async <code>.pdf</code> (<code>Qt6::Pdf</code>), <code>.txt</code>, and <code>.md</code> import, Focus Ruler, and Board Gallery.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>⚙️</span>
+          <span class="lang-pt">Especificações Técnicas</span>
+          <span class="lang-en">Technical Specifications</span>
+        </div>
+
+        <div class="spec-table-container">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th class="lang-pt">Parâmetro</th>
+                <th class="lang-en">Parameter</th>
+                <th class="lang-pt">Especificação</th>
+                <th class="lang-en">Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="lang-pt">Versão Atual</th>
+                <th class="lang-en">Current Version</th>
+                <td><code>v2026.12.1.0</code></td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Stack &amp; Compiladores</th>
+                <th class="lang-en">Stack &amp; Toolchains</th>
+                <td>
+                  <span class="lang-pt">C++23 • Qt 6.12.0 LTS (Widgets, Sql, Svg, PrintSupport, Multimedia, Pdf, TextToSpeech) • MinGW-w64 GCC 15.1.0 &amp; MSVC 14.52</span>
+                  <span class="lang-en">C++23 • Qt 6.12.0 LTS (Widgets, Sql, Svg, PrintSupport, Multimedia, Pdf, TextToSpeech) • MinGW-w64 GCC 15.1.0 &amp; MSVC 14.52</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Persistência &amp; Segurança</th>
+                <th class="lang-en">Storage &amp; Security</th>
+                <td>
+                  <span class="lang-pt">SQLite 3 WAL (v5, 12 tabelas), criptografia Windows DPAPI em repouso e backups atômicos via <code>QSaveFile</code></span>
+                  <span class="lang-en">SQLite 3 WAL (v5, 12 tables), Windows DPAPI encryption at rest, and atomic <code>QSaveFile</code> backups</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Qualidade &amp; Idiomas</th>
+                <th class="lang-en">Testing &amp; Localization</th>
+                <td>
+                  <span class="lang-pt">11 suítes <code>Qt6::Test</code> + smoke test • Alternância dinâmica <code>pt_BR</code> ↔ <code>en_US</code> e Sessão Guiada</span>
+                  <span class="lang-en">11 <code>Qt6::Test</code> suites + smoke test • Live <code>pt_BR</code> ↔ <code>en_US</code> switching and Guided Session</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Distribuição / Repositório</th>
+                <th class="lang-en">Distribution / Repository</th>
+                <td>
+                  <span class="lang-pt">Microsoft Store (MSIX oficial) / Repositório Privado no GitHub</span>
+                  <span class="lang-en">Microsoft Store (Official MSIX package) / Private GitHub Repository</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="related-apps-section">
+      <h3 class="section-title">
+        <span class="lang-pt">Outros Aplicativos do Ecossistema</span>
+        <span class="lang-en">Other Applications in the Ecosystem</span>
+      </h3>
+      <div class="related-apps-grid">
+        <a href="lumen.html" class="related-app-card">
+          <img src="../image_perfil/autismo.png" alt="Lúmen" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">Lúmen</div>
+            <div class="related-app-tag">C++23 • Qt 6.12.0 • TEA/TDAH/Dislexia</div>
+          </div>
+        </a>
+        <a href="omniframe-3d.html" class="related-app-card">
+          <img src="../image_perfil/omniframe.png" alt="OmniFrame 3D" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">OmniFrame 3D</div>
+            <div class="related-app-tag">C++23 • FEA 3D • OpenGL 3.3 Core</div>
+          </div>
+        </a>
+        <a href="univplan.html" class="related-app-card">
+          <img src="../image_perfil/univplan.png" alt="UnivPlan" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">UnivPlan (Em breve)</div>
+            <div class="related-app-tag">Kotlin 2.5.0 • Android • 70 Idiomas</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="author-skills-section"></section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div>
+      <span class="lang-pt">Desenvolvido por Fernando Nillsson Cidade</span>
+      <span class="lang-en">Developed by Fernando Nillsson Cidade</span>
+      <span class="footer-divider">•</span>
+      <a href="../index.html"><span class="lang-pt">Página Principal</span><span class="lang-en">Main Page</span></a>
+      <span class="footer-divider">•</span>
+      <a href="https://github.com/fernandoncidade" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="footer-divider">•</span>
+      <a href="https://apps.microsoft.com/detail/9NBMGG2V8KGR" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+    </div>
+  </footer>
+
+  <button id="btn-top" class="btn-top" type="button" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="app-details.js"></script>
+</body>
+</html>

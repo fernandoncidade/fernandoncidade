@@ -18,8 +18,8 @@
       icon: '⚙️',
       ptTitle: 'Linguagens de Programação, Compiladores & Padrões',
       enTitle: 'Programming Languages, Compilers & Standards',
-      ptSummary: 'Desenvolvimento autodidata de sistemas nativos e aplicações desktop em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C (C99/C11), Python (3.10+) e Web Moderna (HTML5, CSS3 e JS ES6+), utilizando toolchains MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0 e CMake 3.28+.',
-      enSummary: 'Self-taught development of native systems and desktop applications in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C (C99/C11), Python (3.10+), and Modern Web (HTML5, CSS3, and ES6+ JS), using MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, and CMake 3.28+ toolchains.'
+      ptSummary: 'Desenvolvimento autodidata de sistemas nativos, desktop e mobile em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024), C (C99/C11), Kotlin 2.5.0 (Android), Python (3.10+) e Web Moderna (HTML5, CSS3, JS ES6+ e Node.js 22+), utilizando MSVC 14.52, Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, CMake 3.28+ e Gradle.',
+      enSummary: 'Self-taught development of native systems, desktop, and mobile apps in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions), C (C99/C11), Kotlin 2.5.0 (Android), Python (3.10+), and Modern Web (HTML5, CSS3, ES6+ JS, and Node.js 22+), using MSVC 14.52, Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, CMake 3.28+, and Gradle.'
     },
     {
       num: '02',
@@ -45,8 +45,8 @@
       icon: '🧮',
       ptTitle: 'Estruturas de Dados, Algoritmos & Complexidade',
       enTitle: 'Data Structures, Algorithms & Complexity',
-      ptSummary: 'Implementação de Ring Buffers, canais lock-free MPMC, Hash Maps O(1), árvores NTFS/JSON, grafos dirigidos por forças, compressão LZ77/LZMA, Regex JIT, solvers esparsos (Cholesky LDLT via Eigen), interpolação de Hermite e Thread Pools Work-Stealing.',
-      enSummary: 'Implementation of Ring Buffers, lock-free MPMC channels, O(1) Hash Maps, NTFS/JSON trees, force-directed graphs, LZ77/LZMA compression, Regex JIT, sparse solvers (Eigen Cholesky LDLT), Hermite interpolation, and Work-Stealing Thread Pools.'
+      ptSummary: 'Implementação de Ring Buffers, canais lock-free MPMC, Hash Maps O(1), árvores NTFS/JSON, grafos dirigidos por forças, compressão LZ77/LZMA, Cadeias de Markov e Entropia de Shannon, aritmética BigDecimal (34/42 dígitos), Regex JIT, solvers esparsos (Cholesky LDLT via Eigen), interpolação de Hermite e Thread Pools Work-Stealing.',
+      enSummary: 'Implementation of Ring Buffers, lock-free MPMC channels, O(1) Hash Maps, NTFS/JSON trees, force-directed graphs, LZ77/LZMA compression, Markov Chains and Shannon Entropy, BigDecimal arithmetic (34/42 digits), Regex JIT, sparse solvers (Eigen Cholesky LDLT), Hermite interpolation, and Work-Stealing Thread Pools.'
     },
     {
       num: '05',
@@ -63,8 +63,8 @@
       icon: '🎨',
       ptTitle: 'Engenharia de Interfaces Gráficas (GUI) & Renderização GPU',
       enTitle: 'Graphical User Interface (GUI) Engineering & GPU Rendering',
-      ptSummary: 'Construção de interfaces desktop nativas de alta responsividade com Qt 6.12.0, PySide6 6.11 e egui 0.37 / eframe 0.37 em Rust, aliadas à renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DX12 e Vulkan) a 60 FPS com temas Claro/Escuro e HiDPI/4K.',
-      enSummary: 'Construction of highly responsive native desktop interfaces with Qt 6.12.0, PySide6 6.11, and Rust egui 0.37 / eframe 0.37, paired with hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DX12, and Vulkan) at 60 FPS with Light/Dark themes and HiDPI/4K scaling.'
+      ptSummary: 'Construção de interfaces desktop e mobile nativas com Qt 6.12.0, PySide6 6.11, egui 0.37 / eframe 0.37 em Rust e Jetpack Compose / Material 3 / AMOLED em Kotlin, aliadas à renderização 2D/3D GPU (OpenGL 3.3 Core, WGPU, DX12 e Vulkan) a 60 FPS e temas WCAG 2.1 AA/AAA para VS Code.',
+      enSummary: 'Construction of native desktop and mobile interfaces with Qt 6.12.0, PySide6 6.11, Rust egui 0.37 / eframe 0.37, and Kotlin Jetpack Compose / Material 3 / AMOLED, paired with 2D/3D GPU rendering (OpenGL 3.3 Core, WGPU, DX12, and Vulkan) at 60 FPS and WCAG 2.1 AA/AAA VS Code themes.'
     },
     {
       num: '07',
@@ -99,8 +99,8 @@
       icon: '🧠',
       ptTitle: 'Acessibilidade Cognitiva (A11y) & Produtividade Científica',
       enTitle: 'Cognitive Accessibility (A11y) & Scientific Productivity',
-      ptSummary: 'Desenvolvimento centrado em ergonomia cognitiva e neurodiversidade (TEA, TDAH e Dislexia) padrão WCAG 2.1 AAA, síntese de voz neural offline (SAPI5/OneCore), suporte a leitores de tela e metodologias de foco e aprendizagem (Matriz de Eisenhower, Pomodoro e Feynman).',
-      enSummary: 'Software development centered on cognitive ergonomics and neurodiversity (ASD, ADHD, and Dyslexia) per WCAG 2.1 AAA, offline neural speech synthesis (SAPI5/OneCore), screen reader support, and focus/learning methodologies (Eisenhower Matrix, Pomodoro, and Feynman).'
+      ptSummary: 'Desenvolvimento centrado em ergonomia cognitiva e neurodiversidade (TEA, TDAH e Dislexia) padrão WCAG 2.1 AAA, síntese de voz neural offline (SAPI5/OneCore), suporte a leitores de tela, andaime cognitivo STEM (ScaffMind), planejador em 70 idiomas (UnivPlan), Gantt BIM 4D e metodologias Eisenhower, Pomodoro e Feynman.',
+      enSummary: 'Software development centered on cognitive ergonomics and neurodiversity (ASD, ADHD, and Dyslexia) per WCAG 2.1 AAA, offline neural speech synthesis (SAPI5/OneCore), screen reader support, STEM cognitive scaffolding (ScaffMind), 70-language planning (UnivPlan), 4D BIM Gantt, and Eisenhower, Pomodoro, and Feynman methodologies.'
     }
   ];
 
@@ -139,7 +139,7 @@
   }
 
   function toggleTheme() {
-    const currentTheme = localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+    const currentTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
     localStorage.setItem(THEME_KEY, nextTheme);
     applyTheme(nextTheme);
@@ -165,7 +165,7 @@
         : `${skillObj.ptTitle} • Fernando Nillsson Cidade`;
     }
 
-    const currentTheme = localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+    const currentTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     applyTheme(currentTheme);
   }
 
@@ -240,12 +240,32 @@
     });
   }
 
+  function injectTopbarSiteNav() {
+    const inner = document.querySelector('.skill-topbar-inner');
+    if (!inner || inner.querySelector('.topbar-site-nav')) return;
+    const nav = document.createElement('nav');
+    nav.className = 'topbar-site-nav';
+    nav.setAttribute('aria-label', 'Navegação do site');
+    nav.innerHTML = `
+      <a href="../index.html"><span class="lang-pt">Início</span><span class="lang-en">Home</span></a>
+      <a href="../projects.html"><span class="lang-pt">Projetos</span><span class="lang-en">Projects</span></a>
+      <a href="../repositories.html"><span class="lang-pt">Repositórios</span><span class="lang-en">Repositories</span></a>
+      <a href="../skills.html" class="active"><span class="lang-pt">Habilidades</span><span class="lang-en">Skills</span></a>
+      <a href="../about.html"><span class="lang-pt">Sobre</span><span class="lang-en">About</span></a>
+    `;
+    const controls = inner.querySelector('.topbar-controls');
+    if (controls) inner.insertBefore(nav, controls);
+    else inner.appendChild(nav);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const savedLang = localStorage.getItem(LANG_KEY) || 'ptbr';
     applyLanguage(savedLang);
 
-    const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+    const savedTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     applyTheme(savedTheme);
+
+    injectTopbarSiteNav();
 
     const themeBtn = document.getElementById('btn-theme-toggle');
     if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
@@ -261,7 +281,7 @@
   window.addEventListener('pageshow', () => {
     const savedLang = localStorage.getItem(LANG_KEY) || 'ptbr';
     applyLanguage(savedLang);
-    const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+    const savedTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     applyTheme(savedTheme);
   });
 })();

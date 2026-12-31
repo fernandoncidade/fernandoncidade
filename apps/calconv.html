@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalConv (Android • Em Breve) • Calculadora Científica BigDecimal, Tabela Periódica &amp; Conversor em Kotlin 2.5.0</title>
+  <meta name="description" content="CalConv: Aplicativo Android offline-first em Kotlin 2.5.0, Jetpack Compose e Material 3 com BigDecimal (34/42 dígitos), Tabela Periódica (118 elementos), 9 ferramentas f(x) e conversor de 305 unidades. Ainda não publicado na Google Play Store — lançamento em breve.">
+  <link rel="icon" type="image/x-icon" href="../image_perfil/calconv.ico">
+  <link rel="apple-touch-icon" href="../image_perfil/calconv.png">
+  <link rel="stylesheet" href="app-details.css">
+</head>
+<body>
+
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a href="../index.html" class="topbar-back-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span class="lang-pt">Voltar ao Início</span>
+        <span class="lang-en">Back to Home</span>
+      </a>
+      <div class="topbar-actions">
+        <button id="btn-lang-toggle" class="topbar-btn" type="button" title="Alternar Idioma">
+          🌐 <span class="btn-text">EN-US</span>
+        </button>
+        <button id="btn-theme-toggle" class="topbar-btn" type="button" title="Alternar Tema">
+          🌙 <span class="btn-text">Escuro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <section class="app-hero">
+      <div class="app-hero-header">
+        <div class="app-hero-icon-wrapper">
+          <img src="../image_perfil/calconv.png" alt="Ícone CalConv" class="app-hero-icon">
+        </div>
+        <div class="app-hero-info">
+          <div class="app-badges-row">
+            <span class="tech-badge">Kotlin 2.5.0</span>
+            <span class="tech-badge">Jetpack Compose</span>
+            <span class="tech-badge">Material 3 + AMOLED</span>
+            <span class="tech-badge">BigDecimal (34/42 Dígitos)</span>
+            <span class="tech-badge">60 Idiomas Offline</span>
+            <span class="tech-badge android">Android 8.0–17 (API 26–37)</span>
+            <span class="tech-badge offline">Offline-First</span>
+            <span class="tech-badge coming-soon"><span class="lang-pt">📱 Google Play — Em Breve</span><span class="lang-en">📱 Google Play — Coming Soon</span></span>
+            <span class="tech-badge private"><span class="lang-pt">🔒 Repositório Privado</span><span class="lang-en">🔒 Private Repository</span></span>
+          </div>
+
+          <h1 class="app-hero-title">CalConv</h1>
+
+          <p class="app-hero-tagline lang-pt">
+            Calculadora Científica de Precisão Arbitrária (BigDecimal), Tabela Periódica de 118 Elementos, 9 Ferramentas Técnicas f(x) com Gráficos 2D/3D e Conversor com 30 Categorias / 305 Unidades para Android.
+          </p>
+          <p class="app-hero-tagline lang-en">
+            Arbitrary-Precision BigDecimal Scientific Calculator, 118-Element Periodic Table, 9 f(x) Scientific Tools with 2D/3D Grapher, and 30-Category / 305-Unit Converter for Android.
+          </p>
+
+          <div class="app-hero-actions">
+            <span class="btn-cta btn-cta-coming-soon" aria-disabled="true">📱 <span class="lang-pt">Google Play Store — Lançamento em breve</span><span class="lang-en">Google Play Store — Coming Soon</span></span>
+            <span class="btn-cta btn-cta-private" aria-disabled="true">🔒 <span class="lang-pt">Repositório Privado</span><span class="lang-en">Private Repository</span></span>
+            <a href="mailto:linceu_lighthouse@outlook.com?subject=[CalConv]%20Contato" class="btn-cta btn-cta-contact">
+              <span>✉</span>
+              <span class="lang-pt">Contato Direto</span>
+              <span class="lang-en">Direct Contact</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="highlight-banner">
+      <div class="highlight-banner-icon">⏳</div>
+      <div>
+        <div class="highlight-banner-title lang-pt">Status de Publicação: Ainda Não Lançado na Google Play Store (Lançamento em Breve)</div>
+        <div class="highlight-banner-title lang-en">Publication Status: Not Yet Released on the Google Play Store (Coming Soon)</div>
+        <div class="highlight-banner-text lang-pt">
+          O <strong>CalConv</strong> (<code>v2026.12.24.0</code>) está em estágio avançado de validação (<strong>214 testes unitários em 33 suítes</strong> e <strong>0 erros no Android Lint</strong>), porém <strong>ainda não foi publicado na Google Play Store</strong>. Seu lançamento oficial acontecerá em breve sob licença proprietária (<em>All Rights Reserved</em>), offline por padrão e sem anúncios (rede apenas opcional via consentimento para cotações públicas de moedas).
+        </div>
+        <div class="highlight-banner-text lang-en">
+          <strong>CalConv</strong> (<code>v2026.12.24.0</code>) is in advanced validation (<strong>214 unit tests across 33 suites</strong> and <strong>0 Android Lint errors</strong>), and has <strong>not yet been published on the Google Play Store</strong>. Official release is coming soon under a proprietary license (<em>All Rights Reserved</em>), offline-first and ad-free (opt-in network strictly for public FX rates).
+        </div>
+      </div>
+    </div>
+
+    <section class="app-carousel-section app-carousel" aria-label="Capturas de Tela Android do CalConv">
+      <div class="carousel-header">
+        <div>
+          <div class="carousel-title-group">
+            <span class="carousel-title-icon" aria-hidden="true">📱</span>
+            <h2 class="carousel-title">
+              <span class="lang-pt">Capturas de Tela no Android (Temas Visuais)</span>
+              <span class="lang-en">Android Screenshots (Visual Themes)</span>
+            </h2>
+            <span class="carousel-badge">6 screenshots</span>
+          </div>
+          <p class="carousel-subtitle">
+            <span class="lang-pt">Modos Claro, Escuro e AMOLED com Material You (Cor Dinâmica) e Tema Padrão CalConv.</span>
+            <span class="lang-en">Light, Dark, and AMOLED modes paired with Material You (Dynamic Color) and CalConv Default Theme.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="carousel-viewport-wrapper">
+        <div class="carousel-viewport mobile-showcase" tabindex="0" role="region" aria-label="Galeria interativa de imagens Android">
+          <button type="button" class="carousel-nav-btn prev" aria-label="Imagem Anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="carousel-track">
+            <div class="carousel-slide" data-caption="CalConv • Modo Claro — Material You (Cor Dinâmica)">
+              <img src="../listing/listing_CalConv_kts/calconv_light_material_you.jpg" alt="CalConv Modo Claro Material You" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="CalConv • Modo Escuro — Material You (Cor Dinâmica)">
+              <img src="../listing/listing_CalConv_kts/calconv_dark_material_you.jpg" alt="CalConv Modo Escuro Material You" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="CalConv • Modo AMOLED (#000000) — Material You (Cor Dinâmica)">
+              <img src="../listing/listing_CalConv_kts/calconv_amoled_material_you.jpg" alt="CalConv Modo AMOLED Material You" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="CalConv • Modo Claro — Tema Padrão CalConv">
+              <img src="../listing/listing_CalConv_kts/calconv_light_default.jpg" alt="CalConv Modo Claro Tema Padrão" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="CalConv • Modo Escuro — Tema Padrão CalConv">
+              <img src="../listing/listing_CalConv_kts/calconv_dark_default.jpg" alt="CalConv Modo Escuro Tema Padrão" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+            <div class="carousel-slide" data-caption="CalConv • Modo AMOLED (#000000) — Tema Padrão CalConv">
+              <img src="../listing/listing_CalConv_kts/calconv_amoled_default.jpg" alt="CalConv Modo AMOLED Tema Padrão" class="carousel-img" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <button type="button" class="carousel-nav-btn next" aria-label="Próxima Imagem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-zoom-trigger" title="🔍 Ampliar"><span>🔍</span><span>Zoom</span></button>
+        </div>
+      </div>
+
+      <div class="carousel-footer-bar">
+        <div class="carousel-caption-wrapper">
+          <span class="carousel-counter">1 / 6</span>
+          <span class="carousel-caption"></span>
+        </div>
+      </div>
+      <div class="carousel-dots" aria-hidden="true"></div>
+      <div class="carousel-thumbnails" aria-label="Miniaturas das capturas de tela">
+        <button type="button" class="carousel-thumb-btn active"><img src="../listing/listing_CalConv_kts/calconv_light_material_you.jpg" alt="Thumb 1" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_CalConv_kts/calconv_dark_material_you.jpg" alt="Thumb 2" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_CalConv_kts/calconv_amoled_material_you.jpg" alt="Thumb 3" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_CalConv_kts/calconv_light_default.jpg" alt="Thumb 4" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_CalConv_kts/calconv_dark_default.jpg" alt="Thumb 5" loading="lazy" decoding="async"></button>
+        <button type="button" class="carousel-thumb-btn"><img src="../listing/listing_CalConv_kts/calconv_amoled_default.jpg" alt="Thumb 6" loading="lazy" decoding="async"></button>
+      </div>
+    </section>
+
+    <div class="app-sections-grid">
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>🔬</span>
+          <span class="lang-pt">Funcionalidades Científicas &amp; Conversão</span>
+          <span class="lang-en">Scientific Tools &amp; Conversion</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <span class="feature-icon">🧮</span>
+            <h3 class="feature-title lang-pt">Motor BigDecimal (34 / 42 Dígitos)</h3>
+            <h3 class="feature-title lang-en">BigDecimal Engine (34 / 42 Digits)</h3>
+            <p class="feature-desc lang-pt">
+              Elimina surpresas de ponto flutuante binário (<code>0.1 + 0.2</code>), oferecendo frações exatas (<code>S⇔D</code>), <code>DEG/RAD/GRAD</code>, complexos (<code>r ∠ θ</code>), <code>Gamma</code>, 85 funções e 21 constantes CODATA.
+            </p>
+            <p class="feature-desc lang-en">
+              Eliminates binary floating-point surprises (<code>0.1 + 0.2</code>) with exact fractions (<code>S⇔D</code>), <code>DEG/RAD/GRAD</code>, complex numbers (<code>r ∠ θ</code>), <code>Gamma</code>, 85 functions, and 21 CODATA constants.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">📐</span>
+            <h3 class="feature-title lang-pt">9 Ferramentas Técnicas f(x) + Gráficos 2D/3D</h3>
+            <h3 class="feature-title lang-en">9 f(x) Scientific Tools + 2D/3D Grapher</h3>
+            <p class="feature-desc lang-pt">
+              Álgebra Básica, Álgebra Linear (PLU/QR/Cholesky/SVD), Geometria Analítica, Cálculo simbólico/numérico, Equações (1º–4º grau e sistemas 4×4), Geometria 2D/3D, Estatística, Finanças (17 submódulos) e Gráfico 2D/3D com exportação PNG/JPG.
+            </p>
+            <p class="feature-desc lang-en">
+              Basic Algebra, Linear Algebra (PLU/QR/Cholesky/SVD), Analytic Geometry, symbolic/numeric Calculus, Equations (1st–4th degree &amp; 4×4 systems), 2D/3D Geometry, Statistics, Finance (17 sub-tools), and 2D/3D Grapher with PNG/JPG export.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">⚖️</span>
+            <h3 class="feature-title lang-pt">Conversor com 30 Categorias / 305 Unidades</h3>
+            <h3 class="feature-title lang-en">30-Category / 305-Unit Converter</h3>
+            <p class="feature-desc lang-pt">
+              21 categorias físicas e bases (<code>DEC/BIN/OCT/HEX/B32</code>, Torque, Fluxo Volumétrico, <code>ft + in</code>) + 9 utilitários (Idade, Romanos, Calçado/Anel, IMC, Calorias, Gordura Corporal, Primos e Gerador).
+            </p>
+            <p class="feature-desc lang-en">
+              21 physical &amp; radix categories (<code>DEC/BIN/OCT/HEX/B32</code>, Torque, Volumetric Flow, <code>ft + in</code>) + 9 utilities (Age, Roman Numerals, Shoe/Ring Size, BMI, Calorie Burn, Body Fat, Prime Checker, and Number Generator).
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">⚛️</span>
+            <h3 class="feature-title lang-pt">Tabela Periódica Offline (118 Elementos)</h3>
+            <h3 class="feature-title lang-en">118-Element Offline Periodic Table</h3>
+            <p class="feature-desc lang-pt">
+              Grade de 18 grupos e lista pesquisável com fichas completas, anéis eletrônicos, isótopos, Laboratório Estequiométrico / massa molar, favoritos/notas locais e inserção direta na calculadora.
+            </p>
+            <p class="feature-desc lang-en">
+              18-column grid and searchable list with full element cards, electron shell rings, isotopes, stoichiometry / molar-mass lab, local favorites/notes, and one-tap insertion into the calculator.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>⚙️</span>
+          <span class="lang-pt">Especificações Técnicas</span>
+          <span class="lang-en">Technical Specifications</span>
+        </div>
+
+        <div class="spec-table-container">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th class="lang-pt">Parâmetro</th>
+                <th class="lang-en">Parameter</th>
+                <th class="lang-pt">Especificação</th>
+                <th class="lang-en">Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="lang-pt">Versão / Status</th>
+                <th class="lang-en">Version / Status</th>
+                <td>
+                  <span class="lang-pt"><code>v2026.12.24.0</code> • <strong>Ainda não publicado na Google Play Store (lançamento em breve)</strong></span>
+                  <span class="lang-en"><code>v2026.12.24.0</code> • <strong>Not yet published on the Google Play Store (coming soon)</strong></span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Stack Android</th>
+                <th class="lang-en">Android Stack</th>
+                <td>Kotlin 2.5.0 • Jetpack Compose BOM 2026.09.00 • Material 3 + AMOLED • Jetpack DataStore</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Compatibilidade</th>
+                <th class="lang-en">Compatibility</th>
+                <td>Android 8.0 Oreo (<code>minSdk = 26</code>) até Android 17 (<code>targetSdk = 37</code>) • <code>arm64-v8a</code>, <code>armeabi-v7a</code>, <code>x86</code>, <code>x86_64</code> • 60 idiomas</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Privacidade &amp; Permissões</th>
+                <th class="lang-en">Privacy &amp; Permissions</th>
+                <td>
+                  <span class="lang-pt"><code>VIBRATE</code> opcional + <code>INTERNET</code> desativada por padrão (opt-in exclusivo para cotações públicas de moedas)</span>
+                  <span class="lang-en">Optional <code>VIBRATE</code> + <code>INTERNET</code> disabled by default (opt-in strictly for public currency FX rates)</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Testes Automatizados</th>
+                <th class="lang-en">Automated Tests</th>
+                <td>214 testes unitários em 33 suítes JUnit 4 • 0 erros no Android Lint</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Licenciamento / Repositório</th>
+                <th class="lang-en">Licensing / Repository</th>
+                <td>
+                  <span class="lang-pt">Proprietário (<em>All Rights Reserved</em>) • Repositório Privado no GitHub</span>
+                  <span class="lang-en">Proprietary (<em>All Rights Reserved</em>) • Private GitHub Repository</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="related-apps-section">
+      <h3 class="section-title">
+        <span class="lang-pt">Outros Aplicativos do Ecossistema</span>
+        <span class="lang-en">Other Applications in the Ecosystem</span>
+      </h3>
+      <div class="related-apps-grid">
+        <a href="univplan.html" class="related-app-card">
+          <img src="../image_perfil/univplan.png" alt="UnivPlan" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">UnivPlan (Em breve)</div>
+            <div class="related-app-tag">Kotlin 2.5.0 • Android • 70 Idiomas</div>
+          </div>
+        </a>
+        <a href="economia-app.html" class="related-app-card">
+          <img src="../image_perfil/economia.png" alt="Economia APP" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">Economia APP</div>
+            <div class="related-app-tag">C++23 • Qt 6.12.0 • Finanças</div>
+          </div>
+        </a>
+        <a href="omniframe-3d.html" class="related-app-card">
+          <img src="../image_perfil/omniframe.png" alt="OmniFrame 3D" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">OmniFrame 3D</div>
+            <div class="related-app-tag">C++23 • FEA 3D • OpenGL 3.3 Core</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="author-skills-section"></section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div>
+      <span class="lang-pt">Desenvolvido por Fernando Nillsson Cidade</span>
+      <span class="lang-en">Developed by Fernando Nillsson Cidade</span>
+      <span class="footer-divider">•</span>
+      <a href="../index.html"><span class="lang-pt">Página Principal</span><span class="lang-en">Main Page</span></a>
+      <span class="footer-divider">•</span>
+      <a href="https://github.com/fernandoncidade" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="footer-divider">•</span>
+      <span class="lang-pt">Google Play Store (Em breve)</span>
+      <span class="lang-en">Google Play Store (Coming Soon)</span>
+    </div>
+  </footer>
+
+  <button id="btn-top" class="btn-top" type="button" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="app-details.js"></script>
+</body>
+</html>

@@ -97,11 +97,15 @@ jobs:
 
             case "$repo_name" in
               "Agenda_Avaliacoes_Academicas_cpp") echo "C++" ;;
+              "EcoLZMA_cpp") echo "C++" ;;
               "File_Manager") echo "C++" ;;
               "Launcher_EBook") echo "C++" ;;
+              "Linceu_Lighthouse_py") echo "Python" ;;
+              "SlidingWindowLZ77_cpp") echo "C/C++" ;;
+              "Version_Compiler_Editor_cpp") echo "C++" ;;
               Programa_*) echo "C++" ;;
               Dashboard_*) echo "Python" ;;
-              "sloth-highlander-theme-1") echo "CSS/HTML" ;;
+              "sloth-highlander-theme-1") echo "JavaScript/JSON" ;;
               *) echo "${detected_language:-N/A}" ;;
             esac
           }
@@ -211,6 +215,8 @@ jobs:
               "Python") taxa_base=15 ;;
               "JavaScript") taxa_base=20 ;;
               "C++") taxa_base=10 ;;
+              "C") taxa_base=10 ;;
+              "Rust") taxa_base=10 ;;
               "HTML") taxa_base=30 ;;
               "CSS") taxa_base=25 ;;
               "Java") taxa_base=12 ;;

@@ -27,20 +27,19 @@
 
 <div align="center">
 
-### 🕒 Total de Tempo Trabalhado: 113001.6h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total de Linhas Escritas: 1137553 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total de Commits: 538 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total de Tempo Trabalhado: 49898.4h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total de Linhas Escritas: 583014 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total de Commits: 530 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
 ## 📈 Detalhamento por Repositório
 
-> Gerado automaticamente a partir da API pública do GitHub; repositórios privados e forks não entram neste relatório.
+> Gerado automaticamente a partir da API pública do GitHub (36 repositórios públicos não-forks); os 9 repositórios privados e os 2 forks não entram neste relatório.
 
 <!-- PUBLIC_REPOS_STATS_PT_START -->
 | Repositório | Linguagem | Horas | Linhas | Commits | Produtividade (L/H) |
 |-------------|-----------|-------|--------|---------|---------------|
-| ACL_Auditor_cpp | C++ | 3005.6h | 25047 | 1 | 8.33 l/h |
 | Agenda_Avaliacoes_Academicas | Python | 523.6h | 6545 | 11 | 12.50 l/h |
 | Agenda_Avaliacoes_Academicas_cpp | C++ | 1206.5h | 10054 | 1 | 8.33 l/h |
 | Compare_Following_Follower | Python | 886.3h | 11079 | 5 | 12.50 l/h |
@@ -55,19 +54,14 @@
 | EcoLZMA_cpp | C++ | 1545.5h | 12879 | 1 | 8.33 l/h |
 | Economia_APP | Python | 857.9h | 10724 | 15 | 12.50 l/h |
 | Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
-| Eisenhower_Organizer_Lumen_cpp | C++ | 17764.9h | 148041 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
-| EisenPo_cpp | C++ | 12315.8h | 102632 | 1 | 8.33 l/h |
 | EoloPlatform_rs | Rust | 881.4h | 13221 | 1 | 15.00 l/h |
 | fernandoncidade | HTML | 585.3h | 18290 | 292 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1616.7h | 24251 | 2 | 15.00 l/h |
-| HuginnSentinel_rs | Rust | 4301.5h | 64523 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
-| Linceu_Lighthouse_cpp | C++ | 16329.8h | 136082 | 2 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
 | Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
-| Munin_App_cpp | C++ | 2118.2h | 17652 | 1 | 8.33 l/h |
 | OmniFrame3D_cpp | C++ | 10177.0h | 84808 | 2 | 8.33 l/h |
 | Programa_Carteira_Motorista | C++ | 21.5h | 387 | 2 | 18.00 l/h |
 | Programa_Determinar_Maior_Inteiro | C++ | 10.0h | 150 | 2 | 15.00 l/h |
@@ -79,16 +73,15 @@
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| ScaffMind_cpp | C++ | 7267.4h | 60562 | 1 | 8.33 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
 | Version_Compiler_Editor_cpp | C++ | 2179.3h | 18161 | 2 | 8.33 l/h |
-| **TOTAL** | - | 113001.6h | 1137553 | 538 | - |
+| **TOTAL** | - | 49898.4h | 583014 | 530 | - |
 <!-- PUBLIC_REPOS_STATS_PT_END -->
 
 ## 🌻 Sobre Mim 🌻
 
-Olá, eu sou o Fernando Nillsson Cidade! Graduando no Bacharelado em Engenharia Civil pela Universidade Federal do Paraná (UFPR) — tudo o que desenvolvo nasce de uma intensa atividade autodidata e de muita curiosidade científica e tecnológica. Desenvolvedor de software autodidata com sólida prática em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024, Cargo 1.100.0), C (C99/C11) e Python (3.10+), dedicado ao estudo e implementação de arquitetura de sistemas nativos de altíssima performance, design de código limpo e seguro em memória, estruturas de dados e algoritmos avançados, paralelismo multi-core e vetorização SIMD, cibersegurança e auditoria forense de sistemas de arquivos, processamento massivo de logs em tempo real, simulação estrutural 3D por elementos finitos (FEA), eólica, geotécnica e de tecnologia do concreto (normas ABNT NBR), engenharia econômica, ciência de dados, compressão de dados, acessibilidade cognitiva para neurodivergentes e ferramentas de produtividade — aliando Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, Win32 API e bancos de dados relacionais locais com soberania total de dados (100% offline e zero telemetria).
+Olá, eu sou o Fernando Nillsson Cidade! Graduando no Bacharelado em Engenharia Civil pela Universidade Federal do Paraná (UFPR) — tudo o que desenvolvo nasce de uma intensa atividade autodidata e de muita curiosidade científica e tecnológica. Desenvolvedor de software autodidata com sólida prática em C++ (C++17/C++20/C++23), Rust (Edições 2021/2024, Cargo 1.100.0), Kotlin 2.5.0 (Android / Jetpack Compose / Material 3), C (C99/C11), Python (3.10+) e Node.js 22+, dedicado ao estudo e implementação de arquitetura de sistemas nativos de altíssima performance, design de código limpo e seguro em memória, estruturas de dados e algoritmos avançados, paralelismo multi-core e vetorização SIMD, cibersegurança e auditoria forense de sistemas de arquivos, processamento massivo de logs em tempo real, simulação estrutural 3D por elementos finitos (FEA), eólica, geotécnica e de tecnologia do concreto (normas ABNT NBR), engenharia econômica, ciência de dados, compressão de dados, acessibilidade cognitiva para neurodivergentes e ferramentas de produtividade — aliando Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, Win32 API e bancos de dados relacionais locais com soberania total de dados (100% offline e zero telemetria).
 
 ## 🚀 Habilidades
 
@@ -106,7 +99,7 @@ Competências técnicas construídas de forma 100% autodidata e movidas por inte
 
 <details>
 <summary><b>💎 Design de Código, Lógica Computacional &amp; Boas Práticas de Programação</b> — <a href="skills/design-codigo-boas-praticas.html">🔗 Abrir tela exclusiva</a></summary>
-<p>Aplicação rigorosa dos princípios SOLID, Clean Code, DRY (Don't Repeat Yourself), KISS e YAGNI, gerenciamento determinístico de recursos via RAII (Resource Acquisition Is Initialization) e ponteiros inteligentes (std::unique_ptr e std::shared_ptr), semântica de movimentação (Move Semantics) e leitura Zero-Copy sem alocações desnecessárias no heap, concorrência sem condições de corrida (Fearless Concurrency em Rust e sincronização segura em C++), programação defensiva com validação de invariantes e contratos, tipagem estática forte, persistência transacional atômica contra falhas de energia (Write-Replace via ReplaceFileW e commits ACID), cancelamento cooperativo de threads operárias e empacotamento certificado para a Microsoft Store (13 aplicativos publicados).</p>
+<p>Aplicação rigorosa dos princípios SOLID, Clean Code, DRY (Don't Repeat Yourself), KISS e YAGNI, gerenciamento determinístico de recursos via RAII (Resource Acquisition Is Initialization) e ponteiros inteligentes (std::unique_ptr e std::shared_ptr), semântica de movimentação (Move Semantics) e leitura Zero-Copy sem alocações desnecessárias no heap, concorrência sem condições de corrida (Fearless Concurrency em Rust e sincronização segura em C++), programação defensiva com validação de invariantes e contratos, tipagem estática forte, persistência transacional atômica contra falhas de energia (Write-Replace via ReplaceFileW e commits ACID), cancelamento cooperativo de threads operárias e empacotamento certificado para a Microsoft Store (14 aplicativos publicados na Microsoft Store + 2 apps Android em breve).</p>
 </details>
 
 <details>
@@ -150,19 +143,43 @@ Competências técnicas construídas de forma 100% autodidata e movidas por inte
 
 | Aplicativo | Ícone | Descrição | Microsoft Store | Repositório |
 |---|:---:|---|:---:|:---:|
-| **OmniFrame 3D** | <img src="image_perfil/omniframe.png" width="44"/> | Análise estrutural tridimensional por elementos finitos (MEF/FEA 1D/2D/3D), Eigen & OpenGL 3.3 Core | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P67Q1S3Z021) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/OmniFrame3D_cpp) |
-| **Linceu Lighthouse** | <img src="image_perfil/linceu_sem_fundo.png" width="44"/> | Plataforma local de inteligência, histórico e auditoria de arquivos (FIM) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NN8Z5Z700TM) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp) |
-| **ACL Auditor** | <img src="image_perfil/acl_auditor.png" width="44"/> | Auditoria de permissões NTFS & SMB, cálculo de acesso efetivo e riscos | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NX5XZLL8WXW) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/ACL_Auditor_cpp) |
-| **Munin App** | <img src="image_perfil/munin.png" width="44"/> | Leitor de logs massivos ultraveloz com Memory-Mapped Files e SIMD | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PP4GVHR5THC) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Munin_App_cpp) |
-| **Huginn Sentinel** | <img src="image_perfil/huginn.png" width="44"/> | Monitoramento contínuo de arquivos, histórico com 58 metadados e auditoria determinística | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHQTGB26LMK) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/HuginnSentinel_rs) |
-| **Eolo Platform** | <img src="image_perfil/eolo.png" width="44"/> | Ações de vento em edificações (ABNT NBR 6123:2023), modelagem 3D e memorial de cálculo | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHTCM7PZ9MM) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EoloPlatform_rs) |
-| **GeoEstabil** | <img src="image_perfil/geoestabil.png" width="44"/> | Estabilidade de taludes, empuxos de terra, fundações e muros de arrimo (ABNT NBR 11682 / 6122 / 6118) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P9BDZ9RHRC7) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/GeoEstabil_rs) |
-| **Concrete Mix Designer** | <img src="image_perfil/concrete_mix_design.png" width="44"/> | Dosagem experimental e racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PB3M1HPF8M4) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) |
-| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Gestão de tarefas por Matriz de Eisenhower com módulos Pomodoro e Feynman | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EisenPo_cpp) |
-| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Organização e priorização ágil de tarefas pela Matriz de Eisenhower | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
-| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Apoio a estudo, foco e organização para neurodivergentes (TEA, TDAH, Dislexia) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
-| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Gerenciador de compressão e automação de backups multifórmato | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Compression_Manager_cpp) |
-| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Cálculos de Engenharia Econômica e finanças com passos detalhados | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Economia_APP_cpp) |
+| **OmniFrame 3D** | <img src="image_perfil/omniframe.png" width="44"/> | Análise estrutural tridimensional por elementos finitos (MEF/FEA 1D/2D/3D), Eigen & OpenGL 3.3 Core | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P67Q1S3Z021) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/OmniFrame3D_cpp) |
+| **Linceu Lighthouse** | <img src="image_perfil/linceu_sem_fundo.png" width="44"/> | Plataforma local de inteligência, histórico e auditoria de arquivos (FIM) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NN8Z5Z700TM) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/linceu-lighthouse.html) |
+| **ACL Auditor** | <img src="image_perfil/acl_auditor.png" width="44"/> | Auditoria de permissões NTFS & SMB, cálculo de acesso efetivo e riscos | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NX5XZLL8WXW) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/acl-auditor.html) |
+| **Munin App** | <img src="image_perfil/munin.png" width="44"/> | Leitor de logs massivos ultraveloz com Memory-Mapped Files e SIMD | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PP4GVHR5THC) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/munin-app.html) |
+| **Huginn Sentinel** | <img src="image_perfil/huginn.png" width="44"/> | Monitoramento contínuo de arquivos, histórico com 58 metadados e auditoria determinística | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHQTGB26LMK) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/huginn.html) |
+| **ScaffMind** | <img src="image_perfil/scaffmind.png" width="44"/> | Ambiente neuroinclusivo de estudos STEM (7 módulos, C++23, Qt 6.12.0 Zero QSS, DPAPI) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NBMGG2V8KGR) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/scaffmind.html) |
+| **Eolo Platform** | <img src="image_perfil/eolo.png" width="44"/> | Ações de vento em edificações (ABNT NBR 6123:2023), modelagem 3D e memorial de cálculo | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHTCM7PZ9MM) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/EoloPlatform_rs) |
+| **GeoEstabil** | <img src="image_perfil/geoestabil.png" width="44"/> | Estabilidade de taludes, empuxos de terra, fundações e muros de arrimo (ABNT NBR 11682 / 6122 / 6118) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P9BDZ9RHRC7) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/GeoEstabil_rs) |
+| **Concrete Mix Designer** | <img src="image_perfil/concrete_mix_design.png" width="44"/> | Dosagem experimental e racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PB3M1HPF8M4) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) |
+| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Gestão de tarefas por Matriz de Eisenhower, Pomodoro, Feynman, Agenda e Gantt BIM 4D | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/eisenpo.html) |
+| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Organização e priorização ágil de tarefas pela Matriz de Eisenhower | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/eisenhower-organizer.html) |
+| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Apoio a estudo, foco e organização para neurodivergentes (TEA, TDAH, Dislexia) e Gantt BIM 4D | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/lumen.html) |
+| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Gerenciador de compressão e automação de backups multiformato | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/Compression_Manager_cpp) |
+| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Cálculos de Engenharia Econômica e finanças com passos detalhados | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Disponível-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/Economia_APP_cpp) |
+
+</div>
+
+## 📱 Aplicativos Android (Google Play Store — Lançamento em Breve)
+
+> ⏳ **Aviso:** Os dois aplicativos Android abaixo ainda **não foram publicados na Google Play Store** — ambos encontram-se em fase final de validação e serão lançados em breve.
+
+<div align="center">
+
+| Aplicativo | Ícone | Descrição | Google Play Store | Repositório |
+|---|:---:|---|:---:|:---:|
+| **UnivPlan** | <img src="image_perfil/univplan.png" width="44"/> | Planejador acadêmico Android 100% offline (Kotlin 2.5.0, Jetpack Compose, Room v17, 70 idiomas, 7 widgets) | ![Em breve](https://img.shields.io/badge/Google_Play-Em_breve-01875F?logo=googleplay&logoColor=white) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html) |
+| **CalConv** | <img src="image_perfil/calconv.png" width="44"/> | Calculadora científica BigDecimal (34/42 dígitos), Tabela Periódica (118 el.), 9 ferramentas f(x) e 305 unidades | ![Em breve](https://img.shields.io/badge/Google_Play-Em_breve-01875F?logo=googleplay&logoColor=white) | [![Privado](https://img.shields.io/badge/GitHub-Privado-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html) |
+
+</div>
+
+## 🧩 Extensão para VS Code (Visual Studio Marketplace)
+
+<div align="center">
+
+| Extensão | Ícone | Descrição | Marketplace | Repositório |
+|---|:---:|---|:---:|:---:|
+| **Sloth Highlander Theme** | <img src="image_perfil/sloth_highlander.jpg" width="44"/> | Suíte com 10 temas escuros e alto contraste WCAG 2.1 AA/AAA (Classic, Modern & Fusion Polyglot) | [![VS Marketplace](https://img.shields.io/badge/VS_Marketplace-Disponível-4F46E5?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=fernandoncidade1.sloth-highlander-theme-1) | [![GitHub Público](https://img.shields.io/badge/GitHub-Público-2ea44f?logo=github)](https://github.com/fernandoncidade/sloth-highlander-theme-1) |
 
 </div>
 
@@ -189,7 +206,7 @@ Plataforma desktop nativa de engenharia estrutural tridimensional por Elementos 
 ## 🏮 Destaque de Projeto: Linceu Lighthouse
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp">
+  <a href="https://apps.microsoft.com/detail/9NN8Z5Z700TM">
     <img src="image_perfil/linceu_sem_fundo.png" alt="Linceu Lighthouse Logo" width="220"/>
   </a>
 </div>
@@ -200,14 +217,14 @@ Plataforma desktop nativa em **C++23 e Qt 6.12.0** (`Cpp23ModernCore.h`, `std::j
 - **SHA-256 & Entropia de Shannon em Passagem Única:** Análise criptográfica e cálculo de entropia em uma única leitura (`≥ 7,25 bits/byte`, regra `entropia_anomala_payload` +15 pontos no risco), quarentena e restauração segura com APIs `std::expected`.
 - **Inteligência Local sem IA, SQLite 3 WAL & 17 Gráficos:** Banco relacional SQLite 3 WAL com mais de 30 categorias de metadados antes e depois de cada alteração, estatísticas em passagem única (`WelfordAccumulator`), ordenação determinística `<=>` e 17 visualizações gráficas nativas (`QPainter`, `QOpenGLWidget`, Qt Quick).
 - **Exportação Multiformato, CLI, 6 Idiomas & Privacidade Soberana:** Exportação nativa em `.xlsx` (OpenXML próprio), `.csv`, `.txt`, `.json`, `.xml` e `.db`, ferramenta CLI `linceu-lighthouse-cli.exe` (`scan`/`metadata`), 6 idiomas, licença GNU AGPLv3 e execução 100% Local-First Offline (zero nuvem e zero telemetria).
-- [Repositório GitHub: Linceu_Lighthouse_cpp](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp)
+- [Página do Projeto: Linceu Lighthouse](https://fernandoncidade.github.io/fernandoncidade/apps/linceu-lighthouse.html) *(🔒 Repositório Privado)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NN8Z5Z700TM)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🛡️ Destaque de Projeto: ACL Auditor
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/ACL_Auditor_cpp">
+  <a href="https://apps.microsoft.com/detail/9NX5XZLL8WXW">
     <img src="image_perfil/acl_auditor.png" alt="ACL Auditor Logo" width="220"/>
   </a>
 </div>
@@ -218,14 +235,14 @@ Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB no Windows,
 - **Detecção de Riscos e Conformidade:** Identifica vulnerabilidades de segurança, diretórios graváveis por todos (*world-writable*), SIDs órfãos e caminhos de escalonamento de privilégios em serviços do Windows (caminhos não citados / *unquoted paths*).
 - **Remediação Segura com Rollback:** Gera planos de remediação auditáveis garantindo backup obrigatório (`icacls /save`) e restauração segura (`icacls /restore`).
 - **Relatórios Auditáveis:** Exportação completa de snapshots e relatórios técnicos em HTML e PDF.
-- [Repositório GitHub: ACL_Auditor_cpp](https://github.com/fernandoncidade/ACL_Auditor_cpp)
+- [Página do Projeto: ACL Auditor](https://fernandoncidade.github.io/fernandoncidade/apps/acl-auditor.html) *(🔒 Repositório Privado)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NX5XZLL8WXW)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![NTFS & SMB](https://img.shields.io/badge/Windows-NTFS%20%26%20SMB-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## ⚡ Destaque de Projeto: Munin App
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Munin_App_cpp">
+  <a href="https://apps.microsoft.com/detail/9PP4GVHR5THC">
     <img src="image_perfil/munin.png" alt="Munin App Logo" width="220"/>
   </a>
 </div>
@@ -237,14 +254,14 @@ Visualizador e analisador de logs massivos de altíssimo desempenho para Windows
 - **Busca Paralela Multi-Core:** Particionamento dinâmico entre todos os núcleos de CPU com suporte a Regex JIT e filtragem instantânea de linhas.
 - **Live Tail & Time-Slice:** Acompanhamento contínuo em tempo real via eventos do kernel sem loops de polling e histograma temporal de distribuição de volume por carimbos de data/hora.
 - **Inspetor Hierárquico JSON:** Dissecação e árvore formatada com realce sintático para logs estruturados modernos.
-- [Repositório GitHub: Munin_App_cpp](https://github.com/fernandoncidade/Munin_App_cpp)
+- [Página do Projeto: Munin App](https://fernandoncidade.github.io/fernandoncidade/apps/munin-app.html) *(🔒 Repositório Privado)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PP4GVHR5THC)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![SIMD AVX2](https://img.shields.io/badge/SIMD-AVX2%20%2F%20SSE4.2-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🦅 Destaque de Projeto: Huginn Sentinel
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/HuginnSentinel_rs">
+  <a href="https://apps.microsoft.com/detail/9NHQTGB26LMK">
     <img src="image_perfil/huginn.png" alt="Huginn Sentinel Logo" width="220"/>
   </a>
 </div>
@@ -255,7 +272,7 @@ Plataforma desktop nativa em **Rust 2024 (`Cargo 1.100.0`)** com interface gráf
 - **Histórico Pesquisável e Inteligência sem IA:** Banco de dados relacional SQLite 3 local (`rusqlite 0.41.0` em modo WAL, escrita desacoplada em background com `DbWriter`), enriquecido com 58 categorias abrangentes de metadados antes e depois de cada alteração, análises estatísticas com boxplots de dispersão volumétrica e 17 visualizações gráficas nativas.
 - **Segurança, Auditoria e Integridade:** Linha de base criptográfica (hashes SHA-256), cálculo determinístico de score de risco (0–100), quarentena segura de arquivos e exportação forense (XLSX, CSV, JSON, XML, TXT e SQLite).
 - **100% Local & Offline (Local-First):** Zero nuvem, zero telemetria, sem contas e sem modelos de IA/LLM — total soberania de dados.
-- [Repositório GitHub: HuginnSentinel_rs](https://github.com/fernandoncidade/HuginnSentinel_rs)
+- [Página do Projeto: Huginn Sentinel](https://fernandoncidade.github.io/fernandoncidade/apps/huginn.html) *(🔒 Repositório Privado)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NHQTGB26LMK)
 - ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
@@ -319,7 +336,7 @@ Ferramenta desktop nativa em **Rust 2024 (`Cargo 1.100.0`)** com interface gráf
 ## 📋 Destaque de Projeto: EisenPo
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/EisenPo_cpp">
+  <a href="https://apps.microsoft.com/detail/9MW96RN044TT">
     <img src="image_perfil/eisenpo.png" alt="EisenPo Logo" width="220"/>
   </a>
 </div>
@@ -330,14 +347,14 @@ Aplicação desktop nativa em **C++23 e Qt 6.12.0** (com **SQLite 3**, **CMake 3
 - **Exportação & Importação:** Suporte a planilhas Excel (XLSX), arquivos PDF estruturados e persistência local segura em JSON e SQLite 3.
 - **Módulos e Plugins Opcionais:** Inclui módulo de foco Pomodoro com ciclos de trabalho/pausa sincronizados e integração com o Método Feynman para aprendizado e revisão ativa de conceitos.
 - **Visualização Temporal:** Calendário integrado para exibição de tarefas por dia, semana e mês.
-- [Repositório GitHub: EisenPo_cpp](https://github.com/fernandoncidade/EisenPo_cpp)
+- [Página do Projeto: EisenPo](https://fernandoncidade.github.io/fernandoncidade/apps/eisenpo.html) *(🔒 Repositório Privado)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9MW96RN044TT)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
 
 ## 🌟 Destaque de Projeto: Lúmen
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
+  <a href="https://apps.microsoft.com/detail/9N70CLLMVRPN">
     <img src="image_perfil/autismo.png" alt="Lúmen Logo" width="220"/>
   </a>
 </div>
@@ -345,21 +362,21 @@ Aplicação desktop nativa em **C++23 e Qt 6.12.0** (com **SQLite 3**, **CMake 3
 **Lúmen**  
 Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (com **SQLite 3** `UnifiedTaskStore`, **CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**) voltado para apoiar jovens e adultos neurodivergentes (TEA, TDAH, Dislexia) no estudo, foco e organização pessoal.
 - Integra leitor acessível com vozes neurais, ferramentas de priorização de tarefas, timers Pomodoro com alertas visuais suaves, mapas mentais e recursos para explicação ativa (Método Feynman).
-- [Repositório GitHub: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
+- 🔒 Repositório Privado — consulte a página oficial no portfólio ou a Microsoft Store
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9N70CLLMVRPN)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Acessibilidade](https://img.shields.io/badge/Acessibilidade-TEA%20%7C%20TDAH%20%7C%20Dislexia-teal)
 
 ## 🗂️ Destaque de Projeto: Eisenhower Organizer
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
+  <a href="https://apps.microsoft.com/detail/9P289X0185C3">
     <img src="image_perfil/eisenhower.png" alt="Eisenhower Organizer Logo" width="220"/>
   </a>
 </div>
 
 **Eisenhower Organizer**  
 Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (com **SQLite 3** `UnifiedTaskStore`, **CMake 3.28+**, **MSVC 14.52** e **MinGW-w64 GCC 15.1.0**) leve e rápido para organizar tarefas usando a Matriz de Eisenhower (Importante/Urgente). Permite criar, classificar, marcar como concluídas e exportar/importar tarefas de forma simples e intuitiva.
-- [Repositório GitHub: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
+- 🔒 Repositório Privado — consulte a página oficial no portfólio ou a Microsoft Store
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P289X0185C3)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt)
 
@@ -372,7 +389,7 @@ Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (com **SQLite 3** `UnifiedTas
 </div>
 
 **Compression Manager**  
-Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (`Core`, `Gui`, `Widgets`, `PrintSupport`, compilado via **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) para automação de backups e compressão de arquivos com criptografia **AES-256**, segregado nas edições **Full** (`RAR, ZIP, 7Z, TAR, WIM` via motores 7-Zip + WinRAR) e **Standart** (`ZIP, 7Z, TAR, WIM` via 7-Zip).
+Aplicativo desktop nativo em **C++23 e Qt 6.12.0** (`Core`, `Gui`, `Widgets`, `PrintSupport`, compilado via **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) para automação de backups e compressão de arquivos com criptografia **AES-256**, segregado nas edições **Full** (`RAR, ZIP, 7Z, TAR, WIM` via motores 7-Zip + WinRAR) e **Standard** (`ZIP, 7Z, TAR, WIM` via 7-Zip).
 - [Repositório GitHub: Compression_Manager_cpp](https://github.com/fernandoncidade/Compression_Manager_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PJMT90R953K)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![AES-256](https://img.shields.io/badge/Encryption-AES--256-red)
@@ -417,25 +434,89 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 - [Repositório GitHub: Compare_Following_Follower](https://github.com/fernandoncidade/Compare_Following_Follower)
 - ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![PySide6 6.11.1](https://img.shields.io/badge/PySide6-6.11.1-41CD52?logo=qt)
 
+## 🧠 Destaque de Projeto: ScaffMind
+
+<div align="center">
+  <a href="https://apps.microsoft.com/detail/9NBMGG2V8KGR">
+    <img src="image_perfil/scaffmind.png" alt="ScaffMind Logo" width="180"/>
+  </a>
+</div>
+
+**ScaffMind** *(🔒 Repositório Privado)*  
+Ambiente neuroinclusivo de estudos STEM (`v2026.12.1.0`) em **C++23**, **Qt 6.12.0 LTS (Widgets 100% nativos, zero QSS)** e **SQLite 3 WAL (12 tabelas)** com 7 módulos integrados (Painel Adaptativo por Energia, Exemplos com Desvanecimento *Backward Fading*, Estúdio de Codificação Dupla 2D + Matrizes/Fluxogramas ABNT NBR, Editor de Passo Atômico, Prática Intercalada, Recuperação Espaçada *Sketch-and-Explain* e Leitor Técnico em 3 Camadas com PDF e TTS offline SAPI/WinRT), criptografia **Windows DPAPI** e **11 suítes QtTest**.
+- [Página do Projeto: ScaffMind](https://fernandoncidade.github.io/fernandoncidade/apps/scaffmind.html) *(🔒 Repositório Privado)*
+- [Microsoft Web Store](https://apps.microsoft.com/detail/9NBMGG2V8KGR)
+
+## 📱 Destaque de Projeto: UnivPlan (Android — Lançamento em Breve)
+
+<div align="center">
+  <a href="https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html">
+    <img src="image_perfil/univplan.png" alt="UnivPlan Logo" width="160"/>
+  </a>
+</div>
+
+**UnivPlan** *(🔒 Repositório Privado • ⏳ Ainda não publicado na Google Play Store — lançamento em breve)*  
+Planejador acadêmico Android nativo **100% offline e sem anúncios** (`v2026.12.29.0`) em **Kotlin 2.5.0**, **Jetpack Compose**, **Material 3 + AMOLED** e **Room/SQLite v17**, com **70 idiomas**, **7 widgets**, grade Semana A/B, alarmes por disciplina, notas `BigDecimal`, importação PDF/OCR local, feriados nacionais de 70 países, Pomodoro, Flashcards SM-2/FSRS, Bluetooth P2P, QR Code animado, backups AES-256-GCM (`.upbak`) e **333 testes unitários em 50 suítes**.
+- [Página do Projeto: UnivPlan](https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html) *(![Em breve](https://img.shields.io/badge/Google_Play-Em_breve-01875F?logo=googleplay&logoColor=white))*
+
+## 🧮 Destaque de Projeto: CalConv (Android — Lançamento em Breve)
+
+<div align="center">
+  <a href="https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html">
+    <img src="image_perfil/calconv.png" alt="CalConv Logo" width="160"/>
+  </a>
+</div>
+
+**CalConv** *(🔒 Repositório Privado • ⏳ Ainda não publicado na Google Play Store — lançamento em breve)*  
+Calculadora científica Android offline-first de precisão arbitrária (`v2026.12.24.0`) em **Kotlin 2.5.0**, **Jetpack Compose** e **Material 3**: motor `BigDecimal` (34/42 dígitos), Tabela Periódica offline (118 elementos + estequiometria), **9 ferramentas `f(x)`** (Álgebra Linear, Geometria Analítica, Cálculo, Finanças e Gráfico 2D/3D), conversor de **30 categorias / 305 unidades**, **60 idiomas** e **214 testes unitários em 33 suítes**.
+- [Página do Projeto: CalConv](https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html) *(![Em breve](https://img.shields.io/badge/Google_Play-Em_breve-01875F?logo=googleplay&logoColor=white))*
+
+## 🛠️ Destaque de Projeto: VersionCompilerEditor
+
+**VersionCompilerEditor** (`v2026.12.27.0`) — Utilitário desktop em duas abas + CLI em **C++23 / Qt 6 Widgets** (MIT) para sincronizar versões CalVer e datas em 6 idiomas com proteção somente leitura para arquivos `RELEASE`, *Dry-Run* linha a linha e compilador portável Qt Linguist (`.ts → .qm`), com 6 suítes `Qt6::Test`.
+- [Repositório GitHub: Version_Compiler_Editor_cpp](https://github.com/fernandoncidade/Version_Compiler_Editor_cpp) • [Página do Projeto](https://fernandoncidade.github.io/fernandoncidade/apps/version-compiler-editor.html)
+
+## 📊 Destaque de Projeto: EcoLZMA
+
+**EcoLZMA** (`v2026.11.22.0`) — Preditor macroeconômico em **C++23 / Qt 6.12.0** (MIT) aplicando janela deslizante LZ77/LZMA, Cadeias de Markov, Entropia de Shannon, gráficos parabólicos em QtCharts e dados do BCB SGS e do FMI (190+ nações).
+- [Repositório GitHub: EcoLZMA_cpp](https://github.com/fernandoncidade/EcoLZMA_cpp) • [Página do Projeto](https://fernandoncidade.github.io/fernandoncidade/apps/ecolzma.html)
+
+## 🗜️ Destaque de Projeto: Sliding Window LZ77 & LZMA Visualizer
+
+**Sliding Window LZ77 & LZMA Visualizer** (`v2026.11.22.0`) — Ferramenta de engenharia reversa e visualização em **C11 (hooks no LZMA SDK oficial) / C++23 / Qt 6.12.0** (MIT) para inspecionar ponteiros `(d, l)` e literais em arquivos suportados pelo 7-Zip.
+- [Repositório GitHub: SlidingWindowLZ77_cpp](https://github.com/fernandoncidade/SlidingWindowLZ77_cpp) • [Página do Projeto](https://fernandoncidade.github.io/fernandoncidade/apps/sliding-window-lz77.html)
+
+## 🎨 Destaque de Projeto: Sloth Highlander Theme
+
+**Sloth Highlander Theme** (`v0.0.4`) — Suíte poliglota de **10 temas escuros e alto contraste WCAG 2.1 AA/AAA** para VS Code (3 Classic Originals, 4 Modern Edition e 3 Fusion Polyglot Edition com 26+ canais semânticos, LaTeX/KaTeX e zero dependências de runtime).
+- [Repositório GitHub: sloth-highlander-theme-1](https://github.com/fernandoncidade/sloth-highlander-theme-1) • [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fernandoncidade1.sloth-highlander-theme-1) • [Página do Projeto](https://fernandoncidade.github.io/fernandoncidade/apps/sloth-highlander-theme.html)
+
 ## 🎯 Principais Projetos
 
-- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp): Plataforma desktop nativa em C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3 Core para análise estrutural tridimensional por elementos finitos (1D/2D/3D, estática, modal, flambagem, harmônica, espectral, transiente e não linear geométrica/J2) com auditoria ABNT NBR e CLI (`omniframe-cli.exe`).
-- [**Linceu Lighthouse**](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp): Plataforma desktop nativa em C++23 / Qt 6.12.0 / SQLite 3 WAL para inteligência local sem IA, histórico pesquisável, entropia de Shannon e auditoria determinística de arquivos no Windows com CLI (`linceu-lighthouse-cli.exe`).
-- [**ACL Auditor**](https://github.com/fernandoncidade/ACL_Auditor_cpp): Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB com análise de acesso efetivo e riscos (C++23 / Qt 6.12.0 / SQLite 3).
-- [**Munin App**](https://github.com/fernandoncidade/Munin_App_cpp): Visualizador de logs massivos ultraveloz com Win32 Memory-Mapped Files e aceleração SIMD AVX2/SSE4.2 (C++23 / Qt 6.12.0).
-- [**Huginn Sentinel**](https://github.com/fernandoncidade/HuginnSentinel_rs): Plataforma local em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0 / rusqlite 0.41.0 / notify 8.2.1 / crossbeam-channel 0.5.17) para monitoramento em tempo real, inteligência e auditoria determinística do sistema de arquivos do Windows.
-- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Plataforma de engenharia em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / WGPU / rusqlite 0.41.0) para cálculo de ações de vento em edificações conforme ABNT NBR 6123:2023 com diagramas de carga 3D.
-- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Plataforma geotécnica e estrutural em Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / Rayon 1.10.0 / rusqlite 0.41.0) para estabilidade de taludes, empuxos de terra, fundações e muros de arrimo conforme ABNT NBR 11682:2009, NBR 6122:2022 e NBR 6118:2023.
-- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): Software de alta precisão em C++23 / Qt 6.12.0 para dosagem racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR.
-- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Aplicação desktop em C++23 / Qt 6.12.0 para organização e priorização de tarefas pela Matriz de Eisenhower com módulos Pomodoro e Feynman.
-- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Plataforma desktop em C++23 / Qt 6.12.0 voltada à acessibilidade cognitiva, foco e estudo para neurodivergentes (TEA, TDAH, Dislexia).
-- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Organizador ágil e leve de tarefas em C++23 / Qt 6.12.0 baseado na Matriz de Eisenhower.
-- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Aplicativo nativo em C++23 / Qt 6.12.0 de backup e compressão de arquivos (edições Full e Standart com criptografia AES-256).
-- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Ferramenta nativa em C++23 / Qt 6.12.0 para cálculos financeiros e Engenharia Econômica com passos detalhados e histórico.
-- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): Aplicação desktop em C++23 / Qt 6.12.0 para catalogação de e-books e documentos locais.
-- [**Agenda Avaliações Acadêmicas**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): Sistema para gerenciamento de atividades avaliativas em ambientes educacionais, usando Python 3.10+ / PySide6 6.11.0 / ReportLab 4.4.10 / Nuitka 4.0.8.
-- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Aplicativo desktop em Python 3.10+ / PySide6 6.11.1 / Nuitka 4.1.3 para comparar seguidores e seguidos no GitHub.
-- [**Programa Urna Eletrônica**](https://github.com/fernandoncidade/Programa_Urna_Eletronica): Sistema de votação eletrônica em C++20 (CMake 3.29+), simulando urna com apuração automática.
+- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp) *(Público)*: Plataforma desktop nativa em C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3 Core para análise estrutural tridimensional por elementos finitos (1D/2D/3D) com auditoria ABNT NBR e CLI (`omniframe-cli.exe`).
+- [**Linceu Lighthouse**](https://fernandoncidade.github.io/fernandoncidade/apps/linceu-lighthouse.html) *(🔒 Privado)*: Plataforma desktop nativa em C++23 / Qt 6.12.0 / SQLite 3 WAL para inteligência local sem IA, entropia de Shannon e auditoria FIM no Windows.
+- [**ACL Auditor**](https://fernandoncidade.github.io/fernandoncidade/apps/acl-auditor.html) *(🔒 Privado)*: Auditor enterprise-grade de permissões NTFS e compartilhamentos SMB com análise de acesso efetivo e riscos (C++23 / Qt 6.12.0 / SQLite 3).
+- [**Munin App**](https://fernandoncidade.github.io/fernandoncidade/apps/munin-app.html) *(🔒 Privado)*: Visualizador de logs massivos com Win32 Memory-Mapped Files e SIMD AVX2/SSE4.2 (C++23 / Qt 6.12.0).
+- [**Huginn Sentinel**](https://fernandoncidade.github.io/fernandoncidade/apps/huginn.html) *(🔒 Privado)*: Plataforma local em Rust 2024 / egui 0.37.0 / rusqlite 0.41.0 para monitoramento em tempo real e auditoria determinística do sistema de arquivos.
+- [**ScaffMind**](https://fernandoncidade.github.io/fernandoncidade/apps/scaffmind.html) *(🔒 Privado)*: Ambiente neuroinclusivo de estudos STEM com 7 módulos integrados (C++23 / Qt 6.12.0 Zero QSS / DPAPI).
+- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs) *(Público)*: Ações de vento em edificações (ABNT NBR 6123:2023) em Rust 2024 / egui 0.37.0 / WGPU com diagramas 3D.
+- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs) *(Público)*: Estabilidade de taludes, empuxos, fundações e muros de arrimo em Rust 2024 / egui 0.37.0 / Rayon 1.10.0.
+- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) *(Público)*: Dosagem racional de concreto pelo Método IPT/EPUSP e normas ABNT NBR (C++23 / Qt 6.12.0).
+- [**EisenPo**](https://fernandoncidade.github.io/fernandoncidade/apps/eisenpo.html) *(🔒 Privado)*: Matriz de Eisenhower com Pomodoro, Feynman, Agenda e Cronograma Gantt BIM 4D (C++23 / Qt 6.12.0).
+- [**Lúmen**](https://fernandoncidade.github.io/fernandoncidade/apps/lumen.html) *(🔒 Privado)*: Acessibilidade cognitiva para neurodivergentes (TEA, TDAH, Dislexia) e Gantt BIM 4D (C++23 / Qt 6.12.0).
+- [**Eisenhower Organizer**](https://fernandoncidade.github.io/fernandoncidade/apps/eisenhower-organizer.html) *(🔒 Privado)*: Organizador ágil de tarefas pela Matriz de Eisenhower (C++23 / Qt 6.12.0).
+- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp) *(Público)*: Backup e compressão de arquivos (edições Full e Standard com AES-256, C++23 / Qt 6.12.0).
+- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp) *(Público)*: Engenharia Econômica e finanças com memória de cálculo detalhada (C++23 / Qt 6.12.0).
+- [**Agenda de Avaliações Acadêmicas**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas_cpp) *(Público)*: Gestão cronológica de provas e trabalhos com SQLite duplo e PDF (C++23 / Qt 6.12.0; legado Python arquivado em [Agenda_Avaliacoes_Academicas](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas)).
+- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook) *(Público)*: Catalogação local de e-books e documentos (C++23 / Qt 6.12.0).
+- [**VersionCompilerEditor**](https://github.com/fernandoncidade/Version_Compiler_Editor_cpp) *(Público)*: Sincronizador CalVer em 6 idiomas e compilador Qt Linguist `.ts → .qm` (C++23 / Qt 6).
+- [**EcoLZMA**](https://github.com/fernandoncidade/EcoLZMA_cpp) *(Público)*: Preditor macroeconômico via LZ77/LZMA, Markov e Entropia de Shannon (C++23 / Qt 6.12.0).
+- [**Sliding Window LZ77 & LZMA Visualizer**](https://github.com/fernandoncidade/SlidingWindowLZ77_cpp) *(Público)*: Visualizador de compressão em tempo real com hooks no LZMA SDK (C11 / C++23 / Qt 6.12.0).
+- [**Sloth Highlander Theme**](https://github.com/fernandoncidade/sloth-highlander-theme-1) *(Público)*: 10 temas escuros WCAG 2.1 AA/AAA para VS Code no [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fernandoncidade1.sloth-highlander-theme-1).
+- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower) *(Público)*: Auditoria visual de seguidores/seguidos no GitHub (Python 3.10+ / PySide6 6.11.1).
+- [**UnivPlan**](https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html) *(🔒 Privado • Android • ⏳ Lançamento em breve na Google Play Store)*: Planejador acadêmico 100% offline com 70 idiomas e 7 widgets (Kotlin 2.5.0 / Jetpack Compose / Room v17).
+- [**CalConv**](https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html) *(🔒 Privado • Android • ⏳ Lançamento em breve na Google Play Store)*: Calculadora científica BigDecimal (34/42 dígitos), Tabela Periódica (118 el.), 9 ferramentas `f(x)` e 305 unidades (Kotlin 2.5.0 / Jetpack Compose).
+- [**Programa Urna Eletrônica**](https://github.com/fernandoncidade/Programa_Urna_Eletronica) *(Público)*: Simulador de votação eletrônica em C++20.
 
 ## 📊 Dashboards de Análise de Dados
 - [Taipy Management Dashboard](https://github.com/fernandoncidade/Dashboard_Taipy) *(Python 3.10+ / Taipy 4.0.2 / Pandas 2.3.3 / Polars 1.34.0 / NumPy 2.3.4)*
@@ -509,20 +590,19 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 
 <div align="center">
 
-### 🕒 Total Working Time: 113001.6h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total Lines Written: 1137553 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total Commits: 538 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total Working Time: 49898.4h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total Lines Written: 583014 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total Commits: 530 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
 ## 📈 Repository Breakdown
 
-> Generated automatically from GitHub's public API; private repositories and forks are not included in this report.
+> Generated automatically from GitHub's public API (36 public non-fork repositories); the 9 private repositories and 2 forks are excluded from this report.
 
 <!-- PUBLIC_REPOS_STATS_EN_START -->
 | Repository | Language | Hours | Lines | Commits | Productivity (L/H) |
 |------------|----------|-------|-------|---------|--------------|
-| ACL_Auditor_cpp | C++ | 3005.6h | 25047 | 1 | 8.33 l/h |
 | Agenda_Avaliacoes_Academicas | Python | 523.6h | 6545 | 11 | 12.50 l/h |
 | Agenda_Avaliacoes_Academicas_cpp | C++ | 1206.5h | 10054 | 1 | 8.33 l/h |
 | Compare_Following_Follower | Python | 886.3h | 11079 | 5 | 12.50 l/h |
@@ -537,19 +617,14 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | EcoLZMA_cpp | C++ | 1545.5h | 12879 | 1 | 8.33 l/h |
 | Economia_APP | Python | 857.9h | 10724 | 15 | 12.50 l/h |
 | Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
-| Eisenhower_Organizer_Lumen_cpp | C++ | 17764.9h | 148041 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
-| EisenPo_cpp | C++ | 12315.8h | 102632 | 1 | 8.33 l/h |
 | EoloPlatform_rs | Rust | 881.4h | 13221 | 1 | 15.00 l/h |
 | fernandoncidade | HTML | 585.3h | 18290 | 292 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
 | GeoEstabil_rs | Rust | 1616.7h | 24251 | 2 | 15.00 l/h |
-| HuginnSentinel_rs | Rust | 4301.5h | 64523 | 1 | 15.00 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
-| Linceu_Lighthouse_cpp | C++ | 16329.8h | 136082 | 2 | 8.33 l/h |
 | Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
 | Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
-| Munin_App_cpp | C++ | 2118.2h | 17652 | 1 | 8.33 l/h |
 | OmniFrame3D_cpp | C++ | 10177.0h | 84808 | 2 | 8.33 l/h |
 | Programa_Carteira_Motorista | C++ | 21.5h | 387 | 2 | 18.00 l/h |
 | Programa_Determinar_Maior_Inteiro | C++ | 10.0h | 150 | 2 | 15.00 l/h |
@@ -561,16 +636,15 @@ Aplicativo desktop em **Python 3.10+ e PySide6 6.11.1** (`shiboken6 6.11.1`, `re
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| ScaffMind_cpp | C++ | 7267.4h | 60562 | 1 | 8.33 l/h |
 | SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
 | sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
 | Version_Compiler_Editor_cpp | C++ | 2179.3h | 18161 | 2 | 8.33 l/h |
-| **TOTAL** | - | 113001.6h | 1137553 | 538 | - |
+| **TOTAL** | - | 49898.4h | 583014 | 530 | - |
 <!-- PUBLIC_REPOS_STATS_EN_END -->
 
 ## 🌻 About Me 🌻
 
-Hello, I'm Fernando Nillsson Cidade! Undergraduate student in the Bachelor of Civil Engineering at the Federal University of Paraná (UFPR) — everything I develop stems from an intense self-taught activity and deep scientific and technological curiosity. Self-taught software developer with solid hands-on practice in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions, Cargo 1.100.0), C (C99/C11), and Python (3.10+), dedicated to studying and implementing ultra-high-performance native systems architecture, clean and memory-safe code design, advanced data structures and algorithms, multi-core parallelism and SIMD vectorization, cybersecurity and forensic file system auditing, real-time massive log processing, 3D finite element structural (FEA), wind, geotechnical, and concrete technology simulation (ABNT NBR standards), engineering economics, data science, data compression, cognitive accessibility for neurodivergent users, and productivity tooling — combining Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, the Win32 API, and local relational databases with total data sovereignty (100% offline and zero telemetry).
+Hello, I'm Fernando Nillsson Cidade! Undergraduate student in the Bachelor of Civil Engineering at the Federal University of Paraná (UFPR) — everything I develop stems from an intense self-taught activity and deep scientific and technological curiosity. Self-taught software developer with solid hands-on practice in C++ (C++17/C++20/C++23), Rust (2021/2024 Editions, Cargo 1.100.0), Kotlin 2.5.0 (Android / Jetpack Compose / Material 3), C (C99/C11), Python (3.10+), and Node.js 22+, dedicated to studying and implementing ultra-high-performance native systems architecture, clean and memory-safe code design, advanced data structures and algorithms, multi-core parallelism and SIMD vectorization, cybersecurity and forensic file system auditing, real-time massive log processing, 3D finite element structural (FEA), wind, geotechnical, and concrete technology simulation (ABNT NBR standards), engineering economics, data science, data compression, cognitive accessibility for neurodivergent users, and productivity tooling — combining Qt 6.12.0, egui 0.37 / WGPU, OpenGL 3.3 Core, Eigen 3.4.0, the Win32 API, and local relational databases with total data sovereignty (100% offline and zero telemetry).
 
 ## 🚀 Skills
 
@@ -588,7 +662,7 @@ Technical competencies built through 100% self-taught study and driven by intens
 
 <details>
 <summary><b>💎 Code Design, Computational Logic &amp; Programming Best Practices</b> — <a href="skills/design-codigo-boas-praticas.html">🔗 Open dedicated screen</a></summary>
-<p>Strict application of SOLID, Clean Code, DRY (Don't Repeat Yourself), KISS, and YAGNI principles, deterministic resource management via RAII (Resource Acquisition Is Initialization) and smart pointers (std::unique_ptr and std::shared_ptr), Move Semantics and Zero-Copy processing free of superfluous heap allocations, data-race-free concurrency (Fearless Concurrency in Rust and thread-safe synchronization in C++), defensive programming with invariant and contract validation, strong static typing, power-safe atomic transactional persistence (Write-Replace via ReplaceFileW and ACID commits), cooperative worker thread cancellation, and certified packaging for the Microsoft Store (13 published applications).</p>
+<p>Strict application of SOLID, Clean Code, DRY (Don't Repeat Yourself), KISS, and YAGNI principles, deterministic resource management via RAII (Resource Acquisition Is Initialization) and smart pointers (std::unique_ptr and std::shared_ptr), Move Semantics and Zero-Copy processing free of superfluous heap allocations, data-race-free concurrency (Fearless Concurrency in Rust and thread-safe synchronization in C++), defensive programming with invariant and contract validation, strong static typing, power-safe atomic transactional persistence (Write-Replace via ReplaceFileW and ACID commits), cooperative worker thread cancellation, and certified packaging for the Microsoft Store (14 Microsoft Store published apps + 2 Android apps coming soon).</p>
 </details>
 
 <details>
@@ -632,19 +706,43 @@ Technical competencies built through 100% self-taught study and driven by intens
 
 | Application | Icon | Description | Microsoft Store | Repository |
 |---|:---:|---|:---:|:---:|
-| **OmniFrame 3D** | <img src="image_perfil/omniframe.png" width="44"/> | 3D finite element structural analysis (1D/2D/3D FEA), Eigen & OpenGL 3.3 Core | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P67Q1S3Z021) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/OmniFrame3D_cpp) |
-| **Linceu Lighthouse** | <img src="image_perfil/linceu_sem_fundo.png" width="44"/> | Local file activity intelligence, history, and audit platform (FIM) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NN8Z5Z700TM) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp) |
-| **ACL Auditor** | <img src="image_perfil/acl_auditor.png" width="44"/> | Windows NTFS & SMB permission auditor, effective access & risk detection | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NX5XZLL8WXW) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/ACL_Auditor_cpp) |
-| **Munin App** | <img src="image_perfil/munin.png" width="44"/> | Ultra-high performance massive log reader with Win32 Memory-Mapped Files & SIMD | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PP4GVHR5THC) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Munin_App_cpp) |
-| **Huginn Sentinel** | <img src="image_perfil/huginn.png" width="44"/> | Continuous file monitoring, 58 metadata history, and deterministic audit | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHQTGB26LMK) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/HuginnSentinel_rs) |
-| **Eolo Platform** | <img src="image_perfil/eolo.png" width="44"/> | Wind loads on buildings (ABNT NBR 6123:2023), 3D GPU wireframe, and engineering reports | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHTCM7PZ9MM) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EoloPlatform_rs) |
-| **GeoEstabil** | <img src="image_perfil/geoestabil.png" width="44"/> | Slope stability, earth pressures, foundations, and retaining walls (ABNT NBR 11682 / 6122 / 6118) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P9BDZ9RHRC7) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/GeoEstabil_rs) |
-| **Concrete Mix Designer** | <img src="image_perfil/concrete_mix_design.png" width="44"/> | Experimental & rational concrete mix proportioning via IPT/EPUSP & ABNT NBRs | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PB3M1HPF8M4) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) |
-| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Eisenhower Matrix task management with integrated Pomodoro & Feynman modules | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/EisenPo_cpp) |
-| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Agile task organization & prioritization using the Eisenhower Matrix | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
-| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Study, focus & organization assistant for neurodivergent individuals (ASD, ADHD, Dyslexia) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp) |
-| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Multiformat archive compression and backup automation manager | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Compression_Manager_cpp) |
-| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Engineering Economics & financial calculations with detailed step-by-step memory | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github)](https://github.com/fernandoncidade/Economia_APP_cpp) |
+| **OmniFrame 3D** | <img src="image_perfil/omniframe.png" width="44"/> | 3D finite element structural analysis (1D/2D/3D FEA), Eigen & OpenGL 3.3 Core | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P67Q1S3Z021) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/OmniFrame3D_cpp) |
+| **Linceu Lighthouse** | <img src="image_perfil/linceu_sem_fundo.png" width="44"/> | Local file activity intelligence, history, and audit platform (FIM) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NN8Z5Z700TM) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/linceu-lighthouse.html) |
+| **ACL Auditor** | <img src="image_perfil/acl_auditor.png" width="44"/> | Windows NTFS & SMB permission auditor, effective access & risk detection | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NX5XZLL8WXW) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/acl-auditor.html) |
+| **Munin App** | <img src="image_perfil/munin.png" width="44"/> | Ultra-high performance massive log reader with Win32 Memory-Mapped Files & SIMD | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PP4GVHR5THC) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/munin-app.html) |
+| **Huginn Sentinel** | <img src="image_perfil/huginn.png" width="44"/> | Continuous file monitoring, 58 metadata history, and deterministic audit | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHQTGB26LMK) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/huginn.html) |
+| **ScaffMind** | <img src="image_perfil/scaffmind.png" width="44"/> | Neuroinclusive STEM study workbench (7 modules, C++23, Qt 6.12.0 Zero QSS, DPAPI) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NBMGG2V8KGR) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/scaffmind.html) |
+| **Eolo Platform** | <img src="image_perfil/eolo.png" width="44"/> | Wind loads on buildings (ABNT NBR 6123:2023), 3D GPU wireframe, and engineering reports | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9NHTCM7PZ9MM) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/EoloPlatform_rs) |
+| **GeoEstabil** | <img src="image_perfil/geoestabil.png" width="44"/> | Slope stability, earth pressures, foundations, and retaining walls (ABNT NBR 11682 / 6122 / 6118) | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P9BDZ9RHRC7) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/GeoEstabil_rs) |
+| **Concrete Mix Designer** | <img src="image_perfil/concrete_mix_design.png" width="44"/> | Experimental & rational concrete mix proportioning via IPT/EPUSP & ABNT NBRs | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PB3M1HPF8M4) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) |
+| **EisenPo** | <img src="image_perfil/eisenpo.png" width="44"/> | Eisenhower Matrix task management with Pomodoro, Feynman, Agenda & 4D BIM Gantt | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9MW96RN044TT) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/eisenpo.html) |
+| **EISENHOWER ORGANIZER** | <img src="image_perfil/eisenhower.png" width="44"/> | Agile task organization & prioritization using the Eisenhower Matrix | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9P289X0185C3) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/eisenhower-organizer.html) |
+| **Lúmen** | <img src="image_perfil/autismo.png" width="44"/> | Study, focus & organization assistant for neurodivergent users (ASD, ADHD, Dyslexia) & 4D BIM Gantt | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9N70CLLMVRPN) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/lumen.html) |
+| **COMPRESSION MANAGER** | <img src="image_perfil/Manager-BackUp.png" width="44"/> | Multiformat archive compression and backup automation manager | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PJMT90R953K) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/Compression_Manager_cpp) |
+| **Economia APP** | <img src="image_perfil/economia.png" width="44"/> | Engineering Economics & financial calculations with detailed step-by-step memory | [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Available-0078D4?logo=microsoft)](https://apps.microsoft.com/detail/9PLR0KD6KSJJ) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/Economia_APP_cpp) |
+
+</div>
+
+## 📱 Android Applications (Google Play Store — Coming Soon)
+
+> ⏳ **Notice:** The two Android applications below have **not yet been published on the Google Play Store** — both are in final validation and launching soon.
+
+<div align="center">
+
+| Application | Icon | Description | Google Play Store | Repository |
+|---|:---:|---|:---:|:---:|
+| **UnivPlan** | <img src="image_perfil/univplan.png" width="44"/> | 100% offline Android academic planner (Kotlin 2.5.0, Jetpack Compose, Room v17, 70 languages, 7 widgets) | ![Coming Soon](https://img.shields.io/badge/Google_Play-Coming_Soon-01875F?logo=googleplay&logoColor=white) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html) |
+| **CalConv** | <img src="image_perfil/calconv.png" width="44"/> | BigDecimal scientific calculator (34/42 digits), 118-element Periodic Table, 9 f(x) tools & 305 units | ![Coming Soon](https://img.shields.io/badge/Google_Play-Coming_Soon-01875F?logo=googleplay&logoColor=white) | [![Private](https://img.shields.io/badge/GitHub-Private-64748B?logo=github)](https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html) |
+
+</div>
+
+## 🧩 VS Code Extension (Visual Studio Marketplace)
+
+<div align="center">
+
+| Extension | Icon | Description | Marketplace | Repository |
+|---|:---:|---|:---:|:---:|
+| **Sloth Highlander Theme** | <img src="image_perfil/sloth_highlander.jpg" width="44"/> | 10-theme dark & high-contrast WCAG 2.1 AA/AAA suite (Classic, Modern & Fusion Polyglot) | [![VS Marketplace](https://img.shields.io/badge/VS_Marketplace-Available-4F46E5?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=fernandoncidade1.sloth-highlander-theme-1) | [![GitHub Public](https://img.shields.io/badge/GitHub-Public-2ea44f?logo=github)](https://github.com/fernandoncidade/sloth-highlander-theme-1) |
 
 </div>
 
@@ -671,7 +769,7 @@ Native Windows 3D Finite Element structural engineering desktop suite (**3D Spac
 ## 🏮 Project Highlight: Linceu Lighthouse
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Linceu_Lighthouse_cpp">
+  <a href="https://apps.microsoft.com/detail/9NN8Z5Z700TM">
     <img src="image_perfil/linceu_sem_fundo.png" alt="Linceu Lighthouse Logo" width="220"/>
   </a>
 </div>
@@ -682,14 +780,14 @@ Native Windows desktop application engineered in **C++23 and Qt 6.12.0** (`Cpp23
 - **Single-Pass SHA-256 & Shannon Entropy:** Combined hashing and entropy anomaly detection in one read pass (`≥ 7.25 bits/byte`, triggering `entropia_anomala_payload` +15 risk points), quarantine, and safe recovery via `std::expected` APIs.
 - **AI-Free Intelligence, SQLite 3 WAL & 17 Native Charts:** Local SQLite 3 WAL database capturing 30+ before/after metadata categories, single-pass `WelfordAccumulator` statistics, deterministic `<=>` tie-breaking, and 17 native visualizations (`QPainter`, `QOpenGLWidget`, Qt Quick).
 - **6-Format Export, CLI, 6 Languages & Sovereign Privacy:** Native export to `.xlsx` (custom OpenXML), `.csv`, `.txt`, `.json`, `.xml`, and `.db`, `linceu-lighthouse-cli.exe` (`scan`/`metadata`), 6 built-in languages, GNU AGPLv3 open-source license, and 100% Local-First Offline execution (zero cloud, zero telemetry).
-- [GitHub Repository: Linceu_Lighthouse_cpp](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp)
+- [Project Page: Linceu Lighthouse](https://fernandoncidade.github.io/fernandoncidade/apps/linceu-lighthouse.html) *(🔒 Private Repository)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NN8Z5Z700TM)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🛡️ Project Highlight: ACL Auditor
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/ACL_Auditor_cpp">
+  <a href="https://apps.microsoft.com/detail/9NX5XZLL8WXW">
     <img src="image_perfil/acl_auditor.png" alt="ACL Auditor Logo" width="220"/>
   </a>
 </div>
@@ -700,14 +798,14 @@ Enterprise-grade Windows NTFS and SMB permission auditor and security risk analy
 - **Risk & Vulnerability Detection:** Discovers security misconfigurations, world-writable directories, orphaned SIDs, and privilege escalation vectors in Windows services (unquoted service paths, writable executables).
 - **Safe Remediation with Guaranteed Rollback:** Generates auditable PowerShell/batch scripts enforcing mandatory backups (`icacls /save`) and guaranteed restoration (`icacls /restore`).
 - **Auditable Reports:** Comprehensive snapshots and technical exports formatted in HTML and PDF.
-- [GitHub Repository: ACL_Auditor_cpp](https://github.com/fernandoncidade/ACL_Auditor_cpp)
+- [Project Page: ACL Auditor](https://fernandoncidade.github.io/fernandoncidade/apps/acl-auditor.html) *(🔒 Private Repository)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NX5XZLL8WXW)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![NTFS & SMB](https://img.shields.io/badge/Windows-NTFS%20%26%20SMB-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## ⚡ Project Highlight: Munin App
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Munin_App_cpp">
+  <a href="https://apps.microsoft.com/detail/9PP4GVHR5THC">
     <img src="image_perfil/munin.png" alt="Munin App Logo" width="220"/>
   </a>
 </div>
@@ -719,14 +817,14 @@ High-performance massive log reader and diagnostic analyzer for Windows, designe
 - **Multi-Core Parallel Search:** Partitioned search across all CPU logical cores with JIT Regex matching and instant line filtering.
 - **Live Tail & Time-Slice Histogram:** Continuous real-time log monitoring via Windows kernel notifications without polling loops, plus timestamp distribution histograms for anomaly detection.
 - **Hierarchical JSON Inspector:** Interactive syntax-highlighted tree panel for modern structured logs.
-- [GitHub Repository: Munin_App_cpp](https://github.com/fernandoncidade/Munin_App_cpp)
+- [Project Page: Munin App](https://fernandoncidade.github.io/fernandoncidade/apps/munin-app.html) *(🔒 Private Repository)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PP4GVHR5THC)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![SIMD AVX2](https://img.shields.io/badge/SIMD-AVX2%20%2F%20SSE4.2-orange) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
 ## 🦅 Project Highlight: Huginn Sentinel
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/HuginnSentinel_rs">
+  <a href="https://apps.microsoft.com/detail/9NHQTGB26LMK">
     <img src="image_perfil/huginn.png" alt="Huginn Sentinel Logo" width="220"/>
   </a>
 </div>
@@ -737,7 +835,7 @@ Native desktop platform built in **Rust 2024 (`Cargo 1.100.0`)** featuring immed
 - **Searchable History & AI-Free Intelligence:** Automatic local SQLite 3 database in WAL mode (`rusqlite 0.41.0` with decoupled background writes via `DbWriter`), indexing 58 comprehensive metadata categories before and after each change, volumetric dispersion boxplot analytics, and 17 native charts.
 - **Security, Integrity & Forensic Evidence:** Cryptographic baseline with SHA-256 hashes, deterministic risk scoring (0–100), safe file quarantine, and forensic evidence packaging (XLSX, CSV, JSON, XML, TXT, and raw SQLite).
 - **100% Local & Offline (Local-First):** Zero cloud, zero telemetry, no mandatory accounts, and no AI/LLM models — absolute privacy and data sovereignty.
-- [GitHub Repository: HuginnSentinel_rs](https://github.com/fernandoncidade/HuginnSentinel_rs)
+- [Project Page: Huginn Sentinel](https://fernandoncidade.github.io/fernandoncidade/apps/huginn.html) *(🔒 Private Repository)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9NHQTGB26LMK)
 - ![Rust 2024](https://img.shields.io/badge/Rust-2024_%7C_Cargo_1.100.0-DEA584?logo=rust) ![egui 0.37.0](https://img.shields.io/badge/egui-0.37.0-FF6F00) ![WGPU](https://img.shields.io/badge/Graphics-WGPU%20%2F%20OpenGL-red) ![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows) ![Offline](https://img.shields.io/badge/Security-100%25_Offline-success)
 
@@ -801,7 +899,7 @@ Native desktop application built in **Rust 2024 (`Cargo 1.100.0`)** featuring im
 ## 📋 Project Highlight: EisenPo
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/EisenPo_cpp">
+  <a href="https://apps.microsoft.com/detail/9MW96RN044TT">
     <img src="image_perfil/eisenpo.png" alt="EisenPo Logo" width="220"/>
   </a>
 </div>
@@ -812,14 +910,14 @@ Native desktop productivity application in **C++23 and Qt 6.12.0** (with **SQLit
 - **Export & Import Support:** Full support for Excel spreadsheets (XLSX), structured PDF files, and persistent local JSON and SQLite 3.
 - **Optional Plugins & Modules:** Dedicated Pomodoro focus module with synchronized work/break intervals and Feynman Technique integration for conceptual study and active review.
 - **Calendar & Timeline View:** Visual inspection of scheduled tasks by day, week, and month.
-- [GitHub Repository: EisenPo_cpp](https://github.com/fernandoncidade/EisenPo_cpp)
+- [Project Page: EisenPo](https://fernandoncidade.github.io/fernandoncidade/apps/eisenpo.html) *(🔒 Private Repository)*
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9MW96RN044TT)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Pomodoro](https://img.shields.io/badge/Focus-Pomodoro%20%26%20Feynman-red)
 
 ## 🌟 Project Highlight: Lúmen
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
+  <a href="https://apps.microsoft.com/detail/9N70CLLMVRPN">
     <img src="image_perfil/autismo.png" alt="Lúmen Logo" width="220"/>
   </a>
 </div>
@@ -827,21 +925,21 @@ Native desktop productivity application in **C++23 and Qt 6.12.0** (with **SQLit
 **Lúmen**  
 Native desktop application built in **C++23 and Qt 6.12.0** (with **SQLite 3** `UnifiedTaskStore`, **CMake 3.28+**, **MSVC 14.52**, and **MinGW-w64 GCC 15.1.0**) designed to assist neurodivergent students and professionals (ASD, ADHD, Dyslexia) in studying, focusing, and task management.
 - Integrates an accessible reader with neural voice support, prioritization utilities, Pomodoro timers with gentle visual cues, mind mapping, and active explanation tools (Feynman Method).
-- [GitHub Repository: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
+- 🔒 Private Repository — see the official portfolio page or Microsoft Store
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9N70CLLMVRPN)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![Accessibility](https://img.shields.io/badge/Accessibility-ASD%20%7C%20ADHD%20%7C%20Dyslexia-teal)
 
 ## 🗂️ Project Highlight: Eisenhower Organizer
 
 <div align="center">
-  <a href="https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp">
+  <a href="https://apps.microsoft.com/detail/9P289X0185C3">
     <img src="image_perfil/eisenhower.png" alt="Eisenhower Organizer Logo" width="220"/>
   </a>
 </div>
 
 **Eisenhower Organizer**  
 Lightweight and agile native **C++23 and Qt 6.12.0** task manager (**SQLite 3** `UnifiedTaskStore`, **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) based on the Eisenhower Matrix (Important/Urgent). Allows creating, categorizing, marking as completed, and importing/exporting tasks with speed and simplicity.
-- [GitHub Repository: Eisenhower_Organizer_Lumen_cpp](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp)
+- 🔒 Private Repository — see the official portfolio page or Microsoft Store
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9P289X0185C3)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt)
 
@@ -854,7 +952,7 @@ Lightweight and agile native **C++23 and Qt 6.12.0** task manager (**SQLite 3** 
 </div>
 
 **Compression Manager**  
-Native **C++23 and Qt 6.12.0** (`Core`, `Gui`, `Widgets`, `PrintSupport`; built with **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) desktop application for automated backups and file compression with **AES-256** encryption, split across **Full** (`RAR, ZIP, 7Z, TAR, WIM` via 7-Zip + WinRAR engines) and **Standart** (`ZIP, 7Z, TAR, WIM` via 7-Zip) editions.
+Native **C++23 and Qt 6.12.0** (`Core`, `Gui`, `Widgets`, `PrintSupport`; built with **CMake 3.28+ / MSVC 14.52 / MinGW-w64 GCC 15.1.0**) desktop application for automated backups and file compression with **AES-256** encryption, split across **Full** (`RAR, ZIP, 7Z, TAR, WIM` via 7-Zip + WinRAR engines) and **Standard** (`ZIP, 7Z, TAR, WIM` via 7-Zip) editions.
 - [GitHub Repository: Compression_Manager_cpp](https://github.com/fernandoncidade/Compression_Manager_cpp)
 - [Microsoft Web Store](https://apps.microsoft.com/detail/9PJMT90R953K)
 - ![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus) ![Qt 6.12.0](https://img.shields.io/badge/Qt-6.12.0-41CD52?logo=qt) ![AES-256](https://img.shields.io/badge/Encryption-AES--256-red)
@@ -899,25 +997,89 @@ Native **C++23 and Qt 6.12.0** (**CMake 3.28+**, **Ninja 1.13.2**, **MSVC 14.52*
 - [GitHub Repository: Compare_Following_Follower](https://github.com/fernandoncidade/Compare_Following_Follower)
 - ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![PySide6 6.11.1](https://img.shields.io/badge/PySide6-6.11.1-41CD52?logo=qt)
 
+## 🧠 Project Highlight: ScaffMind
+
+<div align="center">
+  <a href="https://apps.microsoft.com/detail/9NBMGG2V8KGR">
+    <img src="image_perfil/scaffmind.png" alt="ScaffMind Logo" width="180"/>
+  </a>
+</div>
+
+**ScaffMind** *(🔒 Private Repository)*  
+Neuroinclusive STEM study workbench (`v2026.12.1.0`) built in **C++23**, **Qt 6.12.0 LTS (100% native Widgets, zero QSS)**, and **SQLite 3 WAL (12 tables)** uniting 7 integrated modules (Energy-Adaptive Dashboard, Backward Fading Worked Examples, Dual Coding Studio 2D + Matrices/ABNT NBR Flowcharts, Atomic Step Solver, Interleaved Practice, Active Spaced Retrieval *Sketch-and-Explain*, and 3-Layer Technical Reader with PDF and offline SAPI/WinRT TTS), **Windows DPAPI** encryption, and **11 QtTest suites**.
+- [Project Page: ScaffMind](https://fernandoncidade.github.io/fernandoncidade/apps/scaffmind.html) *(🔒 Private Repository)*
+- [Microsoft Web Store](https://apps.microsoft.com/detail/9NBMGG2V8KGR)
+
+## 📱 Project Highlight: UnivPlan (Android — Coming Soon)
+
+<div align="center">
+  <a href="https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html">
+    <img src="image_perfil/univplan.png" alt="UnivPlan Logo" width="160"/>
+  </a>
+</div>
+
+**UnivPlan** *(🔒 Private Repository • ⏳ Not yet published on the Google Play Store — coming soon)*  
+100% offline, ad-free native Android academic planner (`v2026.12.29.0`) built in **Kotlin 2.5.0**, **Jetpack Compose**, **Material 3 + AMOLED**, and **Room/SQLite v17**, featuring **70 offline languages**, **7 widgets**, Week A/B schedules, per-course alarms, `BigDecimal` grades, local PDF/OCR import, 70-country holidays, Pomodoro, SM-2/FSRS Flashcards, Bluetooth P2P, animated QR, AES-256-GCM `.upbak` backups, and **333 unit tests across 50 suites**.
+- [Project Page: UnivPlan](https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html) *(![Coming Soon](https://img.shields.io/badge/Google_Play-Coming_Soon-01875F?logo=googleplay&logoColor=white))*
+
+## 🧮 Project Highlight: CalConv (Android — Coming Soon)
+
+<div align="center">
+  <a href="https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html">
+    <img src="image_perfil/calconv.png" alt="CalConv Logo" width="160"/>
+  </a>
+</div>
+
+**CalConv** *(🔒 Private Repository • ⏳ Not yet published on the Google Play Store — coming soon)*  
+Offline-first arbitrary-precision Android scientific calculator (`v2026.12.24.0`) built in **Kotlin 2.5.0**, **Jetpack Compose**, and **Material 3**: `BigDecimal` engine (34/42 digits), offline 118-element Periodic Table & stoichiometry lab, **9 `f(x)` scientific tools** (Linear Algebra, Analytic Geometry, Calculus, Finance, 2D/3D Grapher), **30-category / 305-unit Converter**, **60 languages**, and **214 unit tests across 33 suites**.
+- [Project Page: CalConv](https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html) *(![Coming Soon](https://img.shields.io/badge/Google_Play-Coming_Soon-01875F?logo=googleplay&logoColor=white))*
+
+## 🛠️ Project Highlight: VersionCompilerEditor
+
+**VersionCompilerEditor** (`v2026.12.27.0`) — Dual-tab desktop utility & CLI in **C++23 / Qt 6 Widgets** (MIT) for 6-language CalVer version/date synchronization with read-only `RELEASE` guards, line-by-line *Dry-Run*, portable Qt Linguist compiler (`.ts → .qm`), and 6 `Qt6::Test` suites.
+- [GitHub Repository: Version_Compiler_Editor_cpp](https://github.com/fernandoncidade/Version_Compiler_Editor_cpp) • [Project Page](https://fernandoncidade.github.io/fernandoncidade/apps/version-compiler-editor.html)
+
+## 📊 Project Highlight: EcoLZMA
+
+**EcoLZMA** (`v2026.11.22.0`) — Macroeconomic predictor in **C++23 / Qt 6.12.0** (MIT) using LZ77/LZMA sliding windows, Markov Chains, Shannon Entropy, parabolic QtCharts visualization, and BCB SGS + IMF (190+ nations) data.
+- [GitHub Repository: EcoLZMA_cpp](https://github.com/fernandoncidade/EcoLZMA_cpp) • [Project Page](https://fernandoncidade.github.io/fernandoncidade/apps/ecolzma.html)
+
+## 🗜️ Project Highlight: Sliding Window LZ77 & LZMA Visualizer
+
+**Sliding Window LZ77 & LZMA Visualizer** (`v2026.11.22.0`) — Reverse-engineering & compression visualizer in **C11 (official LZMA SDK hooks) / C++23 / Qt 6.12.0** (MIT) streaming real-time `(d, l)` match pointers and literals across 7-Zip archive formats.
+- [GitHub Repository: SlidingWindowLZ77_cpp](https://github.com/fernandoncidade/SlidingWindowLZ77_cpp) • [Project Page](https://fernandoncidade.github.io/fernandoncidade/apps/sliding-window-lz77.html)
+
+## 🎨 Project Highlight: Sloth Highlander Theme
+
+**Sloth Highlander Theme** (`v0.0.4`) — Polyglot **10-theme dark & high-contrast WCAG 2.1 AA/AAA suite** for VS Code (3 Classic Originals, 4 Modern Edition, and 3 Fusion Polyglot Edition with 26+ semantic channels, LaTeX/KaTeX math, and zero runtime dependencies).
+- [GitHub Repository: sloth-highlander-theme-1](https://github.com/fernandoncidade/sloth-highlander-theme-1) • [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fernandoncidade1.sloth-highlander-theme-1) • [Project Page](https://fernandoncidade.github.io/fernandoncidade/apps/sloth-highlander-theme.html)
+
 ## 🎯 Main Projects
 
-- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp): Native Windows desktop platform in C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3 Core for 3D finite element structural analysis (1D/2D/3D, static, modal, buckling, harmonic, spectrum, transient, and geometric nonlinear/J2) with ABNT NBR audit and CLI (`omniframe-cli.exe`).
-- [**Linceu Lighthouse**](https://github.com/fernandoncidade/Linceu_Lighthouse_cpp): Native Windows desktop platform in C++23 / Qt 6.12.0 / SQLite 3 WAL for AI-free local file intelligence, searchable history, single-pass Shannon entropy, and deterministic auditing with CLI (`linceu-lighthouse-cli.exe`).
-- [**ACL Auditor**](https://github.com/fernandoncidade/ACL_Auditor_cpp): Enterprise-grade Windows NTFS & SMB permission auditor with effective access explanation and risk detection (C++23 / Qt 6.12.0 / SQLite 3).
-- [**Munin App**](https://github.com/fernandoncidade/Munin_App_cpp): Ultra-fast massive log viewer and analyzer leveraging Win32 Memory-Mapped Files and SIMD AVX2/SSE4.2 acceleration (C++23 / Qt 6.12.0).
-- [**Huginn Sentinel**](https://github.com/fernandoncidade/HuginnSentinel_rs): Local Rust 2024 platform (Cargo 1.100.0 / egui 0.37.0 / eframe 0.37.0 / rusqlite 0.41.0 / notify 8.2.1 / crossbeam-channel 0.5.17) for real-time monitoring, intelligence, and deterministic Windows file system auditing.
-- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs): Structural engineering platform in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / WGPU / rusqlite 0.41.0) for calculating wind actions on buildings compliant with ABNT NBR 6123:2023 with 3D load diagrams.
-- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs): Geotechnical and structural engineering platform in Rust 2024 (Cargo 1.100.0 / egui 0.37.0 / Rayon 1.10.0 / rusqlite 0.41.0) for slope stability, earth pressures, foundations, and retaining walls per ABNT NBR 11682:2009, NBR 6122:2022, and NBR 6118:2023.
-- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp): High-precision C++23 / Qt 6.12.0 engineering software for rational concrete proportioning via the IPT/EPUSP Method and ABNT NBR standards.
-- [**EisenPo**](https://github.com/fernandoncidade/EisenPo_cpp): Native C++23 / Qt 6.12.0 desktop productivity app for task organization via the Eisenhower Matrix with Pomodoro and Feynman modules.
-- [**Lúmen**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Native C++23 / Qt 6.12.0 desktop platform supporting cognitive accessibility, focus, and study for neurodivergent individuals (ASD, ADHD, Dyslexia).
-- [**Eisenhower Organizer**](https://github.com/fernandoncidade/Eisenhower_Organizer_Lumen_cpp): Lightweight and agile C++23 / Qt 6.12.0 task manager built on the Eisenhower Matrix.
-- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp): Native C++23 / Qt 6.12.0 backup and file compression application (Full & Standart editions with AES-256 encryption).
-- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp): Native C++23 / Qt 6.12.0 financial and Engineering Economics calculation tool with detailed step-by-step history.
-- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook): Native C++23 / Qt 6.12.0 desktop application for cataloging local e-books and documents.
-- [**Academic Evaluations Scheduler**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas): System for managing academic assessment activities using Python 3.10+ / PySide6 6.11.0 / ReportLab 4.4.10 / Nuitka 4.0.8.
-- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower): Desktop app in Python 3.10+ / PySide6 6.11.1 / Nuitka 4.1.3 to compare followers and following on GitHub.
-- [**Electronic Ballot Program**](https://github.com/fernandoncidade/Programa_Urna_Eletronica): Electronic voting system in C++20 (CMake 3.29+), simulating an electronic ballot box with automatic tallying.
+- [**OmniFrame 3D**](https://github.com/fernandoncidade/OmniFrame3D_cpp) *(Public)*: Native desktop suite in C++23 / Qt 6.12.0 / Eigen 3.4.0 / OpenGL 3.3 Core for 3D finite element structural analysis (1D/2D/3D) with ABNT NBR audit and CLI (`omniframe-cli.exe`).
+- [**Linceu Lighthouse**](https://fernandoncidade.github.io/fernandoncidade/apps/linceu-lighthouse.html) *(🔒 Private)*: Native Windows desktop platform in C++23 / Qt 6.12.0 / SQLite 3 WAL for AI-free local file intelligence, Shannon entropy, and FIM auditing.
+- [**ACL Auditor**](https://fernandoncidade.github.io/fernandoncidade/apps/acl-auditor.html) *(🔒 Private)*: Enterprise-grade NTFS & SMB permission auditor with effective access analysis and risk scoring (C++23 / Qt 6.12.0 / SQLite 3).
+- [**Munin App**](https://fernandoncidade.github.io/fernandoncidade/apps/munin-app.html) *(🔒 Private)*: Massive log viewer with Win32 Memory-Mapped Files and SIMD AVX2/SSE4.2 acceleration (C++23 / Qt 6.12.0).
+- [**Huginn Sentinel**](https://fernandoncidade.github.io/fernandoncidade/apps/huginn.html) *(🔒 Private)*: Local Rust 2024 / egui 0.37.0 / rusqlite 0.41.0 platform for real-time monitoring and deterministic file system auditing.
+- [**ScaffMind**](https://fernandoncidade.github.io/fernandoncidade/apps/scaffmind.html) *(🔒 Private)*: Neuroinclusive 7-module STEM study workbench (C++23 / Qt 6.12.0 Zero QSS / DPAPI).
+- [**Eolo Platform**](https://github.com/fernandoncidade/EoloPlatform_rs) *(Public)*: Wind loads on buildings (ABNT NBR 6123:2023) in Rust 2024 / egui 0.37.0 / WGPU with 3D load diagrams.
+- [**GeoEstabil**](https://github.com/fernandoncidade/GeoEstabil_rs) *(Public)*: Slope stability, earth pressures, foundations, and retaining walls in Rust 2024 / egui 0.37.0 / Rayon 1.10.0.
+- [**Concrete Mix Designer**](https://github.com/fernandoncidade/Concrete_Mix_Designer_cpp) *(Public)*: Rational concrete proportioning via IPT/EPUSP and ABNT NBR standards (C++23 / Qt 6.12.0).
+- [**EisenPo**](https://fernandoncidade.github.io/fernandoncidade/apps/eisenpo.html) *(🔒 Private)*: Eisenhower Matrix with Pomodoro, Feynman, Agenda & 4D BIM Gantt (C++23 / Qt 6.12.0).
+- [**Lúmen**](https://fernandoncidade.github.io/fernandoncidade/apps/lumen.html) *(🔒 Private)*: Cognitive accessibility for neurodivergent users (ASD, ADHD, Dyslexia) & 4D BIM Gantt (C++23 / Qt 6.12.0).
+- [**Eisenhower Organizer**](https://fernandoncidade.github.io/fernandoncidade/apps/eisenhower-organizer.html) *(🔒 Private)*: Lightweight Eisenhower Matrix task manager (C++23 / Qt 6.12.0).
+- [**Compression Manager**](https://github.com/fernandoncidade/Compression_Manager_cpp) *(Public)*: Backup and file compression manager (Full & Standard editions with AES-256, C++23 / Qt 6.12.0).
+- [**Economia APP**](https://github.com/fernandoncidade/Economia_APP_cpp) *(Public)*: Engineering Economics & financial calculations with step-by-step history (C++23 / Qt 6.12.0).
+- [**Academic Evaluation Schedule**](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas_cpp) *(Public)*: Chronological exam and assignment manager with dual SQLite & PDF export (C++23 / Qt 6.12.0; legacy Python archived at [Agenda_Avaliacoes_Academicas](https://github.com/fernandoncidade/Agenda_Avaliacoes_Academicas)).
+- [**Launcher EBook**](https://github.com/fernandoncidade/Launcher_EBook) *(Public)*: Local e-book and document cataloging app (C++23 / Qt 6.12.0).
+- [**VersionCompilerEditor**](https://github.com/fernandoncidade/Version_Compiler_Editor_cpp) *(Public)*: 6-language CalVer updater & Qt Linguist `.ts → .qm` compiler (C++23 / Qt 6).
+- [**EcoLZMA**](https://github.com/fernandoncidade/EcoLZMA_cpp) *(Public)*: Macroeconomic predictor via LZ77/LZMA, Markov Chains & Shannon Entropy (C++23 / Qt 6.12.0).
+- [**Sliding Window LZ77 & LZMA Visualizer**](https://github.com/fernandoncidade/SlidingWindowLZ77_cpp) *(Public)*: Real-time compression visualizer hooking the official LZMA SDK (C11 / C++23 / Qt 6.12.0).
+- [**Sloth Highlander Theme**](https://github.com/fernandoncidade/sloth-highlander-theme-1) *(Public)*: 10 dark WCAG 2.1 AA/AAA VS Code themes on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fernandoncidade1.sloth-highlander-theme-1).
+- [**Compare - Following and Follower**](https://github.com/fernandoncidade/Compare_Following_Follower) *(Public)*: Visual GitHub follower/following audit tool (Python 3.10+ / PySide6 6.11.1).
+- [**UnivPlan**](https://fernandoncidade.github.io/fernandoncidade/apps/univplan.html) *(🔒 Private • Android • ⏳ Coming Soon on Google Play Store)*: 100% offline academic planner with 70 languages & 7 widgets (Kotlin 2.5.0 / Jetpack Compose / Room v17).
+- [**CalConv**](https://fernandoncidade.github.io/fernandoncidade/apps/calconv.html) *(🔒 Private • Android • ⏳ Coming Soon on Google Play Store)*: BigDecimal scientific calculator (34/42 digits), 118-element Periodic Table, 9 `f(x)` tools & 305 units (Kotlin 2.5.0 / Jetpack Compose).
+- [**Electronic Ballot Program**](https://github.com/fernandoncidade/Programa_Urna_Eletronica) *(Public)*: Electronic voting simulator in C++20.
 
 ## 📊 Data Analysis Dashboards
 - [Taipy Management Dashboard](https://github.com/fernandoncidade/Dashboard_Taipy) *(Python 3.10+ / Taipy 4.0.2 / Pandas 2.3.3 / Polars 1.34.0 / NumPy 2.3.4)*

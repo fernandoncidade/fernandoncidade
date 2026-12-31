@@ -53,7 +53,7 @@
   }
 
   function toggleTheme() {
-    const currentTheme = localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+    const currentTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
     localStorage.setItem(THEME_KEY, nextTheme);
     applyTheme(nextTheme);
@@ -107,8 +107,36 @@
       en: 'Compare Following & Follower • GitHub Network Audit in Python 3.10+ & PySide6 6.11.1'
     },
     'agenda-avaliacoes-academicas.html': {
-      pt: 'Agenda Avaliações Acadêmicas • Gestão de Provas, Médias e Semestre em Python 3.10+ e PySide6 6.11.0',
-      en: 'Academic Evaluations Scheduler • Semester Exams & Grades Manager in Python 3.10+ & PySide6 6.11.0'
+      pt: 'Agenda de Avaliações Acadêmicas • Gestão Cronológica de Provas e Trabalhos em C++23 e Qt 6.12.0',
+      en: 'Academic Evaluation Schedule • Chronological Exam & Assignment Manager in C++23 & Qt 6.12.0'
+    },
+    'scaffmind.html': {
+      pt: 'ScaffMind • Ambiente Neuroinclusivo de Estudos STEM em C++23, Qt 6.12.0 & SQLite 3',
+      en: 'ScaffMind • Neuroinclusive STEM Study Workbench in C++23, Qt 6.12.0 & SQLite 3'
+    },
+    'univplan.html': {
+      pt: 'UnivPlan (Android • Em Breve) • Planejador Acadêmico 100% Offline em Kotlin 2.5.0 & Jetpack Compose',
+      en: 'UnivPlan (Android • Coming Soon) • 100% Offline Academic Planner in Kotlin 2.5.0 & Jetpack Compose'
+    },
+    'calconv.html': {
+      pt: 'CalConv (Android • Em Breve) • Calculadora Científica BigDecimal, Tabela Periódica & Conversor em Kotlin 2.5.0',
+      en: 'CalConv (Android • Coming Soon) • BigDecimal Scientific Calculator, Periodic Table & Converter in Kotlin 2.5.0'
+    },
+    'version-compiler-editor.html': {
+      pt: 'VersionCompilerEditor • Atualizador CalVer em 6 Idiomas & Compilador Qt Linguist (.ts → .qm) em C++23',
+      en: 'VersionCompilerEditor • 6-Language CalVer Updater & Qt Linguist Compiler (.ts → .qm) in C++23'
+    },
+    'ecolzma.html': {
+      pt: 'EcoLZMA • Preditor Macroeconômico via LZ77/LZMA, Cadeias de Markov & Entropia de Shannon em C++23',
+      en: 'EcoLZMA • Macroeconomic Predictor via LZ77/LZMA, Markov Chains & Shannon Entropy in C++23'
+    },
+    'sliding-window-lz77.html': {
+      pt: 'Sliding Window LZ77 & LZMA Visualizer • Engenharia Reversa & Visualização de Compressão em C11 / C++23',
+      en: 'Sliding Window LZ77 & LZMA Visualizer • Reverse Engineering & Compression Visualizer in C11 / C++23'
+    },
+    'sloth-highlander-theme.html': {
+      pt: 'Sloth Highlander Theme • Suíte de 10 Temas WCAG 2.1 AA/AAA para VS Code',
+      en: 'Sloth Highlander Theme • 10-Theme WCAG 2.1 AA/AAA Suite for VS Code'
     },
     'huginn.html': {
       pt: 'Huginn Sentinel • Monitoramento do Sistema de Arquivos, Histórico e Auditoria em Rust 2024 e egui 0.37',
@@ -146,7 +174,7 @@
     }
 
     // Atualiza botão de tema com texto do novo idioma
-    const currentTheme = localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+    const currentTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     applyTheme(currentTheme);
 
     // Sincroniza textos do modal de contato direto quando presente
@@ -183,15 +211,35 @@
     });
   }
 
+  function injectTopbarSiteNav() {
+    const inner = document.querySelector('.app-topbar-inner');
+    if (!inner || inner.querySelector('.topbar-site-nav')) return;
+    const nav = document.createElement('nav');
+    nav.className = 'topbar-site-nav';
+    nav.setAttribute('aria-label', 'Navegação do site');
+    nav.innerHTML = `
+      <a href="../index.html"><span class="lang-pt">Início</span><span class="lang-en">Home</span></a>
+      <a href="../projects.html" class="active"><span class="lang-pt">Projetos</span><span class="lang-en">Projects</span></a>
+      <a href="../repositories.html"><span class="lang-pt">Repositórios</span><span class="lang-en">Repositories</span></a>
+      <a href="../skills.html"><span class="lang-pt">Habilidades</span><span class="lang-en">Skills</span></a>
+      <a href="../about.html"><span class="lang-pt">Sobre</span><span class="lang-en">About</span></a>
+    `;
+    const actions = inner.querySelector('.topbar-actions');
+    if (actions) inner.insertBefore(nav, actions);
+    else inner.appendChild(nav);
+  }
+
   // 5. Inicialização
   document.addEventListener('DOMContentLoaded', () => {
     // Carrega idioma salvo ou detecta do sistema
     const savedLang = localStorage.getItem(LANG_KEY) || 'ptbr';
     applyLanguage(savedLang);
 
-    // Carrega tema salvo
-    const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+    // Carrega tema salvo (padrão: escuro para harmonia com o site principal)
+    const savedTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     applyTheme(savedTheme);
+
+    injectTopbarSiteNav();
 
     // Botões
     const themeBtn = document.getElementById('btn-theme-toggle');
@@ -214,7 +262,7 @@
   window.addEventListener('pageshow', () => {
     const savedLang = localStorage.getItem(LANG_KEY) || 'ptbr';
     applyLanguage(savedLang);
-    const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+    const savedTheme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
     applyTheme(savedTheme);
   });
 
@@ -252,7 +300,7 @@
     document.body.appendChild(lb);
 
     // Inicializa tema no lightbox
-    const isDark = document.body.classList.contains('dark') || (localStorage.getItem(THEME_KEY) === 'dark');
+    const isDark = document.body.classList.contains('dark') || (localStorage.getItem(THEME_KEY) !== 'light');
     lb.classList.toggle('dark', isDark);
 
     const closeBtn = lb.querySelector('.carousel-lightbox-close');
@@ -523,32 +571,32 @@
       heading: 'Habilidades & Engenharia de Software do Autor',
       intro: 'Competências técnicas construídas de forma 100% autodidata e movidas por intensa curiosidade científica, paralelamente à minha graduação no Bacharelado em Engenharia Civil pela UFPR. Clique no título de qualquer habilidade abaixo para abrir sua tela exclusiva com a descrição completa de arquitetura, design de código, estruturas de dados, algoritmos e boas práticas:',
       items: [
-        { slug: 'linguagens-compiladores', icon: '💻', category: 'Linguagens de Programação, Compiladores & Padrões', text: 'Domínio autodidata de C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (Edições 2021/2024, Cargo 1.100.0 — ownership, lifetimes, traits e binários CLI/GUI), C (C99/C11), Python (3.10+ — Type Hints, PEP 8) e Tecnologias Web (HTML5, CSS3, JS ES6+) com toolchains MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0 e CMake 3.28+.' },
+        { slug: 'linguagens-compiladores', icon: '💻', category: 'Linguagens de Programação, Compiladores & Padrões', text: 'Domínio autodidata de C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (Edições 2021/2024, Cargo 1.100.0), Kotlin 2.5.0 (Android SDK, Jetpack Compose, Material 3), C (C99/C11), Python (3.10+ — Type Hints, PEP 8) e Tecnologias Web/Node.js 22+ (HTML5, CSS3, JS ES6+) com toolchains MSVC 14.52, Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, Gradle e CMake 3.28+.' },
         { slug: 'arquitetura-software', icon: '🏛️', category: 'Arquitetura de Software & Padrões de Projeto', text: 'Arquitetura Limpa e em Camadas (Apresentação, Domínio e Persistência), Orientação a Eventos (Signals & Slots), Modelo de Atores e Produtor-Consumidor (DbWriter), Model-View-Delegate, janelas não-modais (Modeless Dialogs), sistemas modulares, I18N bilíngue em tempo real e arquitetura 100% Local-First / Zero-Trust Offline.' },
-        { slug: 'design-codigo-boas-praticas', icon: '🧩', category: 'Design de Código, Lógica Computacional & Boas Práticas', text: 'Aplicação rigorosa de SOLID, Clean Code, DRY, KISS e YAGNI, gestão determinística de recursos via RAII e smart pointers, semântica Move e Zero-Copy, Fearless Concurrency sem data races, contratos defensivos, persistência transacional atômica contra quedas de energia (ReplaceFileW / ACID) e 13 apps na Microsoft Store.' },
+        { slug: 'design-codigo-boas-praticas', icon: '🧩', category: 'Design de Código, Lógica Computacional & Boas Práticas', text: 'Aplicação rigorosa de SOLID, Clean Code, DRY, KISS e YAGNI, gestão determinística de recursos via RAII e smart pointers, semântica Move e Zero-Copy, Fearless Concurrency sem data races, contratos defensivos, persistência transacional atômica contra quedas de energia (ReplaceFileW / ACID) e 14 apps na Microsoft Store + 2 apps Android (em breve).' },
         { slug: 'estruturas-dados-algoritmos', icon: '🧮', category: 'Estruturas de Dados, Algoritmos & Complexidade', text: 'Ring Buffers e canais lock-free MPMC, Hash Sets/Maps com busca O(1), árvores DOM/SAX/NTFS, grafos dirigidos por forças físicas, compressão LZ77 e LZMA, autômatos Regex JIT (PCRE2), solvers esparsos via Eigen (Cholesky LDLT/SparseLU), polinômios de Hermite, métodos numéricos (Newton-Raphson/Brent-Dekker) e Thread Pools Work-Stealing (Rayon).' },
         { slug: 'engenharia-computacao-baixo-nivel', icon: '⚡', category: 'Engenharia de Computação, Baixo Nível, SIMD & Paralelismo', text: 'Programação próxima ao hardware x86-64, Memory-Mapped Files (CreateFileMappingW / MapViewOfFile) para abertura instantânea de múltiplos gigabytes com RAM constante, vetorização SIMD de 256/128 bits (AVX2, SSE4.2 > 3,0 GB/s), I/O assíncrono de kernel sub-milissegundo, ponto flutuante IEEE 754 e integração Win32 API.' },
-        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'Engenharia de Interfaces Gráficas (GUI), GPU & UX', text: 'Desenvolvimento desktop nativo com Qt 6.12.0 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS e Windows 11 Mica), interfaces reativas em modo imediato em Rust com egui 0.37 / eframe 0.37, renderização 2D/3D acelerada por GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DirectX 12 e Vulkan a 60 FPS), PySide6 6.11 / PyQt6 / Tkinter e suporte HiDPI/4K.' },
+        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'Engenharia de Interfaces Gráficas (GUI), GPU & UX', text: 'Desenvolvimento desktop nativo com Qt 6.12.0 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS e QPalette nativo), Rust egui 0.37 / eframe 0.37, mobile Android em Jetpack Compose / Material 3 / AMOLED, temas WCAG 2.1 AA/AAA para VS Code, renderização 2D/3D GPU (OpenGL 3.3 Core com SSAA/MSAA/SDF, WGPU, DirectX 12 e Vulkan a 60 FPS), PySide6 6.11 e HiDPI/4K.' },
         { slug: 'ciberseguranca-auditoria-forense', icon: '🛡️', category: 'Cibersegurança, Auditoria Forense, Criptografia & FIM', text: 'Monitoramento de integridade em tempo real (FIM) com correlação semântica no kernel, análise binária de descritores NTFS/SMB (DACL, SACL, SIDs), simulação do Security Reference Monitor para Acesso Efetivo, detecção de escalonamento de privilégios, remediação com rollback icacls, SHA-256, AES-256-CBC/GCM e LGPD/GDPR/ISO 27001.' },
         { slug: 'engenharia-civil-computacional', icon: '🏗️', category: 'Engenharia Civil, Estrutural & Geotécnica Computacional', text: 'Modelagem matemática e verificação normativa ABNT NBR: análise estrutural 3D por Elementos Finitos (OmniFrame 3D — 1D/2D/3D, NBR 8800/6118/6120/7480), ação de ventos (NBR 6123), estabilidade de taludes e fundações (Bishop, Fellenius, Janbu, Rankine, Coulomb, Hansen/Meyerhof — NBR 11682/6122), muros em concreto armado (NBR 6118) e dosagem IPT/EPUSP (NBR 12655).' },
-        { slug: 'engenharia-economica-ciencia-dados', icon: '📊', category: 'Engenharia Econômica, Finanças, Ciência de Dados & BDs', text: 'Modelagem financeira com arredondamento ABNT, amortização (SAC, Price, SAM, Bullet), viabilidade econômica (VPL, TIR, MTIR, VAUE, Payback), bancos embarcados SQLite3 em modo WAL concorrente, ciência de dados e BI em Python (Taipy, Streamlit, Plotly, Pandas, SciPy), Curva ABC/Pareto e relatórios PDF A4 300 DPI, XLSX e SVG.' },
-        { slug: 'acessibilidade-cognitiva-produtividade', icon: '♿', category: 'Acessibilidade Cognitiva (A11y) & Produtividade Científica', text: 'Engenharia centrada em ergonomia cognitiva e neurodiversidade (TEA, TDAH e Dislexia) padrão W3C WCAG 2.1 AAA, síntese de voz neural offline (QTextToSpeech / SAPI5), navegação integral por teclado e leitores de tela (NVDA/MSAA), bibliotecas digitais (PDF/EPUB/MOBI) e metodologias Eisenhower, Pomodoro e Técnica Feynman.' }
+        { slug: 'engenharia-economica-ciencia-dados', icon: '📊', category: 'Engenharia Econômica, Finanças, Ciência de Dados & BDs', text: 'Modelagem financeira com precisão contábil e BigDecimal (34/42 dígitos), amortização (SAC, Price, SAM, Bullet), viabilidade econômica (VPL, TIR, MTIR, VAUE, Payback), Cadeias de Markov e Entropia de Shannon, SQLite3 WAL / Room/SQLite, ciência de dados em Python (Taipy, Streamlit, Plotly, Pandas, SciPy), Curva ABC/Pareto e relatórios PDF A4 300 DPI, XLSX e SVG.' },
+        { slug: 'acessibilidade-cognitiva-produtividade', icon: '♿', category: 'Acessibilidade Cognitiva (A11y) & Produtividade Científica', text: 'Engenharia centrada em ergonomia cognitiva e neurodiversidade (TEA, TDAH e Dislexia) padrão W3C WCAG 2.1 AAA: ScaffMind (7 módulos STEM com Backward Fading), Lúmen, UnivPlan (70 idiomas), síntese de voz neural offline (SAPI5/WinRT), bibliotecas digitais e metodologias Eisenhower, Pomodoro, Feynman, SM-2/FSRS e Gantt BIM 4D.' }
       ]
     },
     en: {
       heading: 'Author\'s Skills & Software Engineering',
       intro: 'Technical competencies built through 100% self-taught study and driven by intense scientific curiosity, alongside my undergraduate studies in the Bachelor of Civil Engineering at UFPR. Click on any skill title below to open its dedicated screen with the complete description of architecture, code design, data structures, algorithms, and best practices:',
       items: [
-        { slug: 'linguagens-compiladores', icon: '💻', category: 'Programming Languages, Compilers & Standards', text: 'Self-taught mastery of C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (2021/2024 Editions, Cargo 1.100.0 — ownership, lifetimes, traits, and native CLI/GUI binaries), C (C99/C11), Python (3.10+ — Type Hints, PEP 8), and Web Technologies (HTML5, CSS3, ES6+ JS) with MSVC 14.52 (VS 2026/2022), Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, and CMake 3.28+ toolchains.' },
+        { slug: 'linguagens-compiladores', icon: '💻', category: 'Programming Languages, Compilers & Standards', text: 'Self-taught mastery of C++ (C++17/C++20/C++23 — STL, templates, concepts, std::span), Rust (2021/2024 Editions, Cargo 1.100.0), Kotlin 2.5.0 (Android SDK, Jetpack Compose, Material 3), C (C99/C11), Python (3.10+ — Type Hints, PEP 8), and Web/Node.js 22+ (HTML5, CSS3, ES6+ JS) with MSVC 14.52, Clang/LLVM, MinGW-w64 GCC 15.1.0, Cargo 1.100.0, Gradle, and CMake 3.28+ toolchains.' },
         { slug: 'arquitetura-software', icon: '🏛️', category: 'Software Architecture & Design Patterns', text: 'Clean and Layered Architecture (Presentation, Domain, and Persistence), Event-Driven Design (Signals & Slots), Actor and Producer-Consumer Models (DbWriter), Model-View-Delegate, modeless window management (Modeless Dialogs), modular plugin systems, real-time bilingual I18N, and 100% Local-First / Zero-Trust Offline architecture.' },
-        { slug: 'design-codigo-boas-praticas', icon: '🧩', category: 'Code Design, Computational Logic & Best Practices', text: 'Strict application of SOLID, Clean Code, DRY, KISS, and YAGNI, deterministic resource management via RAII and smart pointers, Move Semantics and Zero-Copy processing, data-race-free Fearless Concurrency, defensive contracts, power-safe atomic transactional persistence (ReplaceFileW / ACID), and 13 Microsoft Store apps.' },
+        { slug: 'design-codigo-boas-praticas', icon: '🧩', category: 'Code Design, Computational Logic & Best Practices', text: 'Strict application of SOLID, Clean Code, DRY, KISS, and YAGNI, deterministic resource management via RAII and smart pointers, Move Semantics and Zero-Copy processing, data-race-free Fearless Concurrency, defensive contracts, power-safe atomic transactional persistence (ReplaceFileW / ACID), and 14 Microsoft Store apps + 2 Android apps (coming soon).' },
         { slug: 'estruturas-dados-algoritmos', icon: '🧮', category: 'Data Structures, Algorithms & Complexity', text: 'Circular Ring Buffers and lock-free MPMC channels, Hash Sets/Maps with O(1) lookup, DOM/SAX/NTFS hierarchical trees, force-directed spatial graphs, LZ77 and LZMA lossless compression, JIT-compiled Regex automata (PCRE2), sparse FEA solvers via Eigen (Cholesky LDLT/SparseLU), cubic Hermite polynomials, numerical solvers (Newton-Raphson/Brent-Dekker), and Work-Stealing thread pools.' },
         { slug: 'engenharia-computacao-baixo-nivel', icon: '⚡', category: 'Computer Engineering, Low-Level Systems, SIMD & Parallelism', text: 'Hardware-close x86-64 systems programming, Memory-Mapped Files (CreateFileMappingW / MapViewOfFile) for instant multi-gigabyte opening with constant RAM, 256/128-bit SIMD CPU vectorization (AVX2, SSE4.2 > 3.0 GB/s), sub-millisecond asynchronous kernel I/O, IEEE 754 floating-point math, and native Win32 API integration.' },
-        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'GUI Engineering, GPU Rendering & User Experience', text: 'Native desktop development with Qt 6.12.0 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS, and Windows 11 Mica), immediate-mode reactive UIs in Rust with egui 0.37 / eframe 0.37, hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DirectX 12, and Vulkan at 60 FPS), PySide6 6.11 / PyQt6 / Tkinter, and crisp HiDPI/4K scaling.' },
+        { slug: 'interfaces-graficas-gpu', icon: '🎨', category: 'GUI Engineering, GPU Rendering & User Experience', text: 'Native desktop development with Qt 6.12.0 (Widgets, Charts, QGraphicsView, QPainter, QPdfWriter, QSS, and native QPalette), Rust egui 0.37 / eframe 0.37, Android mobile UIs with Jetpack Compose / Material 3 / AMOLED, WCAG 2.1 AA/AAA VS Code themes, hardware-accelerated 2D/3D GPU rendering (OpenGL 3.3 Core with SSAA/MSAA/SDF, WGPU, DirectX 12, and Vulkan at 60 FPS), PySide6 6.11, and crisp HiDPI/4K scaling.' },
         { slug: 'ciberseguranca-auditoria-forense', icon: '🛡️', category: 'Cybersecurity, Forensic Auditing, Cryptography & FIM', text: 'Real-time File Integrity Monitoring (FIM) with deterministic kernel correlation, binary analysis of NTFS/SMB security descriptors (DACL, SACL, SIDs), Security Reference Monitor emulation for Effective Access, privilege escalation detection, safe icacls rollback remediation, SHA-256, AES-256-CBC/GCM, and GDPR/LGPD/ISO 27001 compliance.' },
         { slug: 'engenharia-civil-computacional', icon: '🏗️', category: 'Computational Civil, Structural & Geotechnical Engineering', text: 'Analytical mathematical modeling and automated ABNT NBR compliance: 3D Finite Element structural analysis (OmniFrame 3D — 1D/2D/3D, NBR 8800/6118/6120/7480), wind actions (NBR 6123), slope stability and foundations (Bishop, Fellenius, Janbu, Rankine, Coulomb, Hansen/Meyerhof — NBR 11682/6122), retaining walls (NBR 6118), and IPT/EPUSP mix design (NBR 12655).' },
-        { slug: 'engenharia-economica-ciencia-dados', icon: '📊', category: 'Engineering Economics, Finance, Data Science & Databases', text: 'Accounting-precision financial modeling with ABNT rounding, loan amortization (SAC, Price, SAM, Bullet), economic feasibility (NPV, IRR, MIRR, EUAW, Payback), embedded concurrent WAL SQLite3 databases, Python data science and BI (Taipy, Streamlit, Plotly, Pandas, SciPy), ABC/Pareto analytics, and 300 DPI A4 PDF, XLSX, and SVG reports.' },
-        { slug: 'acessibilidade-cognitiva-produtividade', icon: '♿', category: 'Cognitive Accessibility (A11y) & Productivity Methodologies', text: 'Software engineering centered on cognitive ergonomics and neurodiversity (ASD, ADHD, and Dyslexia) under W3C WCAG 2.1 AAA, offline neural speech synthesis (QTextToSpeech / SAPI5), full keyboard navigation and screen reader integration (NVDA/MSAA), digital library cataloging (PDF/EPUB/MOBI), and Eisenhower, Pomodoro, and Feynman methodologies.' }
+        { slug: 'engenharia-economica-ciencia-dados', icon: '📊', category: 'Engineering Economics, Finance, Data Science & Databases', text: 'Accounting-precision financial modeling and arbitrary-precision BigDecimal (34/42 digits), loan amortization (SAC, Price, SAM, Bullet), economic feasibility (NPV, IRR, MIRR, EUAW, Payback), Markov Chains and Shannon Entropy, concurrent WAL SQLite3 / Room/SQLite, Python data science and BI (Taipy, Streamlit, Plotly, Pandas, SciPy), ABC/Pareto analytics, and 300 DPI A4 PDF, XLSX, and SVG reports.' },
+        { slug: 'acessibilidade-cognitiva-produtividade', icon: '♿', category: 'Cognitive Accessibility (A11y) & Productivity Methodologies', text: 'Software engineering centered on cognitive ergonomics and neurodiversity (ASD, ADHD, and Dyslexia) under W3C WCAG 2.1 AAA: ScaffMind (7 STEM modules with Backward Fading), Lúmen, UnivPlan (70 languages), offline neural speech synthesis (SAPI5/WinRT), digital library cataloging, and Eisenhower, Pomodoro, Feynman, SM-2/FSRS, and 4D BIM Gantt methodologies.' }
       ]
     }
   };
@@ -581,25 +629,29 @@
 
   const REPO_APP_LIST = [
     { id: 'OmniFrame3D_cpp', name: 'OmniFrame 3D', repo: 'OmniFrame3D_cpp', hasDiscussion: true },
-    { id: 'Linceu_Lighthouse_cpp', name: 'Linceu Lighthouse', repo: 'Linceu_Lighthouse_cpp', hasDiscussion: true },
-    { id: 'ACL_Auditor_cpp', name: 'ACL Auditor', repo: 'ACL_Auditor_cpp', hasDiscussion: true },
-    { id: 'Munin_App_cpp', name: 'Munin App', repo: 'Munin_App_cpp', hasDiscussion: true },
-    { id: 'HuginnSentinel_rs', name: 'Huginn Sentinel', repo: 'HuginnSentinel_rs', hasDiscussion: true },
+    { id: 'Linceu_Lighthouse_cpp', name: 'Linceu Lighthouse', repo: 'Linceu_Lighthouse_cpp', hasDiscussion: false },
+    { id: 'ACL_Auditor_cpp', name: 'ACL Auditor', repo: 'ACL_Auditor_cpp', hasDiscussion: false },
+    { id: 'Munin_App_cpp', name: 'Munin App', repo: 'Munin_App_cpp', hasDiscussion: false },
+    { id: 'HuginnSentinel_rs', name: 'Huginn Sentinel', repo: 'HuginnSentinel_rs', hasDiscussion: false },
+    { id: 'ScaffMind_cpp', name: 'ScaffMind', repo: 'ScaffMind_cpp', hasDiscussion: false },
     { id: 'EoloPlatform_rs', name: 'Eolo Platform', repo: 'EoloPlatform_rs', hasDiscussion: true },
     { id: 'GeoEstabil_rs', name: 'GeoEstabil', repo: 'GeoEstabil_rs', hasDiscussion: true },
     { id: 'Concrete_Mix_Designer_cpp', name: 'Concrete Mix Designer', repo: 'Concrete_Mix_Designer_cpp', hasDiscussion: true },
-    { id: 'Compression_Manager_cpp', name: 'COMPRESSION MANAGER', repo: 'Compression_Manager_cpp', hasDiscussion: true },
+    { id: 'Compression_Manager_cpp', name: 'COMPRESSION MANAGER', repo: 'Compression_Manager_cpp', hasDiscussion: false },
     { id: 'Economia_APP_cpp', name: 'Economia APP', repo: 'Economia_APP_cpp', hasDiscussion: true },
-    { id: 'EisenPo_cpp', name: 'EisenPo', repo: 'EisenPo_cpp', hasDiscussion: true },
-    { id: 'EISENHOWER_ORGANIZER', name: 'EISENHOWER ORGANIZER', repo: 'Eisenhower_Organizer_Lumen_cpp', hasDiscussion: true },
-    { id: 'Lumen', name: 'Lúmen', repo: 'Eisenhower_Organizer_Lumen_cpp', hasDiscussion: true },
+    { id: 'EisenPo_cpp', name: 'EisenPo', repo: 'EisenPo_cpp', hasDiscussion: false },
+    { id: 'EISENHOWER_ORGANIZER', name: 'EISENHOWER ORGANIZER', repo: 'Eisenhower_Organizer_Lumen_cpp', hasDiscussion: false },
+    { id: 'Lumen', name: 'Lúmen', repo: 'Eisenhower_Organizer_Lumen_cpp', hasDiscussion: false },
+    { id: 'Agenda_Avaliacoes_Academicas_cpp', name: 'Agenda de Avaliações Acadêmicas', name_en: 'Academic Evaluation Schedule', repo: 'Agenda_Avaliacoes_Academicas_cpp', hasDiscussion: true },
     { id: 'Launcher_EBook', name: 'Launcher EBook', repo: 'Launcher_EBook', hasDiscussion: true },
-    { id: 'Agenda_Avaliacoes_Academicas', name: 'Agenda Avaliações Acadêmicas', name_en: 'Academic Evaluations Scheduler', repo: 'Agenda_Avaliacoes_Academicas', hasDiscussion: true },
-    { id: 'Compare_Following_Follower', name: 'Compare - Following and Follower', repo: 'Compare_Following_Follower', hasDiscussion: true },
-    { id: 'Programa_Urna_Eletronica', name: 'Programa Urna Eletrônica', name_en: 'Electronic Voting Machine Program', repo: 'Programa_Urna_Eletronica', hasDiscussion: true },
-    { id: 'SlidingWindowLZ77_cpp', name: 'SlidingWindowLZ77_cpp', repo: 'SlidingWindowLZ77_cpp', hasDiscussion: true },
-    { id: 'EcoLZMA_cpp', name: 'EcoLZMA_cpp', repo: 'EcoLZMA_cpp', hasDiscussion: true },
-    { id: 'sloth-highlander-theme-1', name: 'sloth-highlander-theme-1', repo: 'sloth-highlander-theme-1', hasDiscussion: true },
+    { id: 'Version_Compiler_Editor_cpp', name: 'VersionCompilerEditor', repo: 'Version_Compiler_Editor_cpp', hasDiscussion: true },
+    { id: 'EcoLZMA_cpp', name: 'EcoLZMA', repo: 'EcoLZMA_cpp', hasDiscussion: true },
+    { id: 'SlidingWindowLZ77_cpp', name: 'Sliding Window LZ77 & LZMA Visualizer', repo: 'SlidingWindowLZ77_cpp', hasDiscussion: true },
+    { id: 'sloth-highlander-theme-1', name: 'Sloth Highlander Theme', repo: 'sloth-highlander-theme-1', hasDiscussion: true },
+    { id: 'Compare_Following_Follower', name: 'Compare - Following and Follower', repo: 'Compare_Following_Follower', hasDiscussion: false },
+    { id: 'UnivPlan_kts', name: 'UnivPlan — Android (Em breve)', name_en: 'UnivPlan — Android (Coming Soon)', repo: 'UnivPlan_kts', hasDiscussion: false },
+    { id: 'CalConv_kts', name: 'CalConv — Android (Em breve)', name_en: 'CalConv — Android (Coming Soon)', repo: 'CalConv_kts', hasDiscussion: false },
+    { id: 'Programa_Urna_Eletronica', name: 'Programa Urna Eletrônica', name_en: 'Electronic Voting Machine Program', repo: 'Programa_Urna_Eletronica', hasDiscussion: false },
     { id: 'Geral', name: 'Outro Repositório / Geral', name_en: 'Other Repository / General', repo: '', hasDiscussion: false }
   ];
 
@@ -609,6 +661,7 @@
     'acl-auditor.html': 'ACL_Auditor_cpp',
     'munin-app.html': 'Munin_App_cpp',
     'huginn.html': 'HuginnSentinel_rs',
+    'scaffmind.html': 'ScaffMind_cpp',
     'eolo-platform.html': 'EoloPlatform_rs',
     'geoestabil.html': 'GeoEstabil_rs',
     'concrete_mix_design.html': 'Concrete_Mix_Designer_cpp',
@@ -617,9 +670,15 @@
     'eisenpo.html': 'EisenPo_cpp',
     'eisenhower-organizer.html': 'EISENHOWER_ORGANIZER',
     'lumen.html': 'Lumen',
+    'agenda-avaliacoes-academicas.html': 'Agenda_Avaliacoes_Academicas_cpp',
     'launcher-ebook.html': 'Launcher_EBook',
-    'agenda-avaliacoes-academicas.html': 'Agenda_Avaliacoes_Academicas',
-    'compare-following-follower.html': 'Compare_Following_Follower'
+    'version-compiler-editor.html': 'Version_Compiler_Editor_cpp',
+    'ecolzma.html': 'EcoLZMA_cpp',
+    'sliding-window-lz77.html': 'SlidingWindowLZ77_cpp',
+    'sloth-highlander-theme.html': 'sloth-highlander-theme-1',
+    'compare-following-follower.html': 'Compare_Following_Follower',
+    'univplan.html': 'UnivPlan_kts',
+    'calconv.html': 'CalConv_kts'
   };
 
   const DIALOG_T = {

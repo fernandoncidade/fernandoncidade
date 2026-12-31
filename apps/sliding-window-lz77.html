@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sliding Window LZ77 &amp; LZMA Visualizer • Engenharia Reversa &amp; Visualização de Compressão em C11 / C++23</title>
+  <meta name="description" content="Sliding Window LZ77 & LZMA Visualizer: Ferramenta gráfica em C11 (hooks no LZMA SDK oficial), C++23 e Qt 6.12.0 para descompressão e inspeção em tempo real de ponteiros (d, l) e literais em arquivos suportados pelo 7-Zip.">
+  <link rel="icon" type="image/x-icon" href="../image_perfil/lz77.ico">
+  <link rel="apple-touch-icon" href="../image_perfil/lz77.png">
+  <link rel="stylesheet" href="app-details.css">
+</head>
+<body>
+
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a href="../index.html" class="topbar-back-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        <span class="lang-pt">Voltar ao Início</span>
+        <span class="lang-en">Back to Home</span>
+      </a>
+      <div class="topbar-actions">
+        <button id="btn-lang-toggle" class="topbar-btn" type="button" title="Alternar Idioma">
+          🌐 <span class="btn-text">EN-US</span>
+        </button>
+        <button id="btn-theme-toggle" class="topbar-btn" type="button" title="Alternar Tema">
+          🌙 <span class="btn-text">Escuro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <section class="app-hero">
+      <div class="app-hero-header">
+        <div class="app-hero-icon-wrapper">
+          <img src="../image_perfil/lz77.png" alt="Ícone Sliding Window LZ77 &amp; LZMA Visualizer" class="app-hero-icon">
+        </div>
+        <div class="app-hero-info">
+          <div class="app-badges-row">
+            <span class="tech-badge">C11 (LZMA SDK Hooks)</span>
+            <span class="tech-badge">C++23</span>
+            <span class="tech-badge">Qt 6.12.0</span>
+            <span class="tech-badge">Ecossistema 7-Zip</span>
+            <span class="tech-badge">MIT License</span>
+            <span class="tech-badge platform">Windows 10 / 11 (x64)</span>
+            <span class="tech-badge offline">100% Offline</span>
+            <span class="tech-badge public"><span class="lang-pt">🌐 Repositório Público</span><span class="lang-en">🌐 Public Repository</span></span>
+          </div>
+
+          <h1 class="app-hero-title">Sliding Window LZ77 &amp; LZMA Visualizer</h1>
+
+          <p class="app-hero-tagline lang-pt">
+            Ferramenta Educacional e de Engenharia Reversa em C11 / C++23 / Qt 6.12.0 para Interceptar e Visualizar em Tempo Real Ponteiros de Repetição <code>(d, l)</code> e Literais em Arquivos Suportados pelo 7-Zip.
+          </p>
+          <p class="app-hero-tagline lang-en">
+            Reverse Engineering &amp; Educational Visualization Tool in C11 / C++23 / Qt 6.12.0 Intercepting and Displaying Real-Time LZ77 Match Pointers <code>(d, l)</code> and Literals Across 7-Zip Supported Archives.
+          </p>
+
+          <div class="app-hero-actions">
+            <a href="https://github.com/fernandoncidade/SlidingWindowLZ77_cpp" class="btn-cta btn-cta-github" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span class="lang-pt">Ver Repositório no GitHub</span>
+              <span class="lang-en">View GitHub Repository</span>
+            </a>
+            <a href="mailto:linceu_lighthouse@outlook.com?subject=[Sliding%20Window%20LZ77]%20Contato" class="btn-cta btn-cta-contact">
+              <span>✉</span>
+              <span class="lang-pt">Contato Direto</span>
+              <span class="lang-en">Direct Contact</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-sections-grid">
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>🗜️</span>
+          <span class="lang-pt">Desconstrução Interna de Compressão sem Perdas</span>
+          <span class="lang-en">Lossless Compression Internals</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <span class="feature-icon">🔬</span>
+            <h3 class="feature-title lang-pt">Hooks no LZMA SDK Oficial (C11)</h3>
+            <h3 class="feature-title lang-en">Official LZMA SDK Hooks (C11)</h3>
+            <p class="feature-desc lang-pt">
+              Instrumenta diretamente o Range Coder e os modelos probabilísticos de Markov no laço mais interno do código oficial de Igor Pavlov para arquivos <code>.7z</code>.
+            </p>
+            <p class="feature-desc lang-en">
+              Instruments the Range Coder and Markov probability models inside the innermost loop of Igor Pavlov's official C codebase for <code>.7z</code> archives.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">📦</span>
+            <h3 class="feature-title lang-pt">Análise Multi-Formato (7-Zip)</h3>
+            <h3 class="feature-title lang-en">Multi-Format 7-Zip Analysis</h3>
+            <p class="feature-desc lang-pt">
+              Inspeciona <code>.7z</code>, <code>.zip</code>, <code>.rar</code>, <code>.tar</code>, <code>.wim</code>, <code>.xz</code>, <code>.gz</code>, <code>.bz2</code>, <code>.cab</code>, <code>.iso</code>, <code>.lzma</code>, <code>.zst</code>, <code>.vhd</code>, <code>.vmdk</code> e outros contêineres.
+            </p>
+            <p class="feature-desc lang-en">
+              Inspects <code>.7z</code>, <code>.zip</code>, <code>.rar</code>, <code>.tar</code>, <code>.wim</code>, <code>.xz</code>, <code>.gz</code>, <code>.bz2</code>, <code>.cab</code>, <code>.iso</code>, <code>.lzma</code>, <code>.zst</code>, <code>.vhd</code>, <code>.vmdk</code>, and more.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">📊</span>
+            <h3 class="feature-title lang-pt">Ponteiros (d, l), Literais &amp; Métricas</h3>
+            <h3 class="feature-title lang-en">(d, l) Match Pointers, Literals &amp; Metrics</h3>
+            <p class="feature-desc lang-pt">
+              Tabela em tempo real exibindo offset de saída, distância <em>d</em>, comprimento <em>l</em>, par curto <code>(d, l)</code>, contagem de literais, volume descomprimido e tempo total.
+            </p>
+            <p class="feature-desc lang-en">
+              Real-time table presenting output offset, distance <em>d</em>, length <em>l</em>, short pair <code>(d, l)</code>, literal counts, total decompressed volume, and runtime duration.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <span class="feature-icon">🌐</span>
+            <h3 class="feature-title lang-pt">Bilíngue, Thread-Safe &amp; Docs Integrados</h3>
+            <h3 class="feature-title lang-en">Bilingual, Thread-Safe &amp; Built-in Docs</h3>
+            <p class="feature-desc lang-pt">
+              Worker assíncrono desacoplado (<code>LzmaExtractor</code>), logs rotativos em <code>%LOCALAPPDATA%\LZ77_SlidingWindow\</code>, visualizador embutido de documentação e alternância dinâmica <code>pt-BR</code>/<code>en-US</code>.
+            </p>
+            <p class="feature-desc lang-en">
+              Decoupled asynchronous worker (<code>LzmaExtractor</code>), rotating logs under <code>%LOCALAPPDATA%\LZ77_SlidingWindow\</code>, built-in docs viewer, and live <code>pt-BR</code>/<code>en-US</code> switching.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <div class="section-badge-header">
+          <span>⚙️</span>
+          <span class="lang-pt">Especificações Técnicas</span>
+          <span class="lang-en">Technical Specifications</span>
+        </div>
+
+        <div class="spec-table-container">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th class="lang-pt">Parâmetro</th>
+                <th class="lang-en">Parameter</th>
+                <th class="lang-pt">Especificação</th>
+                <th class="lang-en">Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="lang-pt">Versão Atual</th>
+                <th class="lang-en">Current Version</th>
+                <td><code>v2026.11.22.0</code></td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Linguagens / GUI</th>
+                <th class="lang-en">Languages / GUI</th>
+                <td>C++23 (GUI &amp; lógica Qt) + C11 (núcleo LZMA SDK) • Qt 6.12.0 (<code>Core</code>, <code>Gui</code>, <code>Widgets</code>, <code>LinguistTools</code>)</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Compiladores / Build</th>
+                <th class="lang-en">Toolchains / Build</th>
+                <td>MinGW-w64 GCC 15.1.0 &amp; MSVC 14.52 (VS 18) • CMake 3.28+ &amp; Ninja</td>
+              </tr>
+              <tr>
+                <th class="lang-pt">Licença / Repositório</th>
+                <th class="lang-en">License / Repository</th>
+                <td>
+                  <span class="lang-pt">MIT License (Interface) • LZMA SDK (Domínio Público / LGPL) • Repositório Público</span>
+                  <span class="lang-en">MIT License (UI) • LZMA SDK (Public Domain / LGPL) • Public Repository</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="related-apps-section">
+      <h3 class="section-title">
+        <span class="lang-pt">Outros Aplicativos do Ecossistema</span>
+        <span class="lang-en">Other Applications in the Ecosystem</span>
+      </h3>
+      <div class="related-apps-grid">
+        <a href="ecolzma.html" class="related-app-card">
+          <img src="../image_perfil/ecolzma.png" alt="EcoLZMA" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">EcoLZMA</div>
+            <div class="related-app-tag">C++23 • LZ77/LZMA • Markov</div>
+          </div>
+        </a>
+        <a href="compression-manager.html" class="related-app-card">
+          <img src="../image_perfil/Manager-BackUp.png" alt="Compression Manager" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">Compression Manager</div>
+            <div class="related-app-tag">C++23 • Qt 6.12.0 • AES-256</div>
+          </div>
+        </a>
+        <a href="version-compiler-editor.html" class="related-app-card">
+          <img src="../image_perfil/version_compiler_editor.png" alt="VersionCompilerEditor" class="related-app-icon">
+          <div class="related-app-info">
+            <div class="related-app-name">VersionCompilerEditor</div>
+            <div class="related-app-tag">C++23 • Qt 6 • CalVer &amp; i18n</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="author-skills-section"></section>
+
+  </main>
+
+  <footer class="app-footer">
+    <div>
+      <span class="lang-pt">Desenvolvido por Fernando Nillsson Cidade</span>
+      <span class="lang-en">Developed by Fernando Nillsson Cidade</span>
+      <span class="footer-divider">•</span>
+      <a href="../index.html"><span class="lang-pt">Página Principal</span><span class="lang-en">Main Page</span></a>
+      <span class="footer-divider">•</span>
+      <a href="https://github.com/fernandoncidade/SlidingWindowLZ77_cpp" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+  <button id="btn-top" class="btn-top" type="button" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="app-details.js"></script>
+</body>
+</html>
