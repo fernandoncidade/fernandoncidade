@@ -27,9 +27,9 @@
 
 <div align="center">
 
-### 🕒 Total de Tempo Trabalhado: 49898.4h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total de Linhas Escritas: 583014 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total de Commits: 530 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total de Tempo Trabalhado: 54934.1h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total de Linhas Escritas: 602545 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total de Commits: 534 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
@@ -55,12 +55,12 @@
 | Economia_APP | Python | 857.9h | 10724 | 15 | 12.50 l/h |
 | Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
-| EoloPlatform_rs | Rust | 881.4h | 13221 | 1 | 15.00 l/h |
-| fernandoncidade | HTML | 585.3h | 18290 | 292 | 31.25 l/h |
+| EoloPlatform_rs | Rust | 1586.5h | 13221 | 1 | 8.33 l/h |
+| fernandoncidade | HTML | 677.2h | 21163 | 294 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
-| GeoEstabil_rs | Rust | 1616.7h | 24251 | 2 | 15.00 l/h |
+| GeoEstabil_rs | Rust | 2910.1h | 24251 | 2 | 8.33 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
-| Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
+| Linceu_Lighthouse_py | Python | 4495.4h | 67431 | 14 | 15.00 l/h |
 | Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
 | OmniFrame3D_cpp | C++ | 10177.0h | 84808 | 2 | 8.33 l/h |
 | Programa_Carteira_Motorista | C++ | 21.5h | 387 | 2 | 18.00 l/h |
@@ -73,10 +73,10 @@
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
-| sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| Version_Compiler_Editor_cpp | C++ | 2179.3h | 18161 | 2 | 8.33 l/h |
-| **TOTAL** | - | 49898.4h | 583014 | 530 | - |
+| SlidingWindowLZ77_cpp | C/C++ | 3873.8h | 32282 | 1 | 8.33 l/h |
+| sloth-highlander-theme-1 | JavaScript/JSON | 1429.0h | 21435 | 46 | 15.00 l/h |
+| Version_Compiler_Editor_cpp | C++ | 2433.8h | 20282 | 3 | 8.33 l/h |
+| **TOTAL** | - | 54934.1h | 602545 | 534 | - |
 <!-- PUBLIC_REPOS_STATS_PT_END -->
 
 ## 🌻 Sobre Mim 🌻
@@ -590,9 +590,9 @@ Calculadora científica Android offline-first de precisão arbitrária (`v2026.1
 
 <div align="center">
 
-### 🕒 Total Working Time: 49898.4h <!-- TOTAL_HOURS_PLACEHOLDER -->
-### 📝 Total Lines Written: 583014 <!-- TOTAL_LINES_PLACEHOLDER -->
-### 💻 Total Commits: 530 <!-- TOTAL_COMMITS_PLACEHOLDER -->
+### 🕒 Total Working Time: 54934.1h <!-- TOTAL_HOURS_PLACEHOLDER -->
+### 📝 Total Lines Written: 602545 <!-- TOTAL_LINES_PLACEHOLDER -->
+### 💻 Total Commits: 534 <!-- TOTAL_COMMITS_PLACEHOLDER -->
 
 </div>
 
@@ -618,12 +618,12 @@ Calculadora científica Android offline-first de precisão arbitrária (`v2026.1
 | Economia_APP | Python | 857.9h | 10724 | 15 | 12.50 l/h |
 | Economia_APP_cpp | C++ | 2848.7h | 23739 | 1 | 8.33 l/h |
 | Eisenhower_Organizer_py | Python | 1056.8h | 13210 | 20 | 12.50 l/h |
-| EoloPlatform_rs | Rust | 881.4h | 13221 | 1 | 15.00 l/h |
-| fernandoncidade | HTML | 585.3h | 18290 | 292 | 31.25 l/h |
+| EoloPlatform_rs | Rust | 1586.5h | 13221 | 1 | 8.33 l/h |
+| fernandoncidade | HTML | 677.2h | 21163 | 294 | 31.25 l/h |
 | File_Manager | C++ | 534.9h | 8024 | 5 | 15.00 l/h |
-| GeoEstabil_rs | Rust | 1616.7h | 24251 | 2 | 15.00 l/h |
+| GeoEstabil_rs | Rust | 2910.1h | 24251 | 2 | 8.33 l/h |
 | Launcher_EBook | C++ | 334.8h | 3044 | 1 | 9.09 l/h |
-| Linceu_Lighthouse_py | Qt Linguist | 4495.4h | 67431 | 14 | 15.00 l/h |
+| Linceu_Lighthouse_py | Python | 4495.4h | 67431 | 14 | 15.00 l/h |
 | Lumen_py | Python | 3980.1h | 49751 | 45 | 12.50 l/h |
 | OmniFrame3D_cpp | C++ | 10177.0h | 84808 | 2 | 8.33 l/h |
 | Programa_Carteira_Motorista | C++ | 21.5h | 387 | 2 | 18.00 l/h |
@@ -636,10 +636,10 @@ Calculadora científica Android offline-first de precisão arbitrária (`v2026.1
 | Programa_Quociente_Resto | C++ | 10.0h | 140 | 2 | 14.00 l/h |
 | Programa_Todos_Tipos_Matrizes | C++ | 12.4h | 223 | 2 | 17.98 l/h |
 | Programa_Urna_Eletronica | C++ | 744.4h | 11166 | 6 | 15.00 l/h |
-| SlidingWindowLZ77_cpp | C | 2152.1h | 32282 | 1 | 15.00 l/h |
-| sloth-highlander-theme-1 | CSS/HTML | 459.9h | 6898 | 45 | 15.00 l/h |
-| Version_Compiler_Editor_cpp | C++ | 2179.3h | 18161 | 2 | 8.33 l/h |
-| **TOTAL** | - | 49898.4h | 583014 | 530 | - |
+| SlidingWindowLZ77_cpp | C/C++ | 3873.8h | 32282 | 1 | 8.33 l/h |
+| sloth-highlander-theme-1 | JavaScript/JSON | 1429.0h | 21435 | 46 | 15.00 l/h |
+| Version_Compiler_Editor_cpp | C++ | 2433.8h | 20282 | 3 | 8.33 l/h |
+| **TOTAL** | - | 54934.1h | 602545 | 534 | - |
 <!-- PUBLIC_REPOS_STATS_EN_END -->
 
 ## 🌻 About Me 🌻
